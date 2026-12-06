@@ -1,0 +1,433 @@
+[
+  {
+    "message_id": "wa_g_002",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_002",
+        "owner": "Rahul",
+        "counterparty": "Priya",
+        "action": "extract and send latency numbers",
+        "due_raw": "aaj shaam tak",
+        "due": "2026-12-01T18:00:00+05:30",
+        "source_span": "latency numbers aaj shaam tak nikal ke bhejta hoon",
+        "hedged": false,
+        "confidence": 0.96
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"extract and send latency numbers\", \"due_raw\": \"aaj shaam tak\", \"source_span\": \"latency numbers aaj shaam tak nikal ke bhejta hoon\", \"hedged\": false, \"confidence\": 0.96}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 5.926563,
+    "llm_latency_seconds": 5.925476,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2502,
+    "output_tokens": 81
+  },
+  {
+    "message_id": "wa_g_003",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [
+      {
+        "prediction": {
+          "owner": "Amit",
+          "counterparty": "Priya",
+          "action": "update the architecture slide",
+          "due_raw": "someone should update the architecture slide",
+          "source_span": "someone should update the architecture slide",
+          "hedged": false,
+          "confidence": 0.95
+        },
+        "reason": "source_span 'someone should update the architecture slide' is not an exact substring of message text."
+      }
+    ],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"update the architecture slide\", \"due_raw\": \"someone should update the architecture slide\", \"source_span\": \"someone should update the architecture slide\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 6.724721,
+    "llm_latency_seconds": 6.724501,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2574,
+    "output_tokens": 69
+  },
+  {
+    "message_id": "wa_g_006",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_006",
+        "owner": "Rahul",
+        "counterparty": "Neha",
+        "action": "check the drive",
+        "due_raw": null,
+        "due": null,
+        "source_span": "check kar ek baar",
+        "hedged": false,
+        "confidence": 0.95
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Neha\", \"action\": \"check the drive\", \"due_raw\": null, \"source_span\": \"check kar ek baar\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 7.256062,
+    "llm_latency_seconds": 7.255896,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2807,
+    "output_tokens": 63
+  },
+  {
+    "message_id": "wa_g_008b",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_008b",
+        "owner": "Neha",
+        "counterparty": "Priya",
+        "action": "create a comparison chart",
+        "due_raw": "agar time mila toh",
+        "due": null,
+        "source_span": "main bhi ek comparison chart bana du agar time mila toh, abhi confirm nahi",
+        "hedged": true,
+        "confidence": 0.91
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"create a comparison chart\", \"due_raw\": \"agar time mila toh\", \"source_span\": \"main bhi ek comparison chart bana du agar time mila toh, abhi confirm nahi\", \"hedged\": true, \"confidence\": 0.91}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 9.278019,
+    "llm_latency_seconds": 9.277817,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2882,
+    "output_tokens": 85
+  },
+  {
+    "message_id": "em_003",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "em_003",
+        "owner": "Priya",
+        "counterparty": "Riya",
+        "action": "ensure Rahul adds the Q4 SLA table to the deck",
+        "due_raw": "before Thursday EOD",
+        "due": "2026-12-03T18:00:00+05:30",
+        "source_span": "I'll make sure Rahul adds the Q4 SLA table before Thursday EOD",
+        "hedged": false,
+        "confidence": 0.94
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Riya\", \"action\": \"ensure Rahul adds the Q4 SLA table to the deck\", \"due_raw\": \"before Thursday EOD\", \"source_span\": \"I'll make sure Rahul adds the Q4 SLA table before Thursday EOD\", \"hedged\": false, \"confidence\": 0.94}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 7.368354,
+    "llm_latency_seconds": 7.368087,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2594,
+    "output_tokens": 85
+  },
+  {
+    "message_id": "wa_g_010",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_010",
+        "owner": "Amit",
+        "counterparty": "Priya",
+        "action": "draft the case study slide",
+        "due_raw": "aaj EOD tak",
+        "due": "2026-12-02T18:00:00+05:30",
+        "source_span": "case study slide ke liye try karunga aaj EOD tak draft dene ka",
+        "hedged": false,
+        "confidence": 0.95
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"draft the case study slide\", \"due_raw\": \"aaj EOD tak\", \"source_span\": \"case study slide ke liye try karunga aaj EOD tak draft dene ka\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 8.764815,
+    "llm_latency_seconds": 8.764598,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2869,
+    "output_tokens": 81
+  },
+  {
+    "message_id": "wa_g_016",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_016",
+        "owner": "Rahul",
+        "counterparty": "Amit",
+        "action": "add rate-limit headers to the PR",
+        "due_raw": "usi PR mein",
+        "due": null,
+        "source_span": "Done scene, rate-limit headers bhi daal dunga usi PR mein.",
+        "hedged": false,
+        "confidence": 0.95
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Amit\", \"action\": \"add rate-limit headers to the PR\", \"due_raw\": \"usi PR mein\", \"source_span\": \"Done scene, rate-limit headers bhi daal dunga usi PR mein.\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 7.373891,
+    "llm_latency_seconds": 7.373662,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2627,
+    "output_tokens": 81
+  },
+  {
+    "message_id": "wa_g_017",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_017",
+        "owner": "Neha",
+        "counterparty": "Rahul",
+        "action": "merge changes without test cases",
+        "due_raw": null,
+        "due": null,
+        "source_span": "merge kar do, production mein dekh lenge 🙄",
+        "hedged": false,
+        "confidence": 0.95
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Rahul\", \"action\": \"merge changes without test cases\", \"due_raw\": null, \"source_span\": \"merge kar do, production mein dekh lenge 🙄\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 6.541832,
+    "llm_latency_seconds": 6.541666,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2707,
+    "output_tokens": 73
+  },
+  {
+    "message_id": "call_dev_08",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "call_dev_08",
+        "owner": "Neha",
+        "counterparty": "Priya",
+        "action": "update staging smoke checklist",
+        "due_raw": "kal dopahar tak",
+        "due": "2026-12-03T14:00:00+05:30",
+        "source_span": "try karungi kal dopahar tak staging smoke checklist update karne ka",
+        "hedged": false,
+        "confidence": 0.91
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"update staging smoke checklist\", \"due_raw\": \"kal dopahar tak\", \"source_span\": \"try karungi kal dopahar tak staging smoke checklist update karne ka\", \"hedged\": false, \"confidence\": 0.91}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 8.742594,
+    "llm_latency_seconds": 8.742367,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2882,
+    "output_tokens": 78
+  },
+  {
+    "message_id": "wa_g_011",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_011",
+        "owner": "Amit",
+        "counterparty": "Priya",
+        "action": "send the case study slide",
+        "due_raw": "kal subah",
+        "due": "2026-12-03T09:00:00+05:30",
+        "source_span": "kal subah tak pakka bhej dunga case study slide",
+        "hedged": false,
+        "confidence": 0.95
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"send the case study slide\", \"due_raw\": \"kal subah\", \"source_span\": \"kal subah tak pakka bhej dunga case study slide\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 8.706777,
+    "llm_latency_seconds": 8.70649,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2876,
+    "output_tokens": 75
+  },
+  {
+    "message_id": "wa_g_020",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_020",
+        "owner": "Amit",
+        "counterparty": "Priya",
+        "action": "integrate frontend auth interceptor",
+        "due_raw": "kal shaam",
+        "due": "2026-12-03T18:00:00+05:30",
+        "source_span": "jaise pehle bola tha, auth interceptor kal shaam tak ho jayega",
+        "hedged": false,
+        "confidence": 0.95
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"integrate frontend auth interceptor\", \"due_raw\": \"kal shaam\", \"source_span\": \"jaise pehle bola tha, auth interceptor kal shaam tak ho jayega\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 8.752182,
+    "llm_latency_seconds": 8.751924,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2857,
+    "output_tokens": 79
+  },
+  {
+    "message_id": "wa_1_011",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [
+      {
+        "prediction": {
+          "owner": "Amit",
+          "counterparty": "Neha",
+          "action": "handle the webhook consumer side",
+          "due_raw": "main sirf payload bhej raha",
+          "source_span": "Amit will handle the webhook consumer side, main sirf payload bhej raha",
+          "hedged": false,
+          "confidence": 0.95
+        },
+        "reason": "Owner 'Amit' does not match message sender 'Rahul'."
+      }
+    ],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Neha\", \"action\": \"handle the webhook consumer side\", \"due_raw\": \"main sirf payload bhej raha\", \"source_span\": \"Amit will handle the webhook consumer side, main sirf payload bhej raha\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 7.704139,
+    "llm_latency_seconds": 7.703953,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2649,
+    "output_tokens": 86
+  },
+  {
+    "message_id": "em_010",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "em_010",
+        "owner": "Rahul",
+        "counterparty": "Riya",
+        "action": "share the OAuth token lifecycle document",
+        "due_raw": "by next Monday",
+        "due": "2026-12-07T18:00:00+05:30",
+        "source_span": "I will share the OAuth token lifecycle document by next Monday",
+        "hedged": false,
+        "confidence": 0.95
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Riya\", \"action\": \"share the OAuth token lifecycle document\", \"due_raw\": \"by next Monday\", \"source_span\": \"I will share the OAuth token lifecycle document by next Monday\", \"hedged\": false, \"confidence\": 0.95}]}"
+    ],
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 6.465722,
+    "llm_latency_seconds": 6.465457,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2483,
+    "output_tokens": 74
+  }
+]

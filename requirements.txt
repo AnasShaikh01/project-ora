@@ -1,0 +1,8 @@
+groq
+httpx
+pydantic>=2.0,<3.0
+python-dotenv
+dateparser
+rich
+pytest
+tzdata

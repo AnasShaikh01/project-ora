@@ -1,0 +1,3194 @@
+[
+  {
+    "id": "wa_g_001",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-01T10:05:00+05:30",
+    "text": "Morning team! Riya ko Friday demo ke liye updated deck aur metrics chahiye.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_002",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-01T10:07:00+05:30",
+    "text": "Haan Priya, latency numbers aaj shaam tak nikal ke bhejta hoon.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_003",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Neha"
+    ],
+    "timestamp": "2026-12-01T10:09:00+05:30",
+    "text": "Someone should update the architecture slide too, purana diagram hai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_004",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Karan",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-01T10:12:00+05:30",
+    "text": "Main kar deta hu, new diagram kal subah tak Figma pe upload ho jayega meri taraf se.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_005",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-01T10:15:00+05:30",
+    "text": "Rahul kal jo benchmark run kiya tha uska CSV share kiya kya?",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_006",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha",
+      "Priya"
+    ],
+    "timestamp": "2026-12-01T10:16:00+05:30",
+    "text": "Haan kal bhej diya tha drive pe, check kar ek baar.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_007",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Karan"
+    ],
+    "timestamp": "2026-12-01T17:45:00+05:30",
+    "text": "Guys Riya ko agenda mail aaj raat tak chala jayega from my side.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_008",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-01T17:50:00+05:30",
+    "text": "Latency numbers ready hain, abhi 10 min mein mail kar raha hu.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_008b",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-01T17:52:00+05:30",
+    "text": "Shayad main bhi ek comparison chart bana du agar time mila toh, abhi confirm nahi.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_009",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Karan",
+    "recipients": [
+      "Priya",
+      "Amit"
+    ],
+    "timestamp": "2026-12-02T08:50:00+05:30",
+    "text": "Architecture diagram updated on Figma, link pinned.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_010",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Amit",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T11:00:00+05:30",
+    "text": "Priya, case study slide ke liye try karunga aaj EOD tak draft dene ka.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_011",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Amit",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T17:30:00+05:30",
+    "text": "Sorry Priya, aaj nahi ho payega, kal subah tak pakka bhej dunga case study slide.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_012",
+    "scenario_id": "S01",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Priya",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-02T17:35:00+05:30",
+    "text": "Cool, kal 9 baje tak de dena.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_001",
+    "scenario_id": "S01",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-02T14:10:00+05:30",
+    "text": "Rahul, cost breakdown sheet bhi Riya maang rahi hai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_002",
+    "scenario_id": "S01",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T14:12:00+05:30",
+    "text": "AWS cost sheet parso tak bana ke share kardunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_003",
+    "scenario_id": "S01",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T11:00:00+05:30",
+    "text": "Hey, AWS cost sheet skip kar de, Riya said finance team handles that directly.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_004",
+    "scenario_id": "S01",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-03T11:05:00+05:30",
+    "text": "Accha badhiya! Phir final deck kal subah tak compile karke mail pe dalta hoon.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_005",
+    "scenario_id": "S01",
+    "source": "whatsapp_1on1",
+    "thread": "priya_amit",
+    "sender": "Priya",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-03T09:15:00+05:30",
+    "text": "Amit case study slide mila nahi abhi tak?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_006",
+    "scenario_id": "S01",
+    "source": "whatsapp_1on1",
+    "thread": "priya_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-03T09:18:00+05:30",
+    "text": "Just uploaded to shared folder, check karo.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_007",
+    "scenario_id": "S01",
+    "source": "whatsapp_1on1",
+    "thread": "priya_amit",
+    "sender": "Priya",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-03T09:20:00+05:30",
+    "text": "Got it, looks clean 👍",
+    "attachments": []
+  },
+  {
+    "id": "em_000",
+    "scenario_id": "S01",
+    "source": "email",
+    "thread": "latency_metrics",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-01T17:58:00+05:30",
+    "text": "Subject: Staging Latency Numbers\n\nHi Priya, attached is the latency benchmark summary CSV.",
+    "attachments": [
+      "latency_numbers_dec1.csv"
+    ]
+  },
+  {
+    "id": "em_001",
+    "scenario_id": "S01",
+    "source": "email",
+    "thread": "riya_demo_agenda",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-01T20:40:00+05:30",
+    "text": "Subject: Friday Demo Agenda\n\nHi Riya, sharing the proposed agenda for Friday's walkthrough.",
+    "attachments": [
+      "demo_agenda.pdf"
+    ]
+  },
+  {
+    "id": "em_002",
+    "scenario_id": "S01",
+    "source": "email",
+    "thread": "riya_demo_agenda",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-02T10:15:00+05:30",
+    "text": "Thanks Priya! Can you also include Q4 SLA numbers in the deck?\n\n> On Tue, Dec 1, Priya wrote: sharing the proposed agenda...",
+    "attachments": []
+  },
+  {
+    "id": "em_003",
+    "scenario_id": "S01",
+    "source": "email",
+    "thread": "riya_demo_agenda",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-02T10:30:00+05:30",
+    "text": "Sure Riya, I'll make sure Rahul adds the Q4 SLA table before Thursday EOD.",
+    "attachments": []
+  },
+  {
+    "id": "em_004",
+    "scenario_id": "S01",
+    "source": "email",
+    "thread": "riya_demo_agenda",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya"
+    ],
+    "timestamp": "2026-12-03T17:10:00+05:30",
+    "text": "Hi Riya, added the Q4 SLA metrics to the master deck.",
+    "attachments": [
+      "sla_metrics_q4.xlsx"
+    ]
+  },
+  {
+    "id": "em_005",
+    "scenario_id": "S01",
+    "source": "email",
+    "thread": "final_deck_delivery",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T08:45:00+05:30",
+    "text": "Subject: Final Client Deck\n\nHi Priya, please find the compiled presentation attached.",
+    "attachments": [
+      "client_deck_v3.pdf"
+    ]
+  },
+  {
+    "id": "em_006",
+    "scenario_id": "S01",
+    "source": "email",
+    "thread": "final_deck_delivery",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Riya"
+    ],
+    "timestamp": "2026-12-04T09:05:00+05:30",
+    "text": "Forwarding the final deck to Riya ahead of our 11 AM call.",
+    "attachments": [
+      "client_deck_v3.pdf"
+    ]
+  },
+  {
+    "id": "wa_g_013",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T12:00:00+05:30",
+    "text": "Auth token refresh endpoint kab tak live hoga staging pe?",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_014",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T12:03:00+05:30",
+    "text": "PR raise ho jayega in 2 hours.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_015",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-02T12:05:00+05:30",
+    "text": "Bhai rate-limit headers bhi add kar dena response mein, frontend ko chahiye.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_016",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Rahul",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-02T12:06:00+05:30",
+    "text": "Done scene, rate-limit headers bhi daal dunga usi PR mein.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_017",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-02T12:10:00+05:30",
+    "text": "Haan haan, bina test cases ke hi merge kar do, production mein dekh lenge 🙄",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_018",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha",
+      "Amit"
+    ],
+    "timestamp": "2026-12-02T13:55:00+05:30",
+    "text": "PR #142 raised with rate-limit headers and unit tests. Staging deployed.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_019",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T14:20:00+05:30",
+    "text": "Frontend auth interceptor kal shaam tak integrate kar lunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_020",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-02T18:30:00+05:30",
+    "text": "Priya jaise pehle bola tha, auth interceptor kal shaam tak ho jayega.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_021",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Neha",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-03T16:40:00+05:30",
+    "text": "Amit interceptor ho gaya kya? QA start karni hai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_022",
+    "scenario_id": "S02",
+    "source": "whatsapp_group",
+    "thread": "backend_sync",
+    "sender": "Amit",
+    "recipients": [
+      "Neha",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T16:45:00+05:30",
+    "text": "Haan ho gaya, staging pe push kar diya hai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_008",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_neha",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T11:20:00+05:30",
+    "text": "Rahul, Postman collection update kar de please, purane endpoints 404 de rahe.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_009",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_neha",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T11:24:00+05:30",
+    "text": "Dekhta hu, aaj raat tak updated Postman JSON bhej dunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_010",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_neha",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T11:26:00+05:30",
+    "text": "Thanks! Aur webhook retry logic ka kya status hai?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_011",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_neha",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T11:28:00+05:30",
+    "text": "Amit will handle the webhook consumer side, main sirf payload bhej raha.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_012",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_neha",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T11:30:00+05:30",
+    "text": "Okay got it.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_013",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_neha",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T20:45:00+05:30",
+    "text": "Mail mil gaya, collection clean lag raha hai 👍",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_014",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "amit_rahul",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-04T10:00:00+05:30",
+    "text": "Bhai DB migration script run karne se pehle ping karna.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_015",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "amit_rahul",
+    "sender": "Rahul",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-04T10:02:00+05:30",
+    "text": "Haan pakka, ping kar dunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_016",
+    "scenario_id": "S02",
+    "source": "whatsapp_1on1",
+    "thread": "amit_rahul",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-04T10:04:00+05:30",
+    "text": "Thanks bro.",
+    "attachments": []
+  },
+  {
+    "id": "em_007",
+    "scenario_id": "S02",
+    "source": "email",
+    "thread": "postman_spec",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T20:38:00+05:30",
+    "text": "Subject: Updated Postman Collection v2.4\n\nHi Neha, attached is the latest Postman collection with auth refresh endpoints.",
+    "attachments": [
+      "ora_api_v2.4.postman_collection.json"
+    ]
+  },
+  {
+    "id": "em_008",
+    "scenario_id": "S02",
+    "source": "email",
+    "thread": "postman_spec",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul",
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T09:30:00+05:30",
+    "text": "Imported and verified all 14 routes. Smoke tests passing.",
+    "attachments": []
+  },
+  {
+    "id": "em_009",
+    "scenario_id": "S02",
+    "source": "email",
+    "thread": "security_audit",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-04T11:15:00+05:30",
+    "text": "Hi team, our security team needs the OAuth token expiry policy documented.",
+    "attachments": []
+  },
+  {
+    "id": "em_010",
+    "scenario_id": "S02",
+    "source": "email",
+    "thread": "security_audit",
+    "sender": "Rahul",
+    "recipients": [
+      "Riya",
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T11:30:00+05:30",
+    "text": "Hi Riya, I will share the OAuth token lifecycle document by next Monday.",
+    "attachments": []
+  },
+  {
+    "id": "em_011",
+    "scenario_id": "S02",
+    "source": "email",
+    "thread": "security_audit",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-04T11:45:00+05:30",
+    "text": "Thanks Rahul. Riya, let us know if your team needs anything else for compliance.",
+    "attachments": []
+  },
+  {
+    "id": "em_012",
+    "scenario_id": "S02",
+    "source": "email",
+    "thread": "security_audit",
+    "sender": "Riya",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T12:00:00+05:30",
+    "text": "Nothing else for now, have a good weekend!",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_01",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:00:00+05:30",
+    "text": "Hey team, quick check-in on the sprint backlog and staging alerts.",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_02",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:00:28+05:30",
+    "text": "Haan Priya, I noticed Redis memory spikes during batch ingestion this morning.",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_03",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:00:56+05:30",
+    "text": "Can someone investigate the Redis key TTL settings before tomorrow's load run?",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_04",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:01:24+05:30",
+    "text": "Uh haan aaj shaam tak Redis TTL config audit karke fix push ho jayega",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_05",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:01:54+05:30",
+    "text": "Also, the staging error boundary page still shows raw stack traces when 500 occurs.",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_06",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:02:25+05:30",
+    "text": "Good catch, let's make sure users see a clean fallback screen.",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_07",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:02:55+05:30",
+    "text": "Custom 500 fallback component kal subah tak merge karta hoon main",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_08",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-02T16:03:26+05:30",
+    "text": "Main try karungi kal dopahar tak staging smoke checklist update karne ka.",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_09",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:03:58+05:30",
+    "text": "Awesome. What about the old feature flag cleanup we discussed yesterday?",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_10",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:04:28+05:30",
+    "text": "Woh abhi hold pe rakhte hain, post-demo dekhenge.",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_11",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:04:56+05:30",
+    "text": "Sounds good to me.",
+    "attachments": []
+  },
+  {
+    "id": "call_dev_12",
+    "scenario_id": "S09",
+    "source": "call",
+    "thread": "sprint_checkin_dec2",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T16:05:20+05:30",
+    "text": "Thanks everyone, let's jump back to our tasks.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_023",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Karan",
+    "recipients": [
+      "Priya",
+      "Amit",
+      "Riya"
+    ],
+    "timestamp": "2026-12-01T15:00:00+05:30",
+    "text": "Uploaded dark mode dashboard screens on Figma [image]",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_024",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Amit",
+    "recipients": [
+      "Karan",
+      "Priya"
+    ],
+    "timestamp": "2026-12-01T15:10:00+05:30",
+    "text": "Sidebar contrast thoda low lag raha hai mobile viewport mein.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_025",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Karan",
+    "recipients": [
+      "Amit",
+      "Priya"
+    ],
+    "timestamp": "2026-12-01T15:14:00+05:30",
+    "text": "Good catch, contrast tokens aaj EOD tak fix kardunga bhai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_026",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Priya",
+    "recipients": [
+      "Karan",
+      "Amit"
+    ],
+    "timestamp": "2026-12-01T15:20:00+05:30",
+    "text": "We should really standardize the empty-state illustrations across all modules.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_027",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Karan",
+    "recipients": [
+      "Amit",
+      "Priya"
+    ],
+    "timestamp": "2026-12-01T17:50:00+05:30",
+    "text": "Contrast tokens updated and published to library.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_028",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Amit",
+    "recipients": [
+      "Karan",
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T11:10:00+05:30",
+    "text": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_029",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Karan",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-02T11:15:00+05:30",
+    "text": "[voice note 0:24]",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_030",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Amit",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-02T11:18:00+05:30",
+    "text": "Haan samajh gaya, modal padding 24px hi rakhunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_031",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Karan"
+    ],
+    "timestamp": "2026-12-03T08:55:00+05:30",
+    "text": "Responsive grid PR merged to dev.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_032",
+    "scenario_id": "S03",
+    "source": "whatsapp_group",
+    "thread": "design_ux",
+    "sender": "Priya",
+    "recipients": [
+      "Amit",
+      "Karan"
+    ],
+    "timestamp": "2026-12-03T09:05:00+05:30",
+    "text": "Awesome, looks super crisp on iPad.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_017",
+    "scenario_id": "S03",
+    "source": "whatsapp_1on1",
+    "thread": "karan_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-03T13:00:00+05:30",
+    "text": "Karan, custom SVG icons export karke bhej de zip mein.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_018",
+    "scenario_id": "S03",
+    "source": "whatsapp_1on1",
+    "thread": "karan_amit",
+    "sender": "Karan",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-03T13:05:00+05:30",
+    "text": "Haan bhai, zip in 3 hours mail pe bhejta hoon.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_019",
+    "scenario_id": "S03",
+    "source": "whatsapp_1on1",
+    "thread": "karan_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-03T13:07:00+05:30",
+    "text": "Aur loading skeleton animation ka Lottie file?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_020",
+    "scenario_id": "S03",
+    "source": "whatsapp_1on1",
+    "thread": "karan_amit",
+    "sender": "Karan",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-03T13:10:00+05:30",
+    "text": "I'll try to export the Lottie JSON tonight, thoda After Effects mein tweak baaki hai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_021",
+    "scenario_id": "S03",
+    "source": "whatsapp_1on1",
+    "thread": "karan_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-03T13:12:00+05:30",
+    "text": "No rush on Lottie, CSS pulse se kaam chal raha abhi.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_022",
+    "scenario_id": "S03",
+    "source": "whatsapp_1on1",
+    "thread": "karan_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-03T15:55:00+05:30",
+    "text": "Icons sharp dikh rahe hain, thanks yaar!",
+    "attachments": []
+  },
+  {
+    "id": "em_013",
+    "scenario_id": "S03",
+    "source": "email",
+    "thread": "ui_assets_handoff",
+    "sender": "Karan",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-03T15:48:00+05:30",
+    "text": "Subject: Exported SVG Icon Pack\n\nHi Amit, attached is the optimized 24px SVG icon set.",
+    "attachments": [
+      "ora_icons_24px.zip"
+    ]
+  },
+  {
+    "id": "em_014",
+    "scenario_id": "S03",
+    "source": "email",
+    "thread": "ui_assets_handoff",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Karan"
+    ],
+    "timestamp": "2026-12-04T14:00:00+05:30",
+    "text": "Hi Priya, can we change the primary brand accent from indigo to teal?",
+    "attachments": []
+  },
+  {
+    "id": "em_015",
+    "scenario_id": "S03",
+    "source": "email",
+    "thread": "ui_assets_handoff",
+    "sender": "Karan",
+    "recipients": [
+      "Riya",
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T14:20:00+05:30",
+    "text": "Hi Riya, I will share teal theme mockups by next Monday.",
+    "attachments": []
+  },
+  {
+    "id": "em_016",
+    "scenario_id": "S03",
+    "source": "email",
+    "thread": "ui_assets_handoff",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Karan"
+    ],
+    "timestamp": "2026-12-04T14:25:00+05:30",
+    "text": "Sounds good, we will review them on Monday's sync.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_033",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T16:00:00+05:30",
+    "text": "Bug #88: Safari pe CSV export blank download ho raha hai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_034",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Amit",
+    "recipients": [
+      "Neha",
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T16:04:00+05:30",
+    "text": "Blob MIME type issue hoga, fix aaj raat tak push hota hai staging pe.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_035",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul",
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T16:08:00+05:30",
+    "text": "Aur Bug #91: bulk upload mein 500+ rows pe timeout aa raha.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_036",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha",
+      "Priya"
+    ],
+    "timestamp": "2026-12-02T16:12:00+05:30",
+    "text": "Chunked batching laga ke kal shaam tak resolve karta hu.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_037",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Amit",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-02T20:45:00+05:30",
+    "text": "Bug #88 fixed and deployed on QA environment.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_038",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Neha",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-03T10:10:00+05:30",
+    "text": "Verified Bug #88 on Safari, working fine now.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_038b",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Amit",
+    "recipients": [
+      "Neha",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T10:15:00+05:30",
+    "text": "I might refactor the CSV parser next week if we see any memory leaks, let's see.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_039",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha",
+      "Priya"
+    ],
+    "timestamp": "2026-12-03T17:40:00+05:30",
+    "text": "Neha, Bug #91 aaj nahi ho payega, Friday subah tak test build de dunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_040",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T17:45:00+05:30",
+    "text": "Thik hai, kal subah regression suite run kar lungi.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_041",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-03T17:46:00+05:30",
+    "text": "Full QA sign-off report kal EOD tak aapke inbox mein hogi Priya.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_042",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Rahul",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T08:50:00+05:30",
+    "text": "Bug #91 fix deployed on QA, 2000 rows tested without timeout.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_043",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Priya",
+    "recipients": [
+      "Neha",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-04T09:10:00+05:30",
+    "text": "Great work both of you!",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_044",
+    "scenario_id": "S04",
+    "source": "whatsapp_group",
+    "thread": "qa_bugs",
+    "sender": "Priya",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T17:35:00+05:30",
+    "text": "Awesome Neha, checking the email now.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_023",
+    "scenario_id": "S04",
+    "source": "whatsapp_1on1",
+    "thread": "neha_priya",
+    "sender": "Priya",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T14:00:00+05:30",
+    "text": "Neha, load testing script bhi chalani hai kya release se pehle?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_024",
+    "scenario_id": "S04",
+    "source": "whatsapp_1on1",
+    "thread": "neha_priya",
+    "sender": "Neha",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-03T14:04:00+05:30",
+    "text": "Dekhti hu, agar time mila toh kal dopahar tak k6 script run kar lungi.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_025",
+    "scenario_id": "S04",
+    "source": "whatsapp_1on1",
+    "thread": "neha_priya",
+    "sender": "Priya",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:00:00+05:30",
+    "text": "Neha load test abhi rehne de, infra team next sprint mein karegi.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_026",
+    "scenario_id": "S04",
+    "source": "whatsapp_1on1",
+    "thread": "neha_priya",
+    "sender": "Neha",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T11:02:00+05:30",
+    "text": "Okay, phir sirf functional regression pe focus karti hu.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_027",
+    "scenario_id": "S04",
+    "source": "whatsapp_1on1",
+    "thread": "neha_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T15:00:00+05:30",
+    "text": "Mobile menu flicker ka video bhej sakti ho?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_028",
+    "scenario_id": "S04",
+    "source": "whatsapp_1on1",
+    "thread": "neha_amit",
+    "sender": "Neha",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-04T15:03:00+05:30",
+    "text": "Abhi 10 min mein screen recording bhejti hu.",
+    "attachments": []
+  },
+  {
+    "id": "em_017",
+    "scenario_id": "S04",
+    "source": "email",
+    "thread": "qa_signoff_v1",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-04T17:28:00+05:30",
+    "text": "Subject: Release v1.4 QA Sign-off\n\nHi all, all P0/P1 bugs are closed. Sign-off report attached.",
+    "attachments": [
+      "qa_signoff_v1.4.pdf"
+    ]
+  },
+  {
+    "id": "em_018",
+    "scenario_id": "S04",
+    "source": "email",
+    "thread": "qa_signoff_v1",
+    "sender": "Priya",
+    "recipients": [
+      "Neha",
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-04T17:40:00+05:30",
+    "text": "Received with thanks! We are green for staging freeze.",
+    "attachments": []
+  },
+  {
+    "id": "em_019",
+    "scenario_id": "S04",
+    "source": "email",
+    "thread": "mobile_bug_clip",
+    "sender": "Neha",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-04T15:11:00+05:30",
+    "text": "Subject: Safari Mobile Menu Flicker Clip\n\nAttaching the screen recording as discussed.",
+    "attachments": [
+      "safari_menu_flicker.mp4"
+    ]
+  },
+  {
+    "id": "em_020",
+    "scenario_id": "S04",
+    "source": "email",
+    "thread": "mobile_bug_clip",
+    "sender": "Amit",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T15:25:00+05:30",
+    "text": "Got it, reproduces cleanly. Will patch in v1.4.1.",
+    "attachments": []
+  },
+  {
+    "id": "call_001",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:00:00+05:30",
+    "text": "Good morning everyone, thanks for joining on time. Riya, we have the full demo deck and staging environment ready to walk through today.",
+    "attachments": []
+  },
+  {
+    "id": "call_002",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:00:14+05:30",
+    "text": "Morning Priya! Excited to see the updates. Before we dive into the slides, can we quickly align on the December rollout milestones and pending action items?",
+    "attachments": []
+  },
+  {
+    "id": "call_003",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:00:28+05:30",
+    "text": "Absolutely. Let's do a quick round-robin on deliverables first so nothing slips through the cracks.",
+    "attachments": []
+  },
+  {
+    "id": "call_004",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:00:40+05:30",
+    "text": "Great. From our side, our legal team reviewed the data processing addendum yesterday, and I will send the signed DPA countersigned copy by today EOD.",
+    "attachments": []
+  },
+  {
+    "id": "call_005",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:00:55+05:30",
+    "text": "That is super helpful Riya, thank you. Rahul, how is the production database migration and webhook throughput looking on our side?",
+    "attachments": []
+  },
+  {
+    "id": "call_006",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:01:08+05:30",
+    "text": "Backend services are completely stable on staging. As I mentioned on WhatsApp earlier, I already shared the Q4 SLA numbers in the deck.",
+    "attachments": []
+  },
+  {
+    "id": "call_007",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:01:22+05:30",
+    "text": "Yes, I saw those numbers this morning, the p95 latency drop from 420 milliseconds to 165 milliseconds looks fantastic.",
+    "attachments": []
+  },
+  {
+    "id": "call_008",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:01:36+05:30",
+    "text": "um yeah one thing remaining on backend is the audit log export API aaj raat tak audit log endpoint ka documentation aur sample payload bhej dunga main",
+    "attachments": []
+  },
+  {
+    "id": "call_009",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:01:52+05:30",
+    "text": "Noted. Riya, does your internal engineering team need sandbox API keys today or next week?",
+    "attachments": []
+  },
+  {
+    "id": "call_010",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:02:04+05:30",
+    "text": "If we can get sandbox credentials before Monday afternoon, our integration lead can start testing webhooks right away.",
+    "attachments": []
+  },
+  {
+    "id": "call_011",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:02:16+05:30",
+    "text": "No problem at all, sandbox API keys kal subah tak generate karke email kar dunga.",
+    "attachments": []
+  },
+  {
+    "id": "call_012",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:02:29+05:30",
+    "text": "And on the frontend dashboard, we noticed the CSV export button was behaving weirdly on older Safari versions, which we fixed yesterday.",
+    "attachments": []
+  },
+  {
+    "id": "call_013",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:02:43+05:30",
+    "text": "Oh nice! What about the custom role permissions screen? Last week we discussed adding a read-only auditor role for our finance team.",
+    "attachments": []
+  },
+  {
+    "id": "call_014",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:02:58+05:30",
+    "text": "uh right so UI components are ready parso tak read-only auditor role ka frontend flow complete ho jayega",
+    "attachments": []
+  },
+  {
+    "id": "call_015",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Karan",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:03:12+05:30",
+    "text": "Amit, just remember that the permission matrix tooltip copy still has placeholder text in two columns.",
+    "attachments": []
+  },
+  {
+    "id": "call_016",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:03:24+05:30",
+    "text": "Good point. Karan, can you drop the finalized tooltip copy in our design channel?",
+    "attachments": []
+  },
+  {
+    "id": "call_017",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Karan",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:03:35+05:30",
+    "text": "Haan final microcopy document aaj shaam tak share karta hoon",
+    "attachments": []
+  },
+  {
+    "id": "call_018",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:03:47+05:30",
+    "text": "Also guys, someone should really check how the dashboard renders on ultra-wide 4K monitors, our VP uses a 34-inch display.",
+    "attachments": []
+  },
+  {
+    "id": "call_019",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:04:01+05:30",
+    "text": "Fair point, we will definitely keep wide-screen breakpoints in mind during final polish.",
+    "attachments": []
+  },
+  {
+    "id": "call_020",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan"
+    ],
+    "timestamp": "2026-12-04T11:04:13+05:30",
+    "text": "From QA side, we ran regression across Chrome, Firefox, and Safari. All critical workflows passed.",
+    "attachments": []
+  },
+  {
+    "id": "call_021",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:04:26+05:30",
+    "text": "Do you have a summary of the load test concurrency limits? Our ops director asked about peak traffic handling.",
+    "attachments": []
+  },
+  {
+    "id": "call_022",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan"
+    ],
+    "timestamp": "2026-12-04T11:04:40+05:30",
+    "text": "We tested up to five hundred concurrent requests per second without errors. I'll try to compile a neat benchmark summary sheet by Monday.",
+    "attachments": []
+  },
+  {
+    "id": "call_023",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:04:55+05:30",
+    "text": "Thanks Neha. Riya, shall we screen-share the live walkthrough now or do you want to cover training dates first?",
+    "attachments": []
+  },
+  {
+    "id": "call_024",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:05:08+05:30",
+    "text": "Let's lock the onboarding training session date first. Our regional managers are free next Wednesday at 3 PM IST.",
+    "attachments": []
+  },
+  {
+    "id": "call_025",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:05:22+05:30",
+    "text": "Wednesday 3 PM works well for us calendar invite aur training deck aaj EOD tak bhej dungi",
+    "attachments": []
+  },
+  {
+    "id": "call_026",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:05:35+05:30",
+    "text": "Perfect. Also, don't worry about the custom SSO SAML setup for phase one, our IT team said standard Google OAuth is enough for December.",
+    "attachments": []
+  },
+  {
+    "id": "call_027",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:05:50+05:30",
+    "text": "Oh awesome, that saves us at least three days of integration overhead.",
+    "attachments": []
+  },
+  {
+    "id": "call_028",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:06:01+05:30",
+    "text": "Agreed. Karan, since we are focusing on phase one polish, let's also make sure the onboarding welcome banner matches their brand guidelines.",
+    "attachments": []
+  },
+  {
+    "id": "call_029",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Karan",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:06:15+05:30",
+    "text": "Bilkul welcome banner options kal dopahar tak Figma pe dalta hoon main",
+    "attachments": []
+  },
+  {
+    "id": "call_030",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:06:28+05:30",
+    "text": "Wonderful! Let's jump into the live screen share now, Amit please go ahead whenever you're ready.",
+    "attachments": []
+  },
+  {
+    "id": "call_031",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:06:38+05:30",
+    "text": "Sharing my screen now, let me know once the analytics overview loads.",
+    "attachments": []
+  },
+  {
+    "id": "call_032",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:06:45+05:30",
+    "text": "Yes, loud and clear, I can see the live dashboard.",
+    "attachments": []
+  },
+  {
+    "id": "call_033",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:06:54+05:30",
+    "text": "So starting from the top left KPI cards, every metric updates in real time via server-sent events.",
+    "attachments": []
+  },
+  {
+    "id": "call_034",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:07:05+05:30",
+    "text": "The responsiveness is super snappy. Can users filter by custom date ranges and export directly to PDF?",
+    "attachments": []
+  },
+  {
+    "id": "call_035",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:07:16+05:30",
+    "text": "Custom date ranges work out of the box, and PDF export uses our headless renderer.",
+    "attachments": []
+  },
+  {
+    "id": "call_036",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:07:27+05:30",
+    "text": "And every exported PDF automatically embeds the audit checksum in the footer.",
+    "attachments": []
+  },
+  {
+    "id": "call_037",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:07:38+05:30",
+    "text": "Our compliance officers are going to love that detail.",
+    "attachments": []
+  },
+  {
+    "id": "call_038",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Riya"
+    ],
+    "timestamp": "2026-12-04T11:07:48+05:30",
+    "text": "We also added automated alerts if any scheduled report fails to deliver.",
+    "attachments": []
+  },
+  {
+    "id": "call_039",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:07:59+05:30",
+    "text": "Riya, any questions on the permissions tab before Amit moves to the billing view?",
+    "attachments": []
+  },
+  {
+    "id": "call_040",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:08:10+05:30",
+    "text": "None at all, this is super intuitive.",
+    "attachments": []
+  },
+  {
+    "id": "call_041",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:08:20+05:30",
+    "text": "Great, switching over to the usage and billing breakdown tab now.",
+    "attachments": []
+  },
+  {
+    "id": "call_042",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:08:32+05:30",
+    "text": "Can we hide the internal cost column for non-admin workspace members?",
+    "attachments": []
+  },
+  {
+    "id": "call_043",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:08:43+05:30",
+    "text": "haan aaj shaam tak role-based column visibility add ho jayegi",
+    "attachments": []
+  },
+  {
+    "id": "call_044",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:08:50+05:30",
+    "text": "And Riya as I said earlier, I will send that audit log API spec tonight for sure.",
+    "attachments": []
+  },
+  {
+    "id": "call_045",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:08:58+05:30",
+    "text": "Awesome. That covers the full walkthrough cleanly, let's wrap up here.",
+    "attachments": []
+  },
+  {
+    "id": "call_046",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Riya",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:09:08+05:30",
+    "text": "Thanks team, really impressed with the progress this week!",
+    "attachments": []
+  },
+  {
+    "id": "call_047",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:09:18+05:30",
+    "text": "Thank you Riya, speak soon!",
+    "attachments": []
+  },
+  {
+    "id": "call_048",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Karan",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:09:26+05:30",
+    "text": "Thanks everyone, bye!",
+    "attachments": []
+  },
+  {
+    "id": "call_049",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan"
+    ],
+    "timestamp": "2026-12-04T11:09:34+05:30",
+    "text": "Bye Riya, have a great weekend.",
+    "attachments": []
+  },
+  {
+    "id": "call_050",
+    "scenario_id": "S05",
+    "source": "call",
+    "thread": "client_sync_dec4",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T11:09:45+05:30",
+    "text": "Thanks everyone, disconnecting now.",
+    "attachments": []
+  },
+  {
+    "id": "em_021",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "dpa_countersigned",
+    "sender": "Riya",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T17:15:00+05:30",
+    "text": "Subject: Countersigned DPA\n\nHi Priya, please find our signed DPA attached.",
+    "attachments": [
+      "Ora_DPA_Signed.pdf"
+    ]
+  },
+  {
+    "id": "em_022",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "training_invite",
+    "sender": "Priya",
+    "recipients": [
+      "Riya",
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-04T17:45:00+05:30",
+    "text": "Subject: Onboarding Training Deck & Invite\n\nHi Riya, sent the calendar invite for Wednesday 3 PM and attached the training slides.",
+    "attachments": [
+      "onboarding_training_v1.pdf"
+    ]
+  },
+  {
+    "id": "em_023",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "audit_api_docs",
+    "sender": "Rahul",
+    "recipients": [
+      "Riya",
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T20:30:00+05:30",
+    "text": "Subject: Audit Log Export API Spec & Sample Payload\n\nHi Riya, sharing the OpenAPI spec and JSON sample payload as discussed on our call.",
+    "attachments": [
+      "audit_log_spec.yaml",
+      "sample_payload.json"
+    ]
+  },
+  {
+    "id": "em_024",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "sandbox_keys",
+    "sender": "Rahul",
+    "recipients": [
+      "Riya"
+    ],
+    "timestamp": "2026-12-05T08:40:00+05:30",
+    "text": "Subject: Sandbox API Credentials\n\nHi Riya, your sandbox API keys are provisioned and attached in the encrypted archive.",
+    "attachments": [
+      "sandbox_keys.zip"
+    ]
+  },
+  {
+    "id": "em_025",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "sandbox_keys",
+    "sender": "Riya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T09:15:00+05:30",
+    "text": "Received and verified, our integration lead is testing now.",
+    "attachments": []
+  },
+  {
+    "id": "em_026",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "release_notes",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-05T10:00:00+05:30",
+    "text": "Team, client release notes bhi publish karni hain Monday deployment se pehle.",
+    "attachments": []
+  },
+  {
+    "id": "em_027",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "release_notes",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-05T10:20:00+05:30",
+    "text": "I will draft the v1.4 release notes and share for review by tomorrow evening.",
+    "attachments": []
+  },
+  {
+    "id": "em_028",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "release_notes",
+    "sender": "Neha",
+    "recipients": [
+      "Priya",
+      "Rahul",
+      "Amit"
+    ],
+    "timestamp": "2026-12-06T17:10:00+05:30",
+    "text": "Subject: Draft v1.4 Release Notes\n\nHi all, attached is the draft release notes document.",
+    "attachments": [
+      "release_notes_v1.4_draft.docx"
+    ]
+  },
+  {
+    "id": "em_029",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "infra_checklist",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T11:00:00+05:30",
+    "text": "Priya, SSL certificate auto-renewal verified on prod load balancer.",
+    "attachments": []
+  },
+  {
+    "id": "em_030",
+    "scenario_id": "S06",
+    "source": "email",
+    "thread": "infra_checklist",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T11:10:00+05:30",
+    "text": "Perfect, thanks for confirming.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_045",
+    "scenario_id": "S06",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Karan",
+    "recipients": [
+      "Amit",
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T17:50:00+05:30",
+    "text": "Tooltip microcopy doc shared on Notion, link pinned in channel.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_046",
+    "scenario_id": "S06",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Riya"
+    ],
+    "timestamp": "2026-12-04T17:55:00+05:30",
+    "text": "Role-based billing column visibility PR merged and deployed.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_047",
+    "scenario_id": "S06",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-05T12:00:00+05:30",
+    "text": "Monday subah 8 baje prod deployment window book kiya hai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_048",
+    "scenario_id": "S06",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-05T12:05:00+05:30",
+    "text": "Deployment runbook aur rollback script Sunday raat tak ready mil jayega ops repo mein.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_049",
+    "scenario_id": "S06",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul",
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T12:08:00+05:30",
+    "text": "Haan haan, main hi poora prod server deploy karunga akele 🙄",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_049b",
+    "scenario_id": "S06",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit"
+    ],
+    "timestamp": "2026-12-06T14:00:00+05:30",
+    "text": "Priya as I mentioned yesterday, runbook Sunday raat tak push kar dunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_050",
+    "scenario_id": "S06",
+    "source": "whatsapp_group",
+    "thread": "core_team",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Amit"
+    ],
+    "timestamp": "2026-12-06T20:15:00+05:30",
+    "text": "Deployment runbook and rollback scripts tested and committed to ops repo.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_029",
+    "scenario_id": "S06",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T15:00:00+05:30",
+    "text": "Rahul, Redis cache eviction policy check kar liya?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_030",
+    "scenario_id": "S06",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T15:04:00+05:30",
+    "text": "Abhi 1 hour mein prod config verify karke batata hu.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_031",
+    "scenario_id": "S06",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T15:50:00+05:30",
+    "text": "Checked, LRU policy set properly with 4GB cap.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_032",
+    "scenario_id": "S06",
+    "source": "whatsapp_1on1",
+    "thread": "priya_karan",
+    "sender": "Priya",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-05T16:00:00+05:30",
+    "text": "Karan, App Store screenshot banners bhi update karne hain kya?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_033",
+    "scenario_id": "S06",
+    "source": "whatsapp_1on1",
+    "thread": "priya_karan",
+    "sender": "Karan",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T16:06:00+05:30",
+    "text": "Try karunga next Monday tak naye screenshots export karne ka.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_034",
+    "scenario_id": "S06",
+    "source": "whatsapp_1on1",
+    "thread": "priya_karan",
+    "sender": "Priya",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-05T16:10:00+05:30",
+    "text": "No hurry, post-launch bhi chalega.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_051",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T19:00:00+05:30",
+    "text": "Guys Saturday evening turf football ka plan banayein kya?",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_052",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Rahul",
+    "recipients": [
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T19:04:00+05:30",
+    "text": "In! Andheri turf slot kal subah tak book ho jayega.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_053",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Karan",
+    "recipients": [
+      "Amit",
+      "Rahul",
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T19:07:00+05:30",
+    "text": "Main bhi aaunga, extra bibs le aaunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_054",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Neha",
+    "recipients": [
+      "Amit",
+      "Rahul",
+      "Karan"
+    ],
+    "timestamp": "2026-12-03T19:10:00+05:30",
+    "text": "Energy drinks aur water bottles Saturday ko meri taraf se.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_054b",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-03T19:12:00+05:30",
+    "text": "Shayad Rohit bhi join karega agar uski flight time pe land hui toh.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_055",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Rahul",
+    "recipients": [
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T08:30:00+05:30",
+    "text": "Turf booked for Saturday 7 PM! Receipt group mein daal di.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_056",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T08:35:00+05:30",
+    "text": "Splitwise pe add kar dena bhai.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_057",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Rahul",
+    "recipients": [
+      "Amit",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T08:37:00+05:30",
+    "text": "Haan aaj shaam tak Splitwise pe expense daal dunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_058",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Neha",
+    "recipients": [
+      "Amit",
+      "Rahul",
+      "Karan"
+    ],
+    "timestamp": "2026-12-05T18:40:00+05:30",
+    "text": "Gatorade aur paani leke pahunch gayi hu gate pe.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_059",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Karan",
+    "recipients": [
+      "Neha",
+      "Amit",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T18:42:00+05:30",
+    "text": "Parking mein hu, 2 min mein aaya.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_060",
+    "scenario_id": "S07",
+    "source": "whatsapp_group",
+    "thread": "casual_hangout",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul",
+      "Karan",
+      "Neha"
+    ],
+    "timestamp": "2026-12-05T20:30:00+05:30",
+    "text": "Kya match tha bhai log, kal legs dard karenge 😂",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_035",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "amit_karan",
+    "sender": "Karan",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-04T21:00:00+05:30",
+    "text": "Bhai woh mechanical keyboard switch tester bhej dena kal office aate waqt.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_036",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "amit_karan",
+    "sender": "Amit",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-04T21:05:00+05:30",
+    "text": "Haan kal subah bag mein rakh lunga pakka.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_037",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "amit_karan",
+    "sender": "Karan",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-05T07:45:00+05:30",
+    "text": "Bhai aaj WFH kar raha hu, switch tester rehne de abhi mat laana.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_038",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "amit_karan",
+    "sender": "Amit",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-05T07:50:00+05:30",
+    "text": "Cool, Monday ko le aaunga.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_039",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_amit",
+    "sender": "Rahul",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-05T21:15:00+05:30",
+    "text": "Bhai Uber split ka 340 bhej dena.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_040",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T21:20:00+05:30",
+    "text": "Abhi UPI kar raha hu 5 min mein.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_041",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_amit",
+    "sender": "Amit",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T21:23:00+05:30",
+    "text": "Sent on GPay, check kar.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_042",
+    "scenario_id": "S07",
+    "source": "whatsapp_1on1",
+    "thread": "rahul_amit",
+    "sender": "Rahul",
+    "recipients": [
+      "Amit"
+    ],
+    "timestamp": "2026-12-05T21:24:00+05:30",
+    "text": "Mil gaya, thanks!",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_061",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul",
+      "Amit",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T16:00:00+05:30",
+    "text": "Two pending items for Monday: staging cleanup script aur client billing CSV.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_062",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T16:03:00+05:30",
+    "text": "Staging cleanup script kal shaam tak run karta hoon.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_063",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-04T16:05:00+05:30",
+    "text": "Aur client billing CSV bhi kal shaam tak generate karke mail pe bhejta hoon.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_064",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Neha",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-04T16:10:00+05:30",
+    "text": "Staging cleanup se pehle snapshots backup le lena.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_064b",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Karan",
+    "recipients": [
+      "Rahul",
+      "Neha"
+    ],
+    "timestamp": "2026-12-04T16:12:00+05:30",
+    "text": "Zaroor, bina backup liye hi prod DB drop kar dete hain, maza aayega 🙄",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_065",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya",
+      "Neha"
+    ],
+    "timestamp": "2026-12-05T17:15:00+05:30",
+    "text": "Priya, staging cleanup kal nahi, next Monday subah tak karunga kyunki Neha ke logs abhi archive ho rahe.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_066",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T17:20:00+05:30",
+    "text": "Makes sense, billing CSV bhej de bas aaj.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_067",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T17:46:00+05:30",
+    "text": "Checked the DM attachment, looks good.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_068",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Amit",
+    "recipients": [
+      "Priya",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T17:50:00+05:30",
+    "text": "Can someone also archive the old Jira sprint board?",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_069",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Priya",
+    "recipients": [
+      "Amit",
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T17:55:00+05:30",
+    "text": "सोमवार को मैं पुराना Jira sprint board close कर दूंगी.",
+    "attachments": []
+  },
+  {
+    "id": "wa_g_070",
+    "scenario_id": "S08",
+    "source": "whatsapp_group",
+    "thread": "ops_handoff",
+    "sender": "Amit",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T17:56:00+05:30",
+    "text": "Thanks Priya!",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_043",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T17:44:00+05:30",
+    "text": "Billing CSV mail kar diya hai with Nov-Dec reconciled rows.",
+    "attachments": [
+      "client_billing_dec.csv"
+    ]
+  },
+  {
+    "id": "wa_1_044",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T17:48:00+05:30",
+    "text": "Downloaded and verified, numbers match Stripe payout.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_045",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Rahul",
+    "recipients": [
+      "Priya"
+    ],
+    "timestamp": "2026-12-05T18:05:00+05:30",
+    "text": "Kal shaam ko deploy dry-run karenge kya?",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_046",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "priya_rahul",
+    "sender": "Priya",
+    "recipients": [
+      "Rahul"
+    ],
+    "timestamp": "2026-12-05T18:08:00+05:30",
+    "text": "Nahi, Sunday evening chill rakhte hain, Monday 8 AM sharp milte hain.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_047",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "neha_karan",
+    "sender": "Karan",
+    "recipients": [
+      "Neha"
+    ],
+    "timestamp": "2026-12-06T11:00:00+05:30",
+    "text": "Neha dark mode icons check kiye staging pe? Shayad aaj raat ek minor padding tweak karu.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_048",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "neha_karan",
+    "sender": "Neha",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-06T11:05:00+05:30",
+    "text": "Haan sab sharp dikh rahe hain, zero broken assets.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_049",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "neha_karan",
+    "sender": "Neha",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-06T11:07:00+05:30",
+    "text": "Badhiya, ab Monday launch ka wait hai bas.",
+    "attachments": []
+  },
+  {
+    "id": "wa_1_050",
+    "scenario_id": "S08",
+    "source": "whatsapp_1on1",
+    "thread": "neha_karan",
+    "sender": "Neha",
+    "recipients": [
+      "Karan"
+    ],
+    "timestamp": "2026-12-06T11:09:00+05:30",
+    "text": "Yep, fingers crossed!",
+    "attachments": []
+  }
+]

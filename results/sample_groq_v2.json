@@ -1,0 +1,347 @@
+[
+  {
+    "message_id": "wa_g_002",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_002",
+        "owner": "Rahul",
+        "counterparty": "Priya",
+        "action": "extract and send latency numbers",
+        "due_raw": "aaj shaam tak",
+        "due": "2026-12-01T18:00:00+05:30",
+        "source_span": "latency numbers aaj shaam tak nikal ke bhejta hoon",
+        "hedged": false,
+        "confidence": 0.96
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\":[{\"owner\":\"Rahul\",\"counterparty\":\"Priya\",\"action\":\"extract and send latency numbers\",\"due_raw\":\"aaj shaam tak\",\"source_span\":\"latency numbers aaj shaam tak nikal ke bhejta hoon\",\"hedged\":false,\"confidence\":0.96}]}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 1.436628,
+    "llm_latency_seconds": 1.083705,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2443,
+    "output_tokens": 384
+  },
+  {
+    "message_id": "wa_g_003",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": []}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 0.845804,
+    "llm_latency_seconds": 0.59539,
+    "rate_limit_wait_seconds": 0.0,
+    "request_count": 1,
+    "retry_count": 0,
+    "input_tokens": 2506,
+    "output_tokens": 134
+  },
+  {
+    "message_id": "wa_g_006",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": []}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 5.832811,
+    "llm_latency_seconds": 5.580033,
+    "rate_limit_wait_seconds": 5.001981,
+    "request_count": 3,
+    "retry_count": 0,
+    "input_tokens": 2705,
+    "output_tokens": 202
+  },
+  {
+    "message_id": "wa_g_008b",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": []}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 21.528412,
+    "llm_latency_seconds": 21.249357,
+    "rate_limit_wait_seconds": 20.501051,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2763,
+    "output_tokens": 166
+  },
+  {
+    "message_id": "em_003",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "em_003",
+        "owner": "Priya",
+        "counterparty": "Riya",
+        "action": "ensure Rahul adds the Q4 SLA table to the deck",
+        "due_raw": "before Thursday EOD",
+        "due": "2026-12-03T18:00:00+05:30",
+        "source_span": "I'll make sure Rahul adds the Q4 SLA table before Thursday EOD",
+        "hedged": false,
+        "confidence": 0.94
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\":[{\"owner\":\"Priya\",\"counterparty\":\"Riya\",\"action\":\"ensure Rahul adds the Q4 SLA table to the deck\",\"due_raw\":\"before Thursday EOD\",\"source_span\":\"I'll make sure Rahul adds the Q4 SLA table before Thursday EOD\",\"hedged\":false,\"confidence\":0.94}]}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 19.740071,
+    "llm_latency_seconds": 19.46585,
+    "rate_limit_wait_seconds": 18.500831,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2524,
+    "output_tokens": 375
+  },
+  {
+    "message_id": "wa_g_010",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_010",
+        "owner": "Amit",
+        "counterparty": "Priya",
+        "action": "draft the case study slide",
+        "due_raw": "aaj EOD tak",
+        "due": "2026-12-02T18:00:00+05:30",
+        "source_span": "try karunga aaj EOD tak draft dene ka",
+        "hedged": true,
+        "confidence": 0.92
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\":[{\"owner\":\"Amit\",\"counterparty\":\"Priya\",\"action\":\"draft the case study slide\",\"due_raw\":\"aaj EOD tak\",\"source_span\":\"try karunga aaj EOD tak draft dene ka\",\"hedged\":true,\"confidence\":0.92}]}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 25.793948,
+    "llm_latency_seconds": 25.52405,
+    "rate_limit_wait_seconds": 24.500713,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2753,
+    "output_tokens": 395
+  },
+  {
+    "message_id": "wa_g_016",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "wa_g_016",
+        "owner": "Rahul",
+        "counterparty": "Amit",
+        "action": "add rate-limit headers to the PR",
+        "due_raw": null,
+        "due": null,
+        "source_span": "rate-limit headers bhi daal dunga usi PR mein",
+        "hedged": false,
+        "confidence": 0.97
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\":[{\"owner\":\"Rahul\",\"counterparty\":\"Amit\",\"action\":\"add rate-limit headers to the PR\",\"due_raw\":null,\"source_span\":\"rate-limit headers bhi daal dunga usi PR mein\",\"hedged\":false,\"confidence\":0.97}]}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 20.05968,
+    "llm_latency_seconds": 19.788917,
+    "rate_limit_wait_seconds": 18.500416,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2548,
+    "output_tokens": 408
+  },
+  {
+    "message_id": "wa_g_017",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": []}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 24.646604,
+    "llm_latency_seconds": 24.386883,
+    "rate_limit_wait_seconds": 23.50063,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2616,
+    "output_tokens": 234
+  },
+  {
+    "message_id": "call_dev_08",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "call_dev_08",
+        "owner": "Neha",
+        "counterparty": "Priya",
+        "action": "update staging smoke checklist",
+        "due_raw": "kal dopahar tak",
+        "due": "2026-12-03T14:00:00+05:30",
+        "source_span": "Main try karungi kal dopahar tak staging smoke checklist update karne ka",
+        "hedged": true,
+        "confidence": 0.92
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\":[{\"owner\":\"Neha\",\"counterparty\":\"Priya\",\"action\":\"update staging smoke checklist\",\"due_raw\":\"kal dopahar tak\",\"source_span\":\"Main try karungi kal dopahar tak staging smoke checklist update karne ka\",\"hedged\":true,\"confidence\":0.92}]}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 20.768006,
+    "llm_latency_seconds": 20.499034,
+    "rate_limit_wait_seconds": 19.500733,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2771,
+    "output_tokens": 334
+  },
+  {
+    "message_id": "wa_g_011",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": []}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 22.633424,
+    "llm_latency_seconds": 22.367175,
+    "rate_limit_wait_seconds": 21.501102,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2759,
+    "output_tokens": 316
+  },
+  {
+    "message_id": "wa_g_020",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": []}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 24.71678,
+    "llm_latency_seconds": 24.437875,
+    "rate_limit_wait_seconds": 23.500451,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2743,
+    "output_tokens": 306
+  },
+  {
+    "message_id": "wa_1_011",
+    "success": true,
+    "promises": [],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\": []}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 22.26212,
+    "llm_latency_seconds": 21.984424,
+    "rate_limit_wait_seconds": 21.000663,
+    "request_count": 3,
+    "retry_count": 0,
+    "input_tokens": 2567,
+    "output_tokens": 264
+  },
+  {
+    "message_id": "em_010",
+    "success": true,
+    "promises": [
+      {
+        "message_id": "em_010",
+        "owner": "Rahul",
+        "counterparty": "Riya",
+        "action": "share the OAuth token lifecycle document",
+        "due_raw": "by next Monday",
+        "due": "2026-12-07T18:00:00+05:30",
+        "source_span": "I will share the OAuth token lifecycle document by next Monday",
+        "hedged": false,
+        "confidence": 0.98
+      }
+    ],
+    "rejected_predictions": [],
+    "warnings": [],
+    "error": null,
+    "raw_responses": [
+      "{\"promises\":[{\"owner\":\"Rahul\",\"counterparty\":\"Riya\",\"action\":\"share the OAuth token lifecycle document\",\"due_raw\":\"by next Monday\",\"source_span\":\"I will share the OAuth token lifecycle document by next Monday\",\"hedged\":false,\"confidence\":0.98}]}"
+    ],
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "prompt_version": "v2",
+    "total_latency_seconds": 17.495452,
+    "llm_latency_seconds": 17.216733,
+    "rate_limit_wait_seconds": 16.501083,
+    "request_count": 2,
+    "retry_count": 0,
+    "input_tokens": 2427,
+    "output_tokens": 214
+  }
+]

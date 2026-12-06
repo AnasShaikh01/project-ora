@@ -1,0 +1,218 @@
+[
+  {
+    "message_id": "wa_g_009",
+    "promise_id": "P002",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_011",
+    "promise_id": "P004",
+    "event": "rescheduled",
+    "new_due_iso": "2026-12-03T09:00:00+05:30"
+  },
+  {
+    "message_id": "wa_1_003",
+    "promise_id": "P005",
+    "event": "cancelled",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_1_006",
+    "promise_id": "P004",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_000",
+    "promise_id": "P001",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_001",
+    "promise_id": "P003",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_004",
+    "promise_id": "P007",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_005",
+    "promise_id": "P006",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_018",
+    "promise_id": "P008",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_018",
+    "promise_id": "P009",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_022",
+    "promise_id": "P010",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_007",
+    "promise_id": "P011",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_027",
+    "promise_id": "P017",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_031",
+    "promise_id": "P018",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_013",
+    "promise_id": "P020",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_037",
+    "promise_id": "P024",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_039",
+    "promise_id": "P025",
+    "event": "rescheduled",
+    "new_due_iso": "2026-12-04T09:00:00+05:30"
+  },
+  {
+    "message_id": "wa_g_042",
+    "promise_id": "P025",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_1_025",
+    "promise_id": "P028",
+    "event": "cancelled",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_017",
+    "promise_id": "P027",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_019",
+    "promise_id": "P029",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_021",
+    "promise_id": "P031",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_022",
+    "promise_id": "P037",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_023",
+    "promise_id": "P032",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_024",
+    "promise_id": "P033",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "em_028",
+    "promise_id": "P040",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_045",
+    "promise_id": "P035",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_046",
+    "promise_id": "P039",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_050",
+    "promise_id": "P041",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_1_031",
+    "promise_id": "P042",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_055",
+    "promise_id": "P044",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_058",
+    "promise_id": "P047",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_1_037",
+    "promise_id": "P049",
+    "event": "cancelled",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_1_041",
+    "promise_id": "P051",
+    "event": "done",
+    "new_due_iso": null
+  },
+  {
+    "message_id": "wa_g_065",
+    "promise_id": "P052",
+    "event": "rescheduled",
+    "new_due_iso": "2026-12-07T09:00:00+05:30"
+  },
+  {
+    "message_id": "wa_1_043",
+    "promise_id": "P053",
+    "event": "done",
+    "new_due_iso": null
+  }
+]
