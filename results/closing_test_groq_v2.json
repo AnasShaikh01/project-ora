@@ -1,0 +1,1591 @@
+{
+  "metadata": {
+    "run_at": "2026-12-07T15:19:16.912998+00:00",
+    "split": "test",
+    "extraction_mode": "live",
+    "replay_source": null,
+    "completed": false,
+    "halted_scenario_id": "S03",
+    "halted_message_id": "em_014",
+    "halted_reason": "Quota exhausted during extraction on message 'em_014': QuotaExhaustedError (TPD): Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01k5gq9xe8eb2byrkd9dzfbgft` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198883, Requested 3204. Please try again in 15m1.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "total_split_messages": 154,
+    "processed_message_count": 17,
+    "replayed_message_count": 0,
+    "scenario_count": 1,
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "extraction_prompt_version": "v2",
+    "confirmed_free_tier_or_local": true
+  },
+  "summary": {
+    "total_raw_extracted_promises": 5,
+    "total_registered_promises": 5,
+    "total_closing_events": 3,
+    "closing_llm_calls_skipped": 4,
+    "failed_extraction_inferences": 0,
+    "failed_closing_inferences": 0,
+    "actual_execution_wall_clock_seconds": 78.600238,
+    "original_replayed_extraction": {
+      "replayed_messages": 0,
+      "benchmark_latency_seconds": 0.0,
+      "llm_latency_seconds": 0.0,
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    "cached_inference": {
+      "extraction_cache_hits": 14,
+      "closing_cache_hits": 10,
+      "benchmark_latency_seconds": 211.414336,
+      "input_tokens": 56045,
+      "output_tokens": 5927
+    },
+    "actual_fresh_api_inference": {
+      "extraction_live_requests": 6,
+      "closing_live_requests": 4,
+      "execution_latency_seconds": 67.138038,
+      "llm_latency_seconds": 63.94526,
+      "input_tokens": 14017,
+      "output_tokens": 1867,
+      "estimated_metered_cost_usd": 0.002335
+    },
+    "estimated_full_end_to_end_uncached": {
+      "total_latency_seconds": 278.552374,
+      "median_latency_per_message_seconds": 8.897228,
+      "median_closing_latency_per_active_message_seconds": 7.638473,
+      "input_tokens": 70062,
+      "output_tokens": 7794,
+      "estimated_total_cost_usd": 0.010903,
+      "estimated_cost_per_1k_messages_usd": 0.641353
+    },
+    "actual_expenditure_usd": 0.0
+  },
+  "raw_extracted_promises": [
+    {
+      "message_id": "wa_g_025",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "fix contrast tokens",
+      "due_raw": "aaj EOD tak",
+      "due": "2026-12-01T18:00:00+05:30",
+      "source_span": "contrast tokens aaj EOD tak fix kardunga bhai",
+      "hedged": false,
+      "confidence": 0.98
+    },
+    {
+      "message_id": "wa_g_028",
+      "owner": "Amit",
+      "counterparty": null,
+      "action": "implement responsive grid Tailwind classes",
+      "due_raw": "कल सुबह तक",
+      "due": "2026-12-03T09:00:00+05:30",
+      "source_span": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी.",
+      "hedged": false,
+      "confidence": 0.98
+    },
+    {
+      "message_id": "wa_g_030",
+      "owner": "Amit",
+      "counterparty": "Karan",
+      "action": "keep modal padding 24px",
+      "due_raw": null,
+      "due": null,
+      "source_span": "modal padding 24px hi rakhunga",
+      "hedged": false,
+      "confidence": 0.97
+    },
+    {
+      "message_id": "wa_1_018",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "send the zip via mail",
+      "due_raw": "in 3 hours",
+      "due": "2026-12-03T16:05:00+05:30",
+      "source_span": "zip in 3 hours mail pe bhejta hoon",
+      "hedged": false,
+      "confidence": 0.98
+    },
+    {
+      "message_id": "wa_1_020",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "export the Lottie JSON",
+      "due_raw": "tonight",
+      "due": "2026-12-03T21:00:00+05:30",
+      "source_span": "I'll try to export the Lottie JSON tonight",
+      "hedged": true,
+      "confidence": 0.95
+    }
+  ],
+  "registered_promises": [
+    {
+      "message_id": "wa_g_025",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "fix contrast tokens",
+      "due_raw": "aaj EOD tak",
+      "due": "2026-12-01T18:00:00+05:30",
+      "source_span": "contrast tokens aaj EOD tak fix kardunga bhai",
+      "hedged": false,
+      "confidence": 0.98
+    },
+    {
+      "message_id": "wa_g_028",
+      "owner": "Amit",
+      "counterparty": null,
+      "action": "implement responsive grid Tailwind classes",
+      "due_raw": "कल सुबह तक",
+      "due": "2026-12-03T09:00:00+05:30",
+      "source_span": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी.",
+      "hedged": false,
+      "confidence": 0.98
+    },
+    {
+      "message_id": "wa_g_030",
+      "owner": "Amit",
+      "counterparty": "Karan",
+      "action": "keep modal padding 24px",
+      "due_raw": null,
+      "due": null,
+      "source_span": "modal padding 24px hi rakhunga",
+      "hedged": false,
+      "confidence": 0.97
+    },
+    {
+      "message_id": "wa_1_018",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "send the zip via mail",
+      "due_raw": "in 3 hours",
+      "due": "2026-12-03T16:05:00+05:30",
+      "source_span": "zip in 3 hours mail pe bhejta hoon",
+      "hedged": false,
+      "confidence": 0.98
+    },
+    {
+      "message_id": "wa_1_020",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "export the Lottie JSON",
+      "due_raw": "tonight",
+      "due": "2026-12-03T21:00:00+05:30",
+      "source_span": "I'll try to export the Lottie JSON tonight",
+      "hedged": true,
+      "confidence": 0.95
+    }
+  ],
+  "predicted_events": [
+    {
+      "message_id": "wa_g_027",
+      "promise_id": "pred_S03_57c060d7c5",
+      "event": "done",
+      "new_due_iso": null,
+      "source_span": "Contrast tokens updated and published to library.",
+      "new_due_raw": null,
+      "confidence": 0.99
+    },
+    {
+      "message_id": "wa_g_031",
+      "promise_id": "pred_S03_3ec047ec10",
+      "event": "done",
+      "new_due_iso": null,
+      "source_span": "Responsive grid PR merged to dev.",
+      "new_due_raw": null,
+      "confidence": 0.99
+    },
+    {
+      "message_id": "em_013",
+      "promise_id": "pred_S03_8d429c4198",
+      "event": "done",
+      "new_due_iso": null,
+      "source_span": "attached is the optimized 24px SVG icon set.",
+      "new_due_raw": null,
+      "confidence": 0.99
+    }
+  ],
+  "final_registry": [
+    {
+      "message_id": "wa_g_025",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "fix contrast tokens",
+      "due_raw": "aaj EOD tak",
+      "due": "2026-12-01T18:00:00+05:30",
+      "source_span": "contrast tokens aaj EOD tak fix kardunga bhai",
+      "hedged": false,
+      "confidence": 0.98,
+      "promise_id": "pred_S03_57c060d7c5",
+      "scenario_id": "S03",
+      "source": "whatsapp_group",
+      "thread": "design_ux",
+      "created_at": "2026-12-01T15:14:00+05:30",
+      "sequence_index": 0,
+      "original_due": "2026-12-01T18:00:00+05:30",
+      "original_due_raw": "aaj EOD tak",
+      "status": "done",
+      "history": [
+        {
+          "message_id": "wa_g_025",
+          "timestamp": "2026-12-01T15:14:00+05:30",
+          "event": "created",
+          "status_after": "pending",
+          "due_iso": "2026-12-01T18:00:00+05:30",
+          "source_span": "contrast tokens aaj EOD tak fix kardunga bhai"
+        },
+        {
+          "message_id": "wa_g_027",
+          "timestamp": "2026-12-01T17:50:00+05:30",
+          "event": "done",
+          "status_after": "done",
+          "due_iso": "2026-12-01T18:00:00+05:30",
+          "source_span": "Contrast tokens updated and published to library."
+        }
+      ]
+    },
+    {
+      "message_id": "wa_g_028",
+      "owner": "Amit",
+      "counterparty": null,
+      "action": "implement responsive grid Tailwind classes",
+      "due_raw": "कल सुबह तक",
+      "due": "2026-12-03T09:00:00+05:30",
+      "source_span": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी.",
+      "hedged": false,
+      "confidence": 0.98,
+      "promise_id": "pred_S03_3ec047ec10",
+      "scenario_id": "S03",
+      "source": "whatsapp_group",
+      "thread": "design_ux",
+      "created_at": "2026-12-02T11:10:00+05:30",
+      "sequence_index": 1,
+      "original_due": "2026-12-03T09:00:00+05:30",
+      "original_due_raw": "कल सुबह तक",
+      "status": "done",
+      "history": [
+        {
+          "message_id": "wa_g_028",
+          "timestamp": "2026-12-02T11:10:00+05:30",
+          "event": "created",
+          "status_after": "pending",
+          "due_iso": "2026-12-03T09:00:00+05:30",
+          "source_span": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी."
+        },
+        {
+          "message_id": "wa_g_031",
+          "timestamp": "2026-12-03T08:55:00+05:30",
+          "event": "done",
+          "status_after": "done",
+          "due_iso": "2026-12-03T09:00:00+05:30",
+          "source_span": "Responsive grid PR merged to dev."
+        }
+      ]
+    },
+    {
+      "message_id": "wa_g_030",
+      "owner": "Amit",
+      "counterparty": "Karan",
+      "action": "keep modal padding 24px",
+      "due_raw": null,
+      "due": null,
+      "source_span": "modal padding 24px hi rakhunga",
+      "hedged": false,
+      "confidence": 0.97,
+      "promise_id": "pred_S03_48c38d1e29",
+      "scenario_id": "S03",
+      "source": "whatsapp_group",
+      "thread": "design_ux",
+      "created_at": "2026-12-02T11:18:00+05:30",
+      "sequence_index": 2,
+      "original_due": null,
+      "original_due_raw": null,
+      "status": "pending",
+      "history": [
+        {
+          "message_id": "wa_g_030",
+          "timestamp": "2026-12-02T11:18:00+05:30",
+          "event": "created",
+          "status_after": "pending",
+          "due_iso": null,
+          "source_span": "modal padding 24px hi rakhunga"
+        }
+      ]
+    },
+    {
+      "message_id": "wa_1_018",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "send the zip via mail",
+      "due_raw": "in 3 hours",
+      "due": "2026-12-03T16:05:00+05:30",
+      "source_span": "zip in 3 hours mail pe bhejta hoon",
+      "hedged": false,
+      "confidence": 0.98,
+      "promise_id": "pred_S03_8d429c4198",
+      "scenario_id": "S03",
+      "source": "whatsapp_1on1",
+      "thread": "karan_amit",
+      "created_at": "2026-12-03T13:05:00+05:30",
+      "sequence_index": 3,
+      "original_due": "2026-12-03T16:05:00+05:30",
+      "original_due_raw": "in 3 hours",
+      "status": "done",
+      "history": [
+        {
+          "message_id": "wa_1_018",
+          "timestamp": "2026-12-03T13:05:00+05:30",
+          "event": "created",
+          "status_after": "pending",
+          "due_iso": "2026-12-03T16:05:00+05:30",
+          "source_span": "zip in 3 hours mail pe bhejta hoon"
+        },
+        {
+          "message_id": "em_013",
+          "timestamp": "2026-12-03T15:48:00+05:30",
+          "event": "done",
+          "status_after": "done",
+          "due_iso": "2026-12-03T16:05:00+05:30",
+          "source_span": "attached is the optimized 24px SVG icon set."
+        }
+      ]
+    },
+    {
+      "message_id": "wa_1_020",
+      "owner": "Karan",
+      "counterparty": "Amit",
+      "action": "export the Lottie JSON",
+      "due_raw": "tonight",
+      "due": "2026-12-03T21:00:00+05:30",
+      "source_span": "I'll try to export the Lottie JSON tonight",
+      "hedged": true,
+      "confidence": 0.95,
+      "promise_id": "pred_S03_84596b485a",
+      "scenario_id": "S03",
+      "source": "whatsapp_1on1",
+      "thread": "karan_amit",
+      "created_at": "2026-12-03T13:10:00+05:30",
+      "sequence_index": 4,
+      "original_due": "2026-12-03T21:00:00+05:30",
+      "original_due_raw": "tonight",
+      "status": "pending",
+      "history": [
+        {
+          "message_id": "wa_1_020",
+          "timestamp": "2026-12-03T13:10:00+05:30",
+          "event": "created",
+          "status_after": "pending",
+          "due_iso": "2026-12-03T21:00:00+05:30",
+          "source_span": "I'll try to export the Lottie JSON tonight"
+        }
+      ]
+    }
+  ],
+  "message_results": [
+    {
+      "message_id": "wa_g_023",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_023",
+        "success": true,
+        "skipped_llm": true,
+        "candidate_count": 0,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 1.3e-05,
+        "execution_latency_seconds": 1.3e-05,
+        "llm_latency_seconds": 0.0,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 0,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "extraction": {
+        "message_id": "wa_g_023",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 0.916499,
+        "execution_latency_seconds": 0.003054,
+        "llm_latency_seconds": 0.914778,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2373,
+        "output_tokens": 75
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_g_024",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_024",
+        "success": true,
+        "skipped_llm": true,
+        "candidate_count": 0,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 2.1e-05,
+        "execution_latency_seconds": 2.1e-05,
+        "llm_latency_seconds": 0.0,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 0,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "extraction": {
+        "message_id": "wa_g_024",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 0.622479,
+        "execution_latency_seconds": 0.000886,
+        "llm_latency_seconds": 0.622249,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2427,
+        "output_tokens": 72
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_g_025",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_025",
+        "success": true,
+        "skipped_llm": true,
+        "candidate_count": 0,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 1e-05,
+        "execution_latency_seconds": 1e-05,
+        "llm_latency_seconds": 0.0,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 0,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "extraction": {
+        "message_id": "wa_g_025",
+        "success": true,
+        "promises": [
+          {
+            "message_id": "wa_g_025",
+            "owner": "Karan",
+            "counterparty": "Amit",
+            "action": "fix contrast tokens",
+            "due_raw": "aaj EOD tak",
+            "due": "2026-12-01T18:00:00+05:30",
+            "source_span": "contrast tokens aaj EOD tak fix kardunga bhai",
+            "hedged": false,
+            "confidence": 0.98
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\":[{\"owner\":\"Karan\",\"counterparty\":\"Amit\",\"action\":\"fix contrast tokens\",\"due_raw\":\"aaj EOD tak\",\"source_span\":\"contrast tokens aaj EOD tak fix kardunga bhai\",\"hedged\":false,\"confidence\":0.98}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 1.109108,
+        "execution_latency_seconds": 0.001941,
+        "llm_latency_seconds": 1.107976,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2492,
+        "output_tokens": 618
+      },
+      "newly_registered": [
+        {
+          "message_id": "wa_g_025",
+          "owner": "Karan",
+          "counterparty": "Amit",
+          "action": "fix contrast tokens",
+          "due_raw": "aaj EOD tak",
+          "due": "2026-12-01T18:00:00+05:30",
+          "source_span": "contrast tokens aaj EOD tak fix kardunga bhai",
+          "hedged": false,
+          "confidence": 0.98,
+          "promise_id": "pred_S03_57c060d7c5",
+          "scenario_id": "S03",
+          "source": "whatsapp_group",
+          "thread": "design_ux",
+          "created_at": "2026-12-01T15:14:00+05:30",
+          "sequence_index": 0,
+          "original_due": "2026-12-01T18:00:00+05:30",
+          "original_due_raw": "aaj EOD tak",
+          "status": "pending",
+          "history": [
+            {
+              "message_id": "wa_g_025",
+              "timestamp": "2026-12-01T15:14:00+05:30",
+              "event": "created",
+              "status_after": "pending",
+              "due_iso": "2026-12-01T18:00:00+05:30",
+              "source_span": "contrast tokens aaj EOD tak fix kardunga bhai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "message_id": "wa_g_026",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_026",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 1,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 16.285223,
+        "execution_latency_seconds": 0.001154,
+        "llm_latency_seconds": 16.284882,
+        "rate_limit_wait_seconds": 15.501111,
+        "request_count": 4,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 1958,
+        "output_tokens": 147
+      },
+      "extraction": {
+        "message_id": "wa_g_026",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 18.331291,
+        "execution_latency_seconds": 0.001046,
+        "llm_latency_seconds": 18.330949,
+        "rate_limit_wait_seconds": 17.500496,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2554,
+        "output_tokens": 181
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_g_027",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_027",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 1,
+        "events": [
+          {
+            "message_id": "wa_g_027",
+            "promise_id": "pred_S03_57c060d7c5",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Contrast tokens updated and published to library.",
+            "new_due_raw": null,
+            "confidence": 0.99
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\":[{\"promise_id\":\"pred_S03_57c060d7c5\",\"event\":\"done\",\"source_span\":\"Contrast tokens updated and published to library.\",\"new_due_raw\":null,\"confidence\":0.99}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 16.474913,
+        "execution_latency_seconds": 0.001178,
+        "llm_latency_seconds": 16.474608,
+        "rate_limit_wait_seconds": 15.500307,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2015,
+        "output_tokens": 264
+      },
+      "extraction": {
+        "message_id": "wa_g_027",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 22.14217,
+        "execution_latency_seconds": 0.000671,
+        "llm_latency_seconds": 22.141998,
+        "rate_limit_wait_seconds": 21.500455,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2611,
+        "output_tokens": 88
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_g_028",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_028",
+        "success": true,
+        "skipped_llm": true,
+        "candidate_count": 0,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 1.2e-05,
+        "execution_latency_seconds": 1.2e-05,
+        "llm_latency_seconds": 0.0,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 0,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 0,
+        "input_tokens": null,
+        "output_tokens": null
+      },
+      "extraction": {
+        "message_id": "wa_g_028",
+        "success": true,
+        "promises": [
+          {
+            "message_id": "wa_g_028",
+            "owner": "Amit",
+            "counterparty": null,
+            "action": "implement responsive grid Tailwind classes",
+            "due_raw": "कल सुबह तक",
+            "due": "2026-12-03T09:00:00+05:30",
+            "source_span": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी.",
+            "hedged": false,
+            "confidence": 0.98
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\":[{\"owner\":\"Amit\",\"counterparty\":null,\"action\":\"implement responsive grid Tailwind classes\",\"due_raw\":\"कल सुबह तक\",\"source_span\":\"कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी.\",\"hedged\":false,\"confidence\":0.98}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 2.757936,
+        "execution_latency_seconds": 0.001123,
+        "llm_latency_seconds": 2.757624,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2674,
+        "output_tokens": 720
+      },
+      "newly_registered": [
+        {
+          "message_id": "wa_g_028",
+          "owner": "Amit",
+          "counterparty": null,
+          "action": "implement responsive grid Tailwind classes",
+          "due_raw": "कल सुबह तक",
+          "due": "2026-12-03T09:00:00+05:30",
+          "source_span": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी.",
+          "hedged": false,
+          "confidence": 0.98,
+          "promise_id": "pred_S03_3ec047ec10",
+          "scenario_id": "S03",
+          "source": "whatsapp_group",
+          "thread": "design_ux",
+          "created_at": "2026-12-02T11:10:00+05:30",
+          "sequence_index": 1,
+          "original_due": "2026-12-03T09:00:00+05:30",
+          "original_due_raw": "कल सुबह तक",
+          "status": "pending",
+          "history": [
+            {
+              "message_id": "wa_g_028",
+              "timestamp": "2026-12-02T11:10:00+05:30",
+              "event": "created",
+              "status_after": "pending",
+              "due_iso": "2026-12-03T09:00:00+05:30",
+              "source_span": "कल सुबह तक responsive grid की Tailwind classes implement हो जाएंगी."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "message_id": "wa_g_029",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_029",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 1,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 0.652987,
+        "execution_latency_seconds": 0.000673,
+        "llm_latency_seconds": 0.652817,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2132,
+        "output_tokens": 198
+      },
+      "extraction": {
+        "message_id": "wa_g_029",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 0.721614,
+        "execution_latency_seconds": 0.000658,
+        "llm_latency_seconds": 0.721451,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2728,
+        "output_tokens": 170
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_g_030",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_030",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 1,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 0.906278,
+        "execution_latency_seconds": 0.000742,
+        "llm_latency_seconds": 0.906059,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2132,
+        "output_tokens": 121
+      },
+      "extraction": {
+        "message_id": "wa_g_030",
+        "success": true,
+        "promises": [
+          {
+            "message_id": "wa_g_030",
+            "owner": "Amit",
+            "counterparty": "Karan",
+            "action": "keep modal padding 24px",
+            "due_raw": null,
+            "due": null,
+            "source_span": "modal padding 24px hi rakhunga",
+            "hedged": false,
+            "confidence": 0.97
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\":[{\"owner\":\"Amit\",\"counterparty\":\"Karan\",\"action\":\"keep modal padding 24px\",\"due_raw\":null,\"source_span\":\"modal padding 24px hi rakhunga\",\"hedged\":false,\"confidence\":0.97}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 1.468778,
+        "execution_latency_seconds": 0.001169,
+        "llm_latency_seconds": 1.468518,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2728,
+        "output_tokens": 527
+      },
+      "newly_registered": [
+        {
+          "message_id": "wa_g_030",
+          "owner": "Amit",
+          "counterparty": "Karan",
+          "action": "keep modal padding 24px",
+          "due_raw": null,
+          "due": null,
+          "source_span": "modal padding 24px hi rakhunga",
+          "hedged": false,
+          "confidence": 0.97,
+          "promise_id": "pred_S03_48c38d1e29",
+          "scenario_id": "S03",
+          "source": "whatsapp_group",
+          "thread": "design_ux",
+          "created_at": "2026-12-02T11:18:00+05:30",
+          "sequence_index": 2,
+          "original_due": null,
+          "original_due_raw": null,
+          "status": "pending",
+          "history": [
+            {
+              "message_id": "wa_g_030",
+              "timestamp": "2026-12-02T11:18:00+05:30",
+              "event": "created",
+              "status_after": "pending",
+              "due_iso": null,
+              "source_span": "modal padding 24px hi rakhunga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "message_id": "wa_g_031",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_031",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 2,
+        "events": [
+          {
+            "message_id": "wa_g_031",
+            "promise_id": "pred_S03_3ec047ec10",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Responsive grid PR merged to dev.",
+            "new_due_raw": null,
+            "confidence": 0.99
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\":[{\"promise_id\":\"pred_S03_3ec047ec10\",\"event\":\"done\",\"source_span\":\"Responsive grid PR merged to dev.\",\"new_due_raw\":null,\"confidence\":0.99}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 1.02222,
+        "execution_latency_seconds": 0.001091,
+        "llm_latency_seconds": 1.021982,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2195,
+        "output_tokens": 489
+      },
+      "extraction": {
+        "message_id": "wa_g_031",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 7.875008,
+        "execution_latency_seconds": 0.00069,
+        "llm_latency_seconds": 7.874815,
+        "rate_limit_wait_seconds": 7.001258,
+        "request_count": 3,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2723,
+        "output_tokens": 88
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_g_032",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_g_032",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 1,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 15.173501,
+        "execution_latency_seconds": 0.000656,
+        "llm_latency_seconds": 15.173334,
+        "rate_limit_wait_seconds": 14.500785,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2107,
+        "output_tokens": 166
+      },
+      "extraction": {
+        "message_id": "wa_g_032",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 1.098632,
+        "execution_latency_seconds": 0.014843,
+        "llm_latency_seconds": 1.09845,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2716,
+        "output_tokens": 63
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_1_017",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_1_017",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 1,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 0.522465,
+        "execution_latency_seconds": 0.012297,
+        "llm_latency_seconds": 0.522249,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 1766,
+        "output_tokens": 163
+      },
+      "extraction": {
+        "message_id": "wa_1_017",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 0.728198,
+        "execution_latency_seconds": 0.011248,
+        "llm_latency_seconds": 0.727924,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2375,
+        "output_tokens": 137
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_1_018",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_1_018",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 1,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 7.638473,
+        "execution_latency_seconds": 0.012228,
+        "llm_latency_seconds": 7.638242,
+        "rate_limit_wait_seconds": 6.500114,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 1827,
+        "output_tokens": 233
+      },
+      "extraction": {
+        "message_id": "wa_1_018",
+        "success": true,
+        "promises": [
+          {
+            "message_id": "wa_1_018",
+            "owner": "Karan",
+            "counterparty": "Amit",
+            "action": "send the zip via mail",
+            "due_raw": "in 3 hours",
+            "due": "2026-12-03T16:05:00+05:30",
+            "source_span": "zip in 3 hours mail pe bhejta hoon",
+            "hedged": false,
+            "confidence": 0.98
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\":[{\"owner\":\"Karan\",\"counterparty\":\"Amit\",\"action\":\"send the zip via mail\",\"due_raw\":\"in 3 hours\",\"source_span\":\"zip in 3 hours mail pe bhejta hoon\",\"hedged\":false,\"confidence\":0.98}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 19.506751,
+        "execution_latency_seconds": 0.011116,
+        "llm_latency_seconds": 19.506311,
+        "rate_limit_wait_seconds": 18.500343,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2436,
+        "output_tokens": 336
+      },
+      "newly_registered": [
+        {
+          "message_id": "wa_1_018",
+          "owner": "Karan",
+          "counterparty": "Amit",
+          "action": "send the zip via mail",
+          "due_raw": "in 3 hours",
+          "due": "2026-12-03T16:05:00+05:30",
+          "source_span": "zip in 3 hours mail pe bhejta hoon",
+          "hedged": false,
+          "confidence": 0.98,
+          "promise_id": "pred_S03_8d429c4198",
+          "scenario_id": "S03",
+          "source": "whatsapp_1on1",
+          "thread": "karan_amit",
+          "created_at": "2026-12-03T13:05:00+05:30",
+          "sequence_index": 3,
+          "original_due": "2026-12-03T16:05:00+05:30",
+          "original_due_raw": "in 3 hours",
+          "status": "pending",
+          "history": [
+            {
+              "message_id": "wa_1_018",
+              "timestamp": "2026-12-03T13:05:00+05:30",
+              "event": "created",
+              "status_after": "pending",
+              "due_iso": "2026-12-03T16:05:00+05:30",
+              "source_span": "zip in 3 hours mail pe bhejta hoon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "message_id": "wa_1_019",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_1_019",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 2,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 17.307188,
+        "execution_latency_seconds": 0.013425,
+        "llm_latency_seconds": 17.307004,
+        "rate_limit_wait_seconds": 16.500263,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 1973,
+        "output_tokens": 205
+      },
+      "extraction": {
+        "message_id": "wa_1_019",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 19.187054,
+        "execution_latency_seconds": 0.011783,
+        "llm_latency_seconds": 19.186829,
+        "rate_limit_wait_seconds": 18.500125,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2495,
+        "output_tokens": 131
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_1_020",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_1_020",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 2,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 16.458087,
+        "execution_latency_seconds": 0.012652,
+        "llm_latency_seconds": 16.457774,
+        "rate_limit_wait_seconds": 15.500257,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2043,
+        "output_tokens": 369
+      },
+      "extraction": {
+        "message_id": "wa_1_020",
+        "success": true,
+        "promises": [
+          {
+            "message_id": "wa_1_020",
+            "owner": "Karan",
+            "counterparty": "Amit",
+            "action": "export the Lottie JSON",
+            "due_raw": "tonight",
+            "due": "2026-12-03T21:00:00+05:30",
+            "source_span": "I'll try to export the Lottie JSON tonight",
+            "hedged": true,
+            "confidence": 0.95
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\":[{\"owner\":\"Karan\",\"counterparty\":\"Amit\",\"action\":\"export the Lottie JSON\",\"due_raw\":\"tonight\",\"source_span\":\"I'll try to export the Lottie JSON tonight\",\"hedged\":true,\"confidence\":0.95}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 22.507483,
+        "execution_latency_seconds": 0.010313,
+        "llm_latency_seconds": 22.507069,
+        "rate_limit_wait_seconds": 21.500433,
+        "request_count": 2,
+        "live_request_count": 0,
+        "retry_count": 0,
+        "cache_hits": 1,
+        "cache_misses": 0,
+        "input_tokens": 2565,
+        "output_tokens": 366
+      },
+      "newly_registered": [
+        {
+          "message_id": "wa_1_020",
+          "owner": "Karan",
+          "counterparty": "Amit",
+          "action": "export the Lottie JSON",
+          "due_raw": "tonight",
+          "due": "2026-12-03T21:00:00+05:30",
+          "source_span": "I'll try to export the Lottie JSON tonight",
+          "hedged": true,
+          "confidence": 0.95,
+          "promise_id": "pred_S03_84596b485a",
+          "scenario_id": "S03",
+          "source": "whatsapp_1on1",
+          "thread": "karan_amit",
+          "created_at": "2026-12-03T13:10:00+05:30",
+          "sequence_index": 4,
+          "original_due": "2026-12-03T21:00:00+05:30",
+          "original_due_raw": "tonight",
+          "status": "pending",
+          "history": [
+            {
+              "message_id": "wa_1_020",
+              "timestamp": "2026-12-03T13:10:00+05:30",
+              "event": "created",
+              "status_after": "pending",
+              "due_iso": "2026-12-03T21:00:00+05:30",
+              "source_span": "I'll try to export the Lottie JSON tonight"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "message_id": "wa_1_021",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_1_021",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 3,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 2.363613,
+        "execution_latency_seconds": 2.363613,
+        "llm_latency_seconds": 1.730791,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 1,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 1,
+        "input_tokens": 2195,
+        "output_tokens": 494
+      },
+      "extraction": {
+        "message_id": "wa_1_021",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 1.229139,
+        "execution_latency_seconds": 1.229139,
+        "llm_latency_seconds": 0.701324,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 1,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 1,
+        "input_tokens": 2631,
+        "output_tokens": 169
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "em_013",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "em_013",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 3,
+        "events": [
+          {
+            "message_id": "em_013",
+            "promise_id": "pred_S03_8d429c4198",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "attached is the optimized 24px SVG icon set.",
+            "new_due_raw": null,
+            "confidence": 0.99
+          }
+        ],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\":[{\"promise_id\":\"pred_S03_8d429c4198\",\"event\":\"done\",\"source_span\":\"attached is the optimized 24px SVG icon set.\",\"new_due_raw\":null,\"confidence\":0.99}]}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 1.892531,
+        "execution_latency_seconds": 1.892531,
+        "llm_latency_seconds": 1.398858,
+        "rate_limit_wait_seconds": 0.0,
+        "request_count": 1,
+        "live_request_count": 1,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 1,
+        "input_tokens": 1946,
+        "output_tokens": 763
+      },
+      "extraction": {
+        "message_id": "em_013",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 17.782962,
+        "execution_latency_seconds": 17.782962,
+        "llm_latency_seconds": 17.263812,
+        "rate_limit_wait_seconds": 16.500196,
+        "request_count": 2,
+        "live_request_count": 2,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 1,
+        "input_tokens": 2382,
+        "output_tokens": 124
+      },
+      "newly_registered": []
+    },
+    {
+      "message_id": "wa_1_022",
+      "scenario_id": "S03",
+      "extraction_replayed": false,
+      "closing": {
+        "message_id": "wa_1_022",
+        "success": true,
+        "skipped_llm": false,
+        "candidate_count": 2,
+        "events": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"events\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "total_latency_seconds": 17.497336,
+        "execution_latency_seconds": 17.497336,
+        "llm_latency_seconds": 17.033388,
+        "rate_limit_wait_seconds": 16.500621,
+        "request_count": 2,
+        "live_request_count": 2,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 1,
+        "input_tokens": 2170,
+        "output_tokens": 186
+      },
+      "extraction": {
+        "message_id": "wa_1_022",
+        "success": true,
+        "promises": [],
+        "rejected_predictions": [],
+        "warnings": [],
+        "error": null,
+        "raw_responses": [
+          "{\"promises\": []}"
+        ],
+        "provider": "groq",
+        "model": "openai/gpt-oss-20b",
+        "prompt_version": "v2",
+        "total_latency_seconds": 26.372457,
+        "execution_latency_seconds": 26.372457,
+        "llm_latency_seconds": 25.817087,
+        "rate_limit_wait_seconds": 25.000531,
+        "request_count": 3,
+        "live_request_count": 3,
+        "retry_count": 0,
+        "cache_hits": 0,
+        "cache_misses": 1,
+        "input_tokens": 2693,
+        "output_tokens": 131
+      },
+      "newly_registered": []
+    }
+  ],
+  "rejected_closing_predictions": [],
+  "rejected_extraction_predictions": []
+}

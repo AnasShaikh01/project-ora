@@ -1,0 +1,14 @@
+{
+  "cache_key": "55395ef4b016c0e1d487395c30fb03862035bd70bf5de0a926ab4c6f62b66c63",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rahul, Karan, Neha\", \"action\": \"add to Splitwise\", \"due_raw\": null, \"source_span\": \"Splitwise pe add kar dena bhai\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.913725,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2873,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:50:12.295885+00:00"
+}

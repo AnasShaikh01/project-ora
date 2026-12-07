@@ -1,0 +1,14 @@
+{
+  "cache_key": "8f1ad92d31904b3684e01deb6ebf5e01592c2ffed9ddb10cfc1738e6f5dbeb60",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Karan\", \"action\": \"export Lottie JSON\", \"due_raw\": \"tonight\", \"source_span\": \"I'll try to export the Lottie JSON tonight, thoda After Effects mein tweak baaki hai\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.010575,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2721,
+  "output_tokens": 79,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:20:42.689216+00:00"
+}

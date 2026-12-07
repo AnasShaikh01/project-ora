@@ -1,0 +1,14 @@
+{
+  "cache_key": "5afa526b5d1cc4825918c879c97d5d9e7fae3cd6b147f16bf1d87898516a12a6",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_648def888f\", \"event\": \"done\", \"source_span\": \"deploy fix for Bug #91\", \"new_due_raw\": null, \"confidence\": 0.99}]}",
+  "latency_seconds": 6.793367,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2231,
+  "output_tokens": 59,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:23:51.002631+00:00"
+}

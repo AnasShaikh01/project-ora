@@ -1,0 +1,14 @@
+{
+  "cache_key": "f2864db1aa0131199604ebe011512940a7d1e2d543c5ffc51552e7ed050e7e4e",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"deploy dry-run on Sunday evening\", \"due_raw\": \"Sunday evening\", \"source_span\": \"Nahi, Sunday evening chill rakhte hain, Monday 8 AM sharp milte hain\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.196956,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2644,
+  "output_tokens": 82,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:57:45.583050+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "1c8706d69559dabb430332fc1e10955d619f94c05c2984b22a08258b4cbb6be3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_34f5a91716\", \"event\": \"done\", \"source_span\": \"Please find the compiled presentation attached.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.467518,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1809,
+  "output_tokens": 60,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:56:11.330562+00:00"
+}

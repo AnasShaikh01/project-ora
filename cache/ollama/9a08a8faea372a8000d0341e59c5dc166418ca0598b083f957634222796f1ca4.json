@@ -1,0 +1,14 @@
+{
+  "cache_key": "9a08a8faea372a8000d0341e59c5dc166418ca0598b083f957634222796f1ca4",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"align on December rollout milestones and pending action items\", \"due_raw\": \"quick round-robin on deliverables\", \"source_span\": \"Let's do a quick round-robin on deliverables first so nothing slips through the cracks.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.399075,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2619,
+  "output_tokens": 87,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:26:21.387944+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "1f7c482d53cb2e4a1b8aac00d07085cc024c0eaeb6919f2f06b4dfb6022295e7",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S03_a893e09b91\", \"event\": \"rescheduled\", \"source_span\": \"Sidebar contrast thoda low lag raha hai mobile viewport mein.\", \"new_due_raw\": null, \"confidence\": 0.96}]}",
+  "latency_seconds": 13.020448,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1866,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:18:06.983154+00:00"
+}

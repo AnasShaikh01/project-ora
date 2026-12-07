@@ -1,0 +1,14 @@
+{
+  "cache_key": "fd78291cbe576f95b0bdbf0c4874e0c672ea17b5d8fb98c06f30251c8f39592a",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"merge PR to dev\", \"due_raw\": \"PR merged to dev\", \"source_span\": \"Responsive grid PR merged to dev\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.856413,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2843,
+  "output_tokens": 67,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:19:36.857020+00:00"
+}

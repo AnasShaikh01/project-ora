@@ -1,0 +1,14 @@
+{
+  "cache_key": "0ed03f9650afc4c68ab1ac8e45899d57330b0a9955cd3f147685771e04b43cc9",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_d1755f3de5\", \"event\": \"rescheduled\", \"source_span\": \"kal dopahar tak k6 script run kar lungi\", \"new_due_raw\": \"kal dopahar tak\", \"confidence\": 0.96}]}",
+  "latency_seconds": 5.765155,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1881,
+  "output_tokens": 70,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:22:43.388811+00:00"
+}

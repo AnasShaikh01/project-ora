@@ -1,0 +1,14 @@
+{
+  "cache_key": "f48d8ebda46d7b8899ff9fe8e2740ee352f3646fc0477dab48750ff7a0d43a9c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Priya\", \"action\": \"share the final microcopy document\", \"due_raw\": \"aaj shaam tak\", \"source_span\": \"share karta hoon\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.193521,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2945,
+  "output_tokens": 69,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:30:25.502075+00:00"
+}

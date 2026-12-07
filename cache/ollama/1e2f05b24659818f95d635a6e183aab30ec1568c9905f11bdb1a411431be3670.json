@@ -1,0 +1,14 @@
+{
+  "cache_key": "1e2f05b24659818f95d635a6e183aab30ec1568c9905f11bdb1a411431be3670",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rahul\", \"action\": \"receive the payment\", \"due_raw\": \"thanks!\", \"source_span\": \"Mil gaya, thanks!\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.501441,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2617,
+  "output_tokens": 63,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:53:56.973255+00:00"
+}

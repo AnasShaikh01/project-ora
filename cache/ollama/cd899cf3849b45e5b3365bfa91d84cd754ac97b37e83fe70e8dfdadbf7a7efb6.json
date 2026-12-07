@@ -1,0 +1,14 @@
+{
+  "cache_key": "cd899cf3849b45e5b3365bfa91d84cd754ac97b37e83fe70e8dfdadbf7a7efb6",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S06_6fd7861404\", \"event\": \"done\", \"source_span\": \"Tooltip microcopy doc shared on Notion\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S06_992116d0fd\", \"event\": \"done\", \"source_span\": \"send the calendar invite\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.638598,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1900,
+  "output_tokens": 113,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:45:09.757720+00:00"
+}

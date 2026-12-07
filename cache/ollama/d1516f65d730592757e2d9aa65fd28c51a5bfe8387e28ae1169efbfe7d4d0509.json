@@ -1,0 +1,14 @@
+{
+  "cache_key": "d1516f65d730592757e2d9aa65fd28c51a5bfe8387e28ae1169efbfe7d4d0509",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_1feea3cb05\", \"event\": \"done\", \"source_span\": \"Priya, case study slide ke liye try karunga aaj EOD tak draft dene ka\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.297406,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2278,
+  "output_tokens": 72,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:55:37.147803+00:00"
+}

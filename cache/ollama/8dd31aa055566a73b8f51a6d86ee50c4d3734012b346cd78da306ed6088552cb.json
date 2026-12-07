@@ -1,0 +1,14 @@
+{
+  "cache_key": "8dd31aa055566a73b8f51a6d86ee50c4d3734012b346cd78da306ed6088552cb",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Karan\", \"action\": \"verify dark mode icons\", \"due_raw\": \"staging pe\", \"source_span\": \"Haan sab sharp dikh rahe hain, zero broken assets.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.911314,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2502,
+  "output_tokens": 75,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:57:56.821427+00:00"
+}

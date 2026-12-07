@@ -1,0 +1,14 @@
+{
+  "cache_key": "d28df65d669ec29c4705adf0b01aa19b0b9a992eb379d140526a6fb30709a42c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Rahul\", \"action\": \"resolve timeout issue for bulk upload\", \"due_raw\": \"aaj raat tak\", \"source_span\": \"timeout aa raha. 500+ rows pe\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.958448,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2576,
+  "output_tokens": 78,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:21:50.066734+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "21c610fee92d0662e301ada88f13560afcbfb2dcbc469e60f54897ef718e28ff",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_3801133926\", \"event\": \"done\", \"source_span\": \"Rahul, how is the production database migration and webhook throughput looking on our side?\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 6.670399,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2213,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:26:34.217953+00:00"
+}

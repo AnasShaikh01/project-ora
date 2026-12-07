@@ -1,0 +1,14 @@
+{
+  "cache_key": "a8f9180ebe84afef0874a704a8d326dba5c21b78829c430469f40dbb87d14f48",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Riya\", \"action\": \"consider wide-screen breakpoints during final polish\", \"due_raw\": \"final polish\", \"source_span\": \"Fair point, we will definitely keep wide-screen breakpoints in mind during final polish\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.91022,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2945,
+  "output_tokens": 77,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:31:14.203328+00:00"
+}

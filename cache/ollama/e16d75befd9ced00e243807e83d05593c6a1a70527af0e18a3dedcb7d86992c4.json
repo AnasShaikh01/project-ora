@@ -1,0 +1,14 @@
+{
+  "cache_key": "e16d75befd9ced00e243807e83d05593c6a1a70527af0e18a3dedcb7d86992c4",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S08_8a8650d909\", \"event\": \"rescheduled\", \"source_span\": \"Staging cleanup script kal shaam tak run karta hoon\", \"new_due_raw\": \"kal shaam tak\", \"confidence\": 0.98}, {\"promise_id\": \"pred_S08_9ff330686c\", \"event\": \"cancelled\", \"source_span\": \"client billing CSV skip kar de\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S08_e9712ba56d\", \"event\": \"cancelled\", \"source_span\": \"run staging cleanup script skip kar de\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 10.984096,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2242,
+  "output_tokens": 180,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:54:44.986030+00:00"
+}

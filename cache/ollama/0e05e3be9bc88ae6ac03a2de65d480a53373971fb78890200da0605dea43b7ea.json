@@ -1,0 +1,14 @@
+{
+  "cache_key": "0e05e3be9bc88ae6ac03a2de65d480a53373971fb78890200da0605dea43b7ea",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Karan\", \"action\": \"wait for Monday launch\", \"due_raw\": \"bas\", \"source_span\": \"Badhiya, ab Monday launch ka wait hai bas\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.695464,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2574,
+  "output_tokens": 70,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:58:02.520324+00:00"
+}

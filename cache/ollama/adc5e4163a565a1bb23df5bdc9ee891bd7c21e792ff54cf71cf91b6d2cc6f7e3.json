@@ -1,0 +1,14 @@
+{
+  "cache_key": "adc5e4163a565a1bb23df5bdc9ee891bd7c21e792ff54cf71cf91b6d2cc6f7e3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Karan\", \"action\": \"export custom SVG icons\", \"due_raw\": \"tonight\", \"source_span\": \"Icons sharp dikh rahe hain, thanks yaar!\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.291869,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2793,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:20:55.338186+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "5ace180a19900e3ffe77912c41be84d5cd69d6b8f5e03c574feb400122b9b001",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S02_2996157980\",\"event\":\"done\",\"source_span\":\"Done scene, rate-limit headers bhi daal dunga usi PR mein.\",\"new_due_raw\":null,\"confidence\":0.95}]}",
+  "latency_seconds": 4.742424,
+  "rate_limit_wait_seconds": 3.500602,
+  "input_tokens": 1948,
+  "output_tokens": 644,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-07T06:19:59.979191+00:00"
+}

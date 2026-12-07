@@ -1,0 +1,14 @@
+{
+  "cache_key": "f556f644c8a8fab3907448d1106c19858421a46f6435cd5cd66cd4122c54069d",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Riya\", \"action\": \"send the audit log API spec\", \"due_raw\": \"tonight\", \"source_span\": \"send that audit log API spec tonight for sure\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.761679,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2873,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:44:48.530064+00:00"
+}

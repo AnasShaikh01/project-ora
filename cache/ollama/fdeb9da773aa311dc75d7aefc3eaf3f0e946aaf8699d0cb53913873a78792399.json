@@ -1,0 +1,14 @@
+{
+  "cache_key": "fdeb9da773aa311dc75d7aefc3eaf3f0e946aaf8699d0cb53913873a78792399",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"run the staging cleanup script\", \"due_raw\": \"kal shaam tak\", \"source_span\": \"Staging cleanup script kal shaam tak run karta hoon\", \"hedged\": false, \"confidence\": 0.96}]}",
+  "latency_seconds": 5.946896,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2486,
+  "output_tokens": 76,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:54:19.224112+00:00"
+}

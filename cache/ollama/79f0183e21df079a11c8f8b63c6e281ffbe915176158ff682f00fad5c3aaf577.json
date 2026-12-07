@@ -1,0 +1,14 @@
+{
+  "cache_key": "79f0183e21df079a11c8f8b63c6e281ffbe915176158ff682f00fad5c3aaf577",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Karan\", \"action\": \"standardize empty-state illustrations across all modules\", \"due_raw\": null, \"source_span\": \"We should really standardize the empty-state illustrations across all modules\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.697472,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2632,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:18:41.651952+00:00"
+}

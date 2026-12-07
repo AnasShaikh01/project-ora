@@ -1,0 +1,14 @@
+{
+  "cache_key": "eeda130e3744fcb38603f9eaa1cc99107c0e525ed7472650db505ff77105b1b9",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rahul\", \"action\": \"deploy the entire prod server\", \"due_raw\": \"akele\", \"source_span\": \"main hi poora prod server deploy karunga akele 🙄\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.263857,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2709,
+  "output_tokens": 76,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:47:22.886559+00:00"
+}

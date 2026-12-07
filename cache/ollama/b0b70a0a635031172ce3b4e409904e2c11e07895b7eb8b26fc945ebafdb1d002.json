@@ -1,0 +1,14 @@
+{
+  "cache_key": "b0b70a0a635031172ce3b4e409904e2c11e07895b7eb8b26fc945ebafdb1d002",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"add a read-only auditor role for the finance team\", \"due_raw\": \"last week\", \"source_span\": \"What about the custom role permissions screen? Last week we discussed adding a read-only auditor role for our finance team.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 9.84547,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2974,
+  "output_tokens": 87,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:28:57.085733+00:00"
+}

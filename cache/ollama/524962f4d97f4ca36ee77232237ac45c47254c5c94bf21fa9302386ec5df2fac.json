@@ -1,0 +1,14 @@
+{
+  "cache_key": "524962f4d97f4ca36ee77232237ac45c47254c5c94bf21fa9302386ec5df2fac",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_cae5d14033\", \"event\": \"done\", \"source_span\": \"Latency numbers ready hain\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S01_75aa2a560a\", \"event\": \"done\", \"source_span\": \"send agenda mail\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 9.822411,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2331,
+  "output_tokens": 109,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:54:56.936230+00:00"
+}

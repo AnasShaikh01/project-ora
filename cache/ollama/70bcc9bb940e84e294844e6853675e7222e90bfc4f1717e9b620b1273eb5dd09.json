@@ -1,0 +1,14 @@
+{
+  "cache_key": "70bcc9bb940e84e294844e6853675e7222e90bfc4f1717e9b620b1273eb5dd09",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S07_4c05b3240a\", \"event\": \"done\", \"source_span\": \"Parking mein hu, 2 min mein aaya.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 9.338231,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2631,
+  "output_tokens": 64,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:52:12.816969+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "816b8981f134105586cde373ddee79a77072df8114be82a479a2acfa0034d5be",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"verify SSL certificate auto-renewal on prod load balancer\", \"due_raw\": \"verified\", \"source_span\": \"Priya, SSL certificate auto-renewal verified on prod load balancer.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.91125,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2420,
+  "output_tokens": 82,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:46:45.347792+00:00"
+}

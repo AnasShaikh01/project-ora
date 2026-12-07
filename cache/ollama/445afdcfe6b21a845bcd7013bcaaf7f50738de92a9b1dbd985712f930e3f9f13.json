@@ -1,0 +1,14 @@
+{
+  "cache_key": "445afdcfe6b21a845bcd7013bcaaf7f50738de92a9b1dbd985712f930e3f9f13",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S06_2aab63734a\", \"event\": \"done\", \"source_span\": \"Checked, LRU policy set properly with 4GB cap.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 6.301427,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1966,
+  "output_tokens": 64,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:47:46.486648+00:00"
+}

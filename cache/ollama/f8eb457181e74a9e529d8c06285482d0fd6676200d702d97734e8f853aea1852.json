@@ -1,0 +1,14 @@
+{
+  "cache_key": "f8eb457181e74a9e529d8c06285482d0fd6676200d702d97734e8f853aea1852",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"provide sandbox API keys\", \"due_raw\": \"before Monday afternoon\", \"source_span\": \"If we can get sandbox credentials before Monday afternoon, our integration lead can start testing webhooks right away\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.650369,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2989,
+  "output_tokens": 80,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:27:52.501842+00:00"
+}

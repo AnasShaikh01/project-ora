@@ -1,0 +1,14 @@
+{
+  "cache_key": "0c4c6c72756685487c74a2662c54d7dddd589f20b43e14345d158f4d72d81709",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"receive and review the signed DPA\", \"due_raw\": null, \"source_span\": \"Please find our signed DPA attached.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.494527,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2432,
+  "output_tokens": 67,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:44:54.028308+00:00"
+}

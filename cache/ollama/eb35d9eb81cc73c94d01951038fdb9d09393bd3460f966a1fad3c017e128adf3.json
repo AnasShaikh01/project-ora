@@ -1,0 +1,14 @@
+{
+  "cache_key": "eb35d9eb81cc73c94d01951038fdb9d09393bd3460f966a1fad3c017e128adf3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Rahul\", \"action\": \"fix Safari CSV export issue\", \"due_raw\": \"fix Safari CSV export issue\", \"source_span\": \"Bug #88: Safari pe CSV export blank download ho raha hai.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.662345,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2427,
+  "output_tokens": 80,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:21:32.037929+00:00"
+}

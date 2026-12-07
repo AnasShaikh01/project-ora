@@ -1,0 +1,14 @@
+{
+  "cache_key": "f89765d7619d7d2a14169a183523dc70cf099299b0e14fe18481ff36ade1b5ab",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_cfd1a223c5\", \"event\": \"cancelled\", \"source_span\": \"Amit will handle the webhook consumer side, main sirf payload bhej raha.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.811453,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2029,
+  "output_tokens": 70,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:57:31.725544+00:00"
+}

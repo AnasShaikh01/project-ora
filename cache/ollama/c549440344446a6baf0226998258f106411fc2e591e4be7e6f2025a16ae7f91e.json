@@ -1,0 +1,14 @@
+{
+  "cache_key": "c549440344446a6baf0226998258f106411fc2e591e4be7e6f2025a16ae7f91e",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Karan\", \"action\": \"wait for Monday launch\", \"due_raw\": \"bas\", \"source_span\": \"Yep, fingers crossed!\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.560568,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2639,
+  "output_tokens": 63,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:58:14.027609+00:00"
+}

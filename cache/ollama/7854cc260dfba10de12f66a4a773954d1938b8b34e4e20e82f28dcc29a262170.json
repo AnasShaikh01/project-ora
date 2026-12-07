@@ -1,0 +1,14 @@
+{
+  "cache_key": "7854cc260dfba10de12f66a4a773954d1938b8b34e4e20e82f28dcc29a262170",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Riya\", \"action\": \"send the calendar invite\", \"due_raw\": \"Wednesday 3 PM\", \"source_span\": \"sent the calendar invite for Wednesday 3 PM and attached the training slides\", \"hedged\": false, \"confidence\": 0.95}, {\"owner\": \"Priya\", \"counterparty\": \"Riya\", \"action\": \"attach the training slides\", \"due_raw\": null, \"source_span\": \"sent the calendar invite for Wednesday 3 PM and attached the training slides\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.085002,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2441,
+  "output_tokens": 140,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:45:02.116087+00:00"
+}

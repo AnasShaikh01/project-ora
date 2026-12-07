@@ -1,0 +1,14 @@
+{
+  "cache_key": "03340ff5222c1c097a3dae15592ec66190bb5e6c46152eda96339557c31ca667",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Neha\", \"action\": \"send a video of the mobile menu flicker\", \"due_raw\": null, \"source_span\": \"Mobile menu flicker ka video bhej sakti ho?\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.522166,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2424,
+  "output_tokens": 76,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:24:35.705012+00:00"
+}

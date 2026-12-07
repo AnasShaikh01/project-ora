@@ -1,0 +1,14 @@
+{
+  "cache_key": "47e8d2c1423790843611d5f3a9166a58a7fa4850237bc51ba90cc362b314ba4b",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Rahul\", \"action\": \"drop prod DB\", \"due_raw\": \"bina backup liye hi\", \"source_span\": \"drop prod DB\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.910679,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2715,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:55:06.187926+00:00"
+}

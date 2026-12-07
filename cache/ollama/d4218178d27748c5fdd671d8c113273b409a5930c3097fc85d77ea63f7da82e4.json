@@ -1,0 +1,14 @@
+{
+  "cache_key": "d4218178d27748c5fdd671d8c113273b409a5930c3097fc85d77ea63f7da82e4",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_a7a3472c22\", \"event\": \"cancelled\", \"source_span\": \"send load test script\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S04_648def888f\", \"event\": \"done\", \"source_span\": \"deploy fix for Bug #91\", \"new_due_raw\": null, \"confidence\": 0.99}]}",
+  "latency_seconds": 7.355905,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2121,
+  "output_tokens": 111,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:24:18.588989+00:00"
+}

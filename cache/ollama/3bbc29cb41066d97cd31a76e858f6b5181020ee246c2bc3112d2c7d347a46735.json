@@ -1,0 +1,14 @@
+{
+  "cache_key": "3bbc29cb41066d97cd31a76e858f6b5181020ee246c2bc3112d2c7d347a46735",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"generate and email sandbox API keys\", \"due_raw\": \"kal subah tak\", \"source_span\": \"No problem at all, sandbox API keys kal subah tak generate karke email kar dunga.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 9.886712,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2976,
+  "output_tokens": 83,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:28:15.717538+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "d6d3adda4dd3d292e03c2145d1b94050779809ade9188e5ef2c37188fb9d0495",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Rahul\", \"action\": \"test the integration lead's sandbox keys\", \"due_raw\": \"now\", \"source_span\": \"Received and verified, our integration lead is testing now.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.878278,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2484,
+  "output_tokens": 72,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:46:09.324614+00:00"
+}

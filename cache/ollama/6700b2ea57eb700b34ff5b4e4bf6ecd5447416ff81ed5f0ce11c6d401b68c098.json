@@ -1,0 +1,14 @@
+{
+  "cache_key": "6700b2ea57eb700b34ff5b4e4bf6ecd5447416ff81ed5f0ce11c6d401b68c098",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"drop the finalized tooltip copy in the design channel\", \"due_raw\": null, \"source_span\": \"can you drop the finalized tooltip copy in our design channel\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.513965,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2950,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:30:00.681432+00:00"
+}

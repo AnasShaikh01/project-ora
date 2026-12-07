@@ -1,0 +1,14 @@
+{
+  "cache_key": "f17031932dd44c6842bc23fd835ba15956d3ac4e7000fed7ba3a87658fb20ad8",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Priya\", \"action\": \"upload dark mode dashboard screens on Figma\", \"due_raw\": \"[image]\", \"source_span\": \"Uploaded dark mode dashboard screens on Figma [image]\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 20.065438,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2423,
+  "output_tokens": 72,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:17:53.959208+00:00"
+}

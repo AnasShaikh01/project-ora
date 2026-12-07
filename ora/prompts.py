@@ -1,6 +1,7 @@
 from ora import config
 from ora.context import format_message_block
 from ora.schema import Message
+from ora.schema import Message, RegisteredPromise
 
 _SCHEMA_INSTRUCTION = """Return a single valid JSON object with the exact top-level key "promises" mapped to a JSON array.
 Each element in "promises" must be an object with these exact 7 keys:
@@ -146,3 +147,126 @@ def build_prompts(
     target_section = f"### TARGET MESSAGE (EXTRACT PROMISES FROM THIS MESSAGE ONLY)\n{format_message_block(current_message)}"
     user_prompt = f"{context_section}\n\n{target_section}"
     return system_prompt, user_prompt
+
+
+_CLOSING_SCHEMA_INSTRUCTION = """Return a single valid JSON object with the exact top-level key "events" mapped to a JSON array.
+Each element in "events" must be an object with these exact 5 keys:
+- "promise_id": string (exact ID from CANDIDATE ACTIVE PROMISES)
+- "event": string ("done", "cancelled", or "rescheduled")
+- "source_span": string (exact verbatim substring from the TARGET MESSAGE text, or exact filename from TARGET MESSAGE attachments if evidence is purely attachment-based)
+- "new_due_raw": string or null (for "rescheduled" ONLY: exact verbatim new deadline substring from TARGET MESSAGE; otherwise null)
+- "confidence": float between 0.0 and 1.0
+
+If the TARGET MESSAGE does not clearly complete, cancel, or reschedule any candidate promise, return: {"events": []}"""
+
+_CLOSING_PROMPT_SYSTEM = (
+    """You are a precision promise lifecycle tracking engine for workplace and casual conversations (English, Hinglish, and Devanagari Hindi).
+Your task is to determine whether the TARGET MESSAGE updates the lifecycle status of any promise listed in CANDIDATE ACTIVE PROMISES.
+
+### Lifecycle Event Definitions
+1. **"done" (Completion)**:
+   - Explicit reports that the promised deliverable or action has been completed, sent, merged, deployed, uploaded, paid, or booked.
+   - Indirect confirmations by either the promise owner OR the beneficiary/recipient (e.g., "Got it, looks clean", "Received and verified", "Imported and verified").
+   - Attachment-based completions: sending an email or message attaching a file whose filename or subject clearly fulfills a promised deliverable, even if the message body is brief.
+2. **"cancelled" (Cancellation)**:
+   - Explicit cancellation, skipping, or dropping of the commitment by either the owner or the requester/counterparty (e.g., "skip kar de", "rehne de", "don't worry about X", "no rush, CSS pulse se kaam chal raha").
+3. **"rescheduled" (Deadline Shift)**:
+   - Explicit postponement or modification of the due time/date while the commitment itself remains active (e.g., "aaj nahi ho payega, kal subah tak bhej dunga", "kal nahi, next Monday subah tak karunga").
+   - Extract the new deadline expression verbatim into `"new_due_raw"`.
+
+### Strict Matching & Precision Rules
+- **Cross-app & cross-thread matching**: Promises made in one channel (e.g., WhatsApp or a call) are frequently completed, cancelled, or rescheduled in another channel (e.g., Email or 1-on-1 chat). Match based on semantic deliverable and participant alignment, NOT thread/app identity.
+- **Distinguish completed actions from future intentions**: Phrases like "abhi 10 min mein mail kar raha hu" or "I will share it tonight" express ongoing/future intent, NOT completion. Only mark `"done"` when the action has actually happened or the file is attached right now.
+- **Avoid guessing on ambiguity**: If a confirmation is vague (e.g., "Thanks", "Sounds good") or could plausibly refer to two different active promises without clear disambiguation, return `{"events": []}`.
+- **Multiple events**: If a single message clearly updates multiple distinct promises (e.g., one PR completes two separate commitments), emit one event object per updated promise.
+- **Never invent IDs**: Only use `"promise_id"` values explicitly listed in CANDIDATE ACTIVE PROMISES.
+
+"""
+    + _CLOSING_SCHEMA_INSTRUCTION
+    + """
+
+### Examples
+
+Example 1 (Cross-app attachment completion):
+Candidate Active Promises:
+- [pred_S01_a1b2c3d4e5] Owner: Rahul | Counterparty: Priya | Action: extract and send latency numbers | Current Due: 2026-12-01T18:00:00+05:30 | Status: pending
+Target Message:
+[2026-12-01T17:58:00+05:30] (email | thread: latency_metrics)
+Sender: Rahul | Recipients: Priya | Attachments: latency_numbers_dec1.csv
+Text: Subject: Staging Latency Numbers
+
+Hi Priya, attached is the latency benchmark summary CSV.
+Output:
+{"events": [{"promise_id": "pred_S01_a1b2c3d4e5", "event": "done", "source_span": "attached is the latency benchmark summary CSV", "new_due_raw": null, "confidence": 0.97}]}
+
+Example 2 (Rescheduling):
+Candidate Active Promises:
+- [pred_S01_9f8e7d6c5b] Owner: Amit | Counterparty: Priya | Action: share draft of case study slide | Current Due: 2026-12-02T18:00:00+05:30 | Status: pending
+Target Message:
+[2026-12-02T17:30:00+05:30] (whatsapp_group | thread: core_team)
+Sender: Amit | Recipients: Priya | Attachments: None
+Text: Sorry Priya, aaj nahi ho payega, kal subah tak pakka bhej dunga case study slide.
+Output:
+{"events": [{"promise_id": "pred_S01_9f8e7d6c5b", "event": "rescheduled", "source_span": "aaj nahi ho payega, kal subah tak pakka bhej dunga case study slide", "new_due_raw": "kal subah tak", "confidence": 0.96}]}
+
+Example 3 (Recipient-initiated cancellation):
+Candidate Active Promises:
+- [pred_S01_1122334455] Owner: Rahul | Counterparty: Priya | Action: create and share AWS cost sheet | Current Due: 2026-12-04T18:00:00+05:30 | Status: pending
+Target Message:
+[2026-12-03T11:00:00+05:30] (whatsapp_1on1 | thread: priya_rahul)
+Sender: Priya | Recipients: Rahul | Attachments: None
+Text: Hey, AWS cost sheet skip kar de, Riya said finance team handles that directly.
+Output:
+{"events": [{"promise_id": "pred_S01_1122334455", "event": "cancelled", "source_span": "AWS cost sheet skip kar de", "new_due_raw": null, "confidence": 0.98}]}
+
+Example 4 (Future intention — NOT done):
+Candidate Active Promises:
+- [pred_S01_a1b2c3d4e5] Owner: Rahul | Counterparty: Priya | Action: extract and send latency numbers | Current Due: 2026-12-01T18:00:00+05:30 | Status: pending
+Target Message:
+[2026-12-01T17:50:00+05:30] (whatsapp_group | thread: core_team)
+Sender: Rahul | Recipients: Priya | Attachments: None
+Text: Latency numbers ready hain, abhi 10 min mein mail kar raha hu.
+Output:
+{"events": []}"""
+)
+
+
+def format_candidate_promises(candidates: list[RegisteredPromise]) -> str:
+    lines: list[str] = []
+    for p in candidates:
+        cp = p.counterparty or "None"
+        due = p.due or "None"
+        lines.append(
+            f"- [{p.promise_id}] Owner: {p.owner} | Counterparty: {cp} | "
+            f"Action: {p.action} | Current Due: {due} | Status: {p.status} | "
+            f"Origin: {p.source}/{p.thread} @ {p.created_at.isoformat()}"
+        )
+    return "\n".join(lines)
+
+
+def build_closing_prompts(
+    current_message: Message,
+    candidate_promises: list[RegisteredPromise],
+    context_messages: list[Message] | None = None,
+) -> tuple[str, str]:
+    if context_messages:
+        formatted_history = "\n\n".join(
+            format_message_block(msg) for msg in context_messages
+        )
+        context_section = f"### PREVIOUS CONVERSATION CONTEXT\n{formatted_history}"
+    else:
+        context_section = (
+            "### PREVIOUS CONVERSATION CONTEXT\n(No prior messages in this thread.)"
+        )
+
+    candidates_section = (
+        "### CANDIDATE ACTIVE PROMISES\n"
+        + format_candidate_promises(candidate_promises)
+    )
+    target_section = (
+        "### TARGET MESSAGE\n"
+        + format_message_block(current_message)
+    )
+
+    user_prompt = f"{context_section}\n\n{candidates_section}\n\n{target_section}"
+    return _CLOSING_PROMPT_SYSTEM, user_prompt

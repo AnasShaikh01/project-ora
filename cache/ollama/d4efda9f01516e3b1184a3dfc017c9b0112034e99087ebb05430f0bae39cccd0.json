@@ -1,0 +1,14 @@
+{
+  "cache_key": "d4efda9f01516e3b1184a3dfc017c9b0112034e99087ebb05430f0bae39cccd0",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S09_46efafaa92\", \"event\": \"done\", \"source_span\": \"Custom 500 fallback component kal subah tak merge karta hoon main\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S09_d4bc88f9ed\", \"event\": \"done\", \"source_span\": \"Custom 500 fallback component kal subah tak merge karta hoon main\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S09_c3008960f9\", \"event\": \"done\", \"source_span\": \"Custom 500 fallback component kal subah tak merge karta hoon main\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S09_25a4ca8a37\", \"event\": \"done\", \"source_span\": \"Custom 500 fallback component kal subah tak merge karta hoon main\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S09_cbde1a862b\", \"event\": \"done\", \"source_span\": \"Custom 500 fallback component kal subah tak merge karta hoon main\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 16.722646,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2572,
+  "output_tokens": 324,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:59:02.911899+00:00"
+}

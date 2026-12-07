@@ -1,0 +1,14 @@
+{
+  "cache_key": "f72201cd53b71cf8cda3741efe3cce100fa8a49245cae9c8139f7baeca5ab531",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S03_57c060d7c5\",\"event\":\"done\",\"source_span\":\"Contrast tokens updated and published to library.\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 16.474608,
+  "rate_limit_wait_seconds": 15.500307,
+  "input_tokens": 2015,
+  "output_tokens": 264,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-07T08:18:40.824633+00:00"
+}

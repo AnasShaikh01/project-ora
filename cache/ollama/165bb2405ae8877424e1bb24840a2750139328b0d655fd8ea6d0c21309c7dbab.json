@@ -1,0 +1,14 @@
+{
+  "cache_key": "165bb2405ae8877424e1bb24840a2750139328b0d655fd8ea6d0c21309c7dbab",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rohan\", \"action\": \"invite Rohit to join\", \"due_raw\": \"agar uski flight time pe land hui toh\", \"source_span\": \"Shayad Rohit bhi join karega agar uski flight time pe land hui toh.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.989652,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2725,
+  "output_tokens": 91,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:49:42.505006+00:00"
+}

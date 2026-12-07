@@ -1,0 +1,14 @@
+{
+  "cache_key": "e6dec6de39b54bf17478b2f72af579f6d26963c0d2a973aa570855d39071fcba",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"verify p95 latency numbers\", \"due_raw\": \"this morning\", \"source_span\": \"Yes, I saw those numbers this morning, the p95 latency drop from 420 milliseconds to 165 milliseconds looks fantastic.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.615383,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2996,
+  "output_tokens": 90,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:26:53.060798+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "fe95c54dd556ef349a0bc7b2380263927b4d625b69ce97978c0552e61adb8e5a",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S07_a13371659d\", \"event\": \"rescheduled\", \"source_span\": \"Andheri turf slot kal subah tak book ho jayega\", \"new_due_raw\": \"kal subah tak\", \"confidence\": 0.96}]}",
+  "latency_seconds": 6.062974,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1898,
+  "output_tokens": 72,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:48:50.240232+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "6ac9701b3d71b3061d78fd22b2992ed94b8a95a63e57e41dd914a8b7ec6befa3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S03_328ac3a24a\", \"event\": \"done\", \"source_span\": \"Sounds good, we will review them on Monday's sync.\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S03_2dbcca8752\", \"event\": \"cancelled\", \"source_span\": \"change the primary brand accent\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.716593,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2150,
+  "output_tokens": 115,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:21:20.689343+00:00"
+}

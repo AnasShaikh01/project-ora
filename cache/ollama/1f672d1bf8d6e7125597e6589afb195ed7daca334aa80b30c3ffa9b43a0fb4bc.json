@@ -1,0 +1,14 @@
+{
+  "cache_key": "1f672d1bf8d6e7125597e6589afb195ed7daca334aa80b30c3ffa9b43a0fb4bc",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rahul\", \"action\": \"watch the match\", \"due_raw\": \"kal legs dard karenge 😂\", \"source_span\": \"Kya match tha bhai log, kal legs dard karenge 😂\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.115618,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2879,
+  "output_tokens": 83,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:52:45.273877+00:00"
+}

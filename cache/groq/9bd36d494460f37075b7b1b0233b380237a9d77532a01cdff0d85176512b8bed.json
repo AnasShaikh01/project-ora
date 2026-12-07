@@ -1,0 +1,14 @@
+{
+  "cache_key": "9bd36d494460f37075b7b1b0233b380237a9d77532a01cdff0d85176512b8bed",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S02_8ea580277e\",\"event\":\"done\",\"source_span\":\"PR #142 raised with rate-limit headers and unit tests.\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 4.814276,
+  "rate_limit_wait_seconds": 3.500438,
+  "input_tokens": 2068,
+  "output_tokens": 330,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-07T06:20:23.923669+00:00"
+}

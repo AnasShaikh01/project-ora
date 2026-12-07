@@ -1,0 +1,14 @@
+{
+  "cache_key": "35252b43564a7d7177c1b3251441364b10a981119b86e884909da22129c91e10",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S06_42bcd2ef12\", \"event\": \"done\", \"source_span\": \"Team, client release notes bhi publish karni hain Monday deployment se pehle.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.698025,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1803,
+  "output_tokens": 70,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:46:15.026128+00:00"
+}

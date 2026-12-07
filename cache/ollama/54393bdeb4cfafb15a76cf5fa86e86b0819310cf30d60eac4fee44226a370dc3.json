@@ -1,0 +1,14 @@
+{
+  "cache_key": "54393bdeb4cfafb15a76cf5fa86e86b0819310cf30d60eac4fee44226a370dc3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S07_a13371659d\", \"event\": \"done\", \"source_span\": \"book turf for Saturday 7 PM\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.810612,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2339,
+  "output_tokens": 60,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:50:42.653332+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "c4beacf7c5d6fd83378f30070bdb56058c0f765062370ab3acaf6516d9d2b39c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"export audit log documentation and sample payload\", \"due_raw\": \"aaj raat tak\", \"source_span\": \"um yeah one thing remaining on backend is the audit log export API aaj raat tak audit log endpoint ka documentation aur sample payload bhej dunga main\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 10.343907,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 3000,
+  "output_tokens": 98,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:27:14.498755+00:00"
+}

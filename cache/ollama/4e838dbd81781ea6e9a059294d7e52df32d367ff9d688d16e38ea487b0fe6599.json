@@ -1,0 +1,14 @@
+{
+  "cache_key": "4e838dbd81781ea6e9a059294d7e52df32d367ff9d688d16e38ea487b0fe6599",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"add role-based column visibility\", \"due_raw\": \"aaj shaam tak\", \"source_span\": \"haan aaj shaam tak role-based column visibility add ho jayegi\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.270815,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2890,
+  "output_tokens": 80,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:43:25.429703+00:00"
+}

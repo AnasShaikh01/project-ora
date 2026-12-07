@@ -1,0 +1,14 @@
+{
+  "cache_key": "35becbdc9ec01b70e2cde0404e18b7133797aab14105541c02348d7e60f0a15a",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"send the mechanical keyboard switch tester\", \"due_raw\": \"Monday\", \"source_span\": \"Cool, Monday ko le aaunga.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.742908,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2644,
+  "output_tokens": 67,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:51:44.434044+00:00"
+}

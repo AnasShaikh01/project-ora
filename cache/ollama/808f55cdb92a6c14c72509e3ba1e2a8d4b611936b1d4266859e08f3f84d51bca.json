@@ -1,0 +1,14 @@
+{
+  "cache_key": "808f55cdb92a6c14c72509e3ba1e2a8d4b611936b1d4266859e08f3f84d51bca",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"send a mechanical keyboard switch tester\", \"due_raw\": \"kal office aate waqt\", \"source_span\": \"Bhai woh mechanical keyboard switch tester bhej dena kal office aate waqt\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.121081,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2430,
+  "output_tokens": 84,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:50:48.778034+00:00"
+}

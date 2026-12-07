@@ -1,0 +1,487 @@
+{
+  "metadata": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b",
+    "extraction_prompt_version": "v2",
+    "extraction_mode": "replay",
+    "split": "dev",
+    "complete": true,
+    "warnings": [],
+    "evaluated_message_count": 64
+  },
+  "extraction": {
+    "metadata": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "prompt_version": "v2",
+      "complete": true,
+      "warnings": [],
+      "evaluated_message_count": 64,
+      "gold_promise_count": 16,
+      "predicted_promise_count": 19,
+      "span_iou_threshold": 0.5,
+      "action_overlap_threshold": 0.5
+    },
+    "lenient": {
+      "tp": 16,
+      "fp": 3,
+      "fn": 0,
+      "precision": 0.842105,
+      "recall": 1.0,
+      "f1": 0.914286
+    },
+    "strict": {
+      "tp": 11,
+      "fp": 8,
+      "fn": 5,
+      "precision": 0.578947,
+      "recall": 0.6875,
+      "f1": 0.628571
+    },
+    "field_accuracy": {
+      "matched_count": 16,
+      "owner_accuracy": 1.0,
+      "counterparty_accuracy": 0.8125,
+      "action_accuracy": 0.875,
+      "deadline_accuracy": 1.0,
+      "hedged_accuracy": 1.0,
+      "counts": {
+        "owner": {
+          "correct": 16,
+          "total": 16
+        },
+        "counterparty": {
+          "correct": 13,
+          "total": 16
+        },
+        "action": {
+          "correct": 14,
+          "total": 16
+        },
+        "deadline": {
+          "correct": 16,
+          "total": 16
+        },
+        "hedged": {
+          "correct": 16,
+          "total": 16
+        }
+      }
+    },
+    "performance": {
+      "total_messages": 64,
+      "evaluated_results_count": 64,
+      "missing_messages": 0,
+      "successful_messages": 64,
+      "failed_messages": 0,
+      "execution_success_rate": 1.0,
+      "total_requests": 129,
+      "total_retries": 0,
+      "total_processing_time_seconds": 626.013571,
+      "total_rate_limit_wait_seconds": 544.525732,
+      "total_unthrottled_time_seconds": 81.487839,
+      "rate_limit_overhead_ratio": 0.869831,
+      "median_latency_seconds": 6.310529,
+      "mean_latency_seconds": 9.781462,
+      "median_unthrottled_latency_seconds": 1.157725,
+      "mean_unthrottled_latency_seconds": 1.273247,
+      "total_input_tokens": 163901,
+      "total_output_tokens": 17632,
+      "total_tokens": 181533,
+      "missing_token_count_messages": 0,
+      "unpriced_hosted_messages": 0,
+      "actual_expenditure_usd": 0.0,
+      "estimated_usage_cost_usd": 0.025206,
+      "estimated_cost_per_1k_messages_usd": 0.393845
+    },
+    "error_analysis": {
+      "unmatched_predictions": [
+        {
+          "message_id": "call_dev_06",
+          "prediction": {
+            "message_id": "call_dev_06",
+            "owner": "Priya",
+            "counterparty": "users",
+            "action": "ensure users see a clean fallback screen",
+            "due_raw": null,
+            "due": null,
+            "source_span": "let's make sure users see a clean fallback screen",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "em_006",
+          "prediction": {
+            "message_id": "em_006",
+            "owner": "Priya",
+            "counterparty": "Riya",
+            "action": "forward the final deck to Riya",
+            "due_raw": "ahead of our 11 AM call",
+            "due": null,
+            "source_span": "Forwarding the final deck to Riya ahead of our 11 AM call.",
+            "hedged": false,
+            "confidence": 0.97
+          }
+        },
+        {
+          "message_id": "wa_g_012",
+          "prediction": {
+            "message_id": "wa_g_012",
+            "owner": "Priya",
+            "counterparty": "Amit",
+            "action": "give the item",
+            "due_raw": "kal 9 baje tak",
+            "due": "2026-12-03T09:00:00+05:30",
+            "source_span": "kal 9 baje tak de dena",
+            "hedged": false,
+            "confidence": 0.97
+          }
+        }
+      ],
+      "missed_gold_promises": [],
+      "incorrect_fields": [
+        {
+          "message_id": "call_dev_04",
+          "span_iou": 1.0,
+          "incorrect_fields": [
+            "counterparty"
+          ],
+          "prediction": {
+            "message_id": "call_dev_04",
+            "owner": "Rahul",
+            "counterparty": null,
+            "action": "audit Redis TTL config and push fix",
+            "due_raw": "aaj shaam tak",
+            "due": "2026-12-02T18:00:00+05:30",
+            "source_span": "aaj shaam tak Redis TTL config audit karke fix push ho jayega",
+            "hedged": false,
+            "confidence": 0.97
+          },
+          "gold": {
+            "promise_id": "P014",
+            "message_id": "call_dev_04",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "audit Redis TTL config and push fix",
+            "due_raw": "aaj shaam tak",
+            "due_iso": "2026-12-02T18:00:00+05:30",
+            "source_span": "aaj shaam tak Redis TTL config audit karke fix push ho jayega",
+            "hedged": false,
+            "status_final": "pending"
+          }
+        },
+        {
+          "message_id": "call_dev_07",
+          "span_iou": 1.0,
+          "incorrect_fields": [
+            "counterparty"
+          ],
+          "prediction": {
+            "message_id": "call_dev_07",
+            "owner": "Amit",
+            "counterparty": "users",
+            "action": "merge the Custom 500 fallback component",
+            "due_raw": "kal subah tak",
+            "due": "2026-12-03T09:00:00+05:30",
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "hedged": false,
+            "confidence": 0.97
+          },
+          "gold": {
+            "promise_id": "P015",
+            "message_id": "call_dev_07",
+            "owner": "Amit",
+            "counterparty": "Priya",
+            "action": "merge custom 500 fallback component",
+            "due_raw": "kal subah tak",
+            "due_iso": "2026-12-03T09:00:00+05:30",
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "hedged": false,
+            "status_final": "pending"
+          }
+        },
+        {
+          "message_id": "wa_1_015",
+          "span_iou": 0.75,
+          "incorrect_fields": [
+            "action"
+          ],
+          "prediction": {
+            "message_id": "wa_1_015",
+            "owner": "Rahul",
+            "counterparty": "Amit",
+            "action": "ping",
+            "due_raw": null,
+            "due": null,
+            "source_span": "ping kar dunga",
+            "hedged": false,
+            "confidence": 0.98
+          },
+          "gold": {
+            "promise_id": "P012",
+            "message_id": "wa_1_015",
+            "owner": "Rahul",
+            "counterparty": "Amit",
+            "action": "ping Amit before running the DB migration script",
+            "due_raw": null,
+            "due_iso": null,
+            "source_span": "pakka, ping kar dunga",
+            "hedged": false,
+            "status_final": "pending"
+          }
+        },
+        {
+          "message_id": "wa_g_014",
+          "span_iou": 1.0,
+          "incorrect_fields": [
+            "action"
+          ],
+          "prediction": {
+            "message_id": "wa_g_014",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "raise a PR",
+            "due_raw": "in 2 hours",
+            "due": "2026-12-02T14:03:00+05:30",
+            "source_span": "PR raise ho jayega in 2 hours.",
+            "hedged": false,
+            "confidence": 0.97
+          },
+          "gold": {
+            "promise_id": "P008",
+            "message_id": "wa_g_014",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "raise a pull request for the auth token refresh endpoint",
+            "due_raw": "in 2 hours",
+            "due_iso": "2026-12-02T14:03:00+05:30",
+            "source_span": "PR raise ho jayega in 2 hours",
+            "hedged": false,
+            "status_final": "done"
+          }
+        },
+        {
+          "message_id": "wa_g_019",
+          "span_iou": 1.0,
+          "incorrect_fields": [
+            "counterparty"
+          ],
+          "prediction": {
+            "message_id": "wa_g_019",
+            "owner": "Amit",
+            "counterparty": "Neha",
+            "action": "integrate frontend auth interceptor",
+            "due_raw": "kal shaam tak",
+            "due": "2026-12-03T18:00:00+05:30",
+            "source_span": "Frontend auth interceptor kal shaam tak integrate kar lunga",
+            "hedged": false,
+            "confidence": 0.97
+          },
+          "gold": {
+            "promise_id": "P010",
+            "message_id": "wa_g_019",
+            "owner": "Amit",
+            "counterparty": "Rahul",
+            "action": "integrate the frontend auth interceptor",
+            "due_raw": "kal shaam tak",
+            "due_iso": "2026-12-03T18:00:00+05:30",
+            "source_span": "Frontend auth interceptor kal shaam tak integrate kar lunga",
+            "hedged": false,
+            "status_final": "done"
+          }
+        }
+      ],
+      "failed_api_calls": []
+    }
+  },
+  "closing": {
+    "metadata": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-20b",
+      "extraction_prompt_version": "v2",
+      "extraction_mode": "replay",
+      "split": "dev",
+      "complete": true,
+      "warnings": [],
+      "evaluated_message_count": 64,
+      "gold_promise_count": 16,
+      "registered_promise_count": 19,
+      "aligned_promise_count": 16,
+      "gold_closing_event_count": 12,
+      "predicted_closing_event_count": 13
+    },
+    "overall": {
+      "tp": 9,
+      "fp": 4,
+      "fn": 3,
+      "precision": 0.692308,
+      "recall": 0.75,
+      "f1": 0.72
+    },
+    "per_event_type": {
+      "done": {
+        "tp": 7,
+        "fp": 3,
+        "fn": 3,
+        "precision": 0.7,
+        "recall": 0.7,
+        "f1": 0.7
+      },
+      "cancelled": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "rescheduled": {
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.666667
+      }
+    },
+    "promise_linking": {
+      "evaluated_predictions_on_gold_event_messages": 9,
+      "correct_links": 9,
+      "wrong_links": 0,
+      "accuracy": 1.0
+    },
+    "cross_app_completion": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.666667
+    },
+    "cross_app_overall": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 2,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.666667
+    },
+    "rescheduled_deadline_accuracy": {
+      "matched_rescheduled_count": 1,
+      "correct_deadlines": 1,
+      "accuracy": 1.0
+    },
+    "final_promise_status": {
+      "evaluated_gold_promises": 16,
+      "correct_final_status": 16,
+      "accuracy": 1.0
+    },
+    "error_analysis": {
+      "unmatched_predicted_events": [
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P001",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_006",
+            "promise_id": "pred_S01_69818ca0a2",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "kal bhej diya tha drive pe",
+            "new_due_raw": null,
+            "confidence": 0.99
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P008",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_016",
+            "promise_id": "pred_S02_2996157980",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Done scene, rate-limit headers bhi daal dunga usi PR mein.",
+            "new_due_raw": null,
+            "confidence": 0.95
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P011",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_012",
+            "promise_id": "pred_S02_ea8008a25d",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Okay got it.",
+            "new_due_raw": null,
+            "confidence": 0.95
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_07",
+            "promise_id": "pred_S09_46efafaa92",
+            "event": "rescheduled",
+            "new_due_iso": "2026-12-03T09:00:00+05:30",
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "new_due_raw": "kal subah tak",
+            "confidence": 0.95
+          }
+        }
+      ],
+      "missed_gold_events": [
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": true,
+          "gold": {
+            "message_id": "em_000",
+            "promise_id": "P001",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_g_018",
+            "promise_id": "P008",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": true,
+          "gold": {
+            "message_id": "em_007",
+            "promise_id": "P011",
+            "event": "done",
+            "new_due_iso": null
+          }
+        }
+      ],
+      "wrong_promise_links": [],
+      "reschedule_deadline_mismatches": [],
+      "final_status_mismatches": [],
+      "failed_closing_calls": []
+    }
+  },
+  "end_to_end_performance": {
+    "median_latency_per_message_seconds": 20.672063,
+    "median_closing_latency_per_active_message_seconds": 15.480494,
+    "estimated_total_uncached_latency_seconds": 1223.773669,
+    "estimated_total_uncached_cost_usd": 0.043145,
+    "estimated_cost_per_1k_messages_usd": 0.674141,
+    "actual_expenditure_usd": 0.0,
+    "failed_extraction_inferences": 0,
+    "failed_closing_inferences": 0
+  }
+}

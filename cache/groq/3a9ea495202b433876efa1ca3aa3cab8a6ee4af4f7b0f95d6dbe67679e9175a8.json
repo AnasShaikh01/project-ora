@@ -1,0 +1,14 @@
+{
+  "cache_key": "3a9ea495202b433876efa1ca3aa3cab8a6ee4af4f7b0f95d6dbe67679e9175a8",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S01_1feea3cb05\",\"event\":\"done\",\"source_span\":\"added the Q4 SLA metrics to the master deck\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 18.04891,
+  "rate_limit_wait_seconds": 16.500287,
+  "input_tokens": 2174,
+  "output_tokens": 935,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-07T06:19:10.045885+00:00"
+}

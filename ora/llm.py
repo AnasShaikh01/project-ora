@@ -76,6 +76,25 @@ def _extract_rate_limit_wait(exc: RateLimitError, rate_limit_attempt: int) -> fl
 
     return 2.0 * (2**rate_limit_attempt)
 
+def _is_daily_quota_exhausted(exc: RateLimitError) -> bool:
+    msg = str(exc).lower()
+    if (
+        "tokens per day" in msg
+        or "(tpd)" in msg
+        or "daily token limit" in msg
+        or "quota exceeded" in msg
+    ):
+        return True
+
+    response = getattr(exc, "response", None)
+    headers = getattr(response, "headers", None)
+    if headers is not None:
+        rem_tokens = headers.get("x-ratelimit-remaining-tokens")
+        if rem_tokens is not None and str(rem_tokens).strip() == "0":
+            reset_tokens = _parse_header_seconds(headers.get("x-ratelimit-reset-tokens"))
+            if reset_tokens is not None and reset_tokens > 300:
+                return True
+    return False
 
 def _extract_ollama_error_message(response: httpx.Response) -> str:
     try:
@@ -179,6 +198,19 @@ def _invoke_groq(
                 error=f"{type(exc).__name__}: {exc}",
             )
         except RateLimitError as exc:
+            if _is_daily_quota_exhausted(exc):
+                return LLMResult(
+                    content=None,
+                    provider="groq",
+                    model=target_model,
+                    latency_seconds=round(time.perf_counter() - overall_start, 6),
+                    rate_limit_wait_seconds=round(rate_limit_wait_total, 6),
+                    request_count=total_requests,
+                    input_tokens=total_input_tokens,
+                    output_tokens=total_output_tokens,
+                    success=False,
+                    error=f"QuotaExhaustedError (TPD): {exc}",
+                )
             last_error = f"RateLimitError: {exc}"
             if rate_limit_attempts >= rate_limit_retry_limit:
                 break

@@ -1,0 +1,14 @@
+{
+  "cache_key": "0de5b69d9d2df1d4f3abadf7cec191d4e180f10bd129237bb5f3cfdeaf75b2a8",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S03_8709a3bb21\", \"event\": \"done\", \"source_span\": \"zip in 3 hours mail pe bhejta hoon\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.596278,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1875,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:20:01.500455+00:00"
+}

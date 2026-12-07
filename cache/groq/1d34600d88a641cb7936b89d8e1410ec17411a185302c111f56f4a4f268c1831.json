@@ -1,0 +1,14 @@
+{
+  "cache_key": "1d34600d88a641cb7936b89d8e1410ec17411a185302c111f56f4a4f268c1831",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S01_354ad554be\",\"event\":\"done\",\"source_span\":\"Architecture diagram updated on Figma, link pinned.\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 0.770172,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2161,
+  "output_tokens": 284,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-06T20:49:47.178165+00:00"
+}

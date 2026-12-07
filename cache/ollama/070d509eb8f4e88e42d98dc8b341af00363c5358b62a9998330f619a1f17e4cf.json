@@ -1,0 +1,14 @@
+{
+  "cache_key": "070d509eb8f4e88e42d98dc8b341af00363c5358b62a9998330f619a1f17e4cf",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_75aa2a560a\", \"event\": \"done\", \"source_span\": \"sharing the proposed agenda for Friday's walkthrough.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.409639,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1805,
+  "output_tokens": 61,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:55:22.347907+00:00"
+}

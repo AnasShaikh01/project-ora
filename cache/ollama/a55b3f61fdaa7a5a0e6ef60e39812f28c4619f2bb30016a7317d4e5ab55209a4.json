@@ -1,0 +1,14 @@
+{
+  "cache_key": "a55b3f61fdaa7a5a0e6ef60e39812f28c4619f2bb30016a7317d4e5ab55209a4",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"pin the Tooltip microcopy doc link in the channel\", \"due_raw\": null, \"source_span\": \"Tooltip microcopy doc shared on Notion, link pinned in channel.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.689934,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2422,
+  "output_tokens": 76,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:45:15.449996+00:00"
+}

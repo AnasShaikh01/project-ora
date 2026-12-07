@@ -1,0 +1,14 @@
+{
+  "cache_key": "50d781f06b6deaf2d95d2c64278da654ee20f296afc872aad27ddac5b55827fb",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_d665d902b3\", \"event\": \"done\", \"source_span\": \"Hi team, our security team needs the OAuth token expiry policy documented.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.272118,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1796,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:57:53.378851+00:00"
+}

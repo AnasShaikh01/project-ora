@@ -1,0 +1,14 @@
+{
+  "cache_key": "b0e0179e8b8fd6bd2066cd71de897af8db8a78cd9dcfa3763ed1232caabab0bf",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Neha\", \"action\": \"walk through the demo deck\", \"due_raw\": \"today\", \"source_span\": \"thanks for joining on time. Riya, we have the full demo deck and staging environment ready to walk through today\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.867351,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2444,
+  "output_tokens": 83,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:26:02.870564+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "a9055101723739fb4bc39a802f9b7515e0a1bd0b383bca397ea087529a2917e8",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Priya\", \"action\": \"update onboarding welcome banner\", \"due_raw\": \"kal dopahar tak\", \"source_span\": \"Figma pe dalta hoon main\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.224165,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2965,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:40:16.339884+00:00"
+}

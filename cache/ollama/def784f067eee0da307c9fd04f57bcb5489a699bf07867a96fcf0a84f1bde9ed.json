@@ -1,0 +1,14 @@
+{
+  "cache_key": "def784f067eee0da307c9fd04f57bcb5489a699bf07867a96fcf0a84f1bde9ed",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"run the load testing script\", \"due_raw\": \"kal dopahar tak\", \"source_span\": \"agar time mila toh kal dopahar tak k6 script run kar lungi\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.070073,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2506,
+  "output_tokens": 82,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:22:49.461318+00:00"
+}

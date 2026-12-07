@@ -1,0 +1,14 @@
+{
+  "cache_key": "493be354ecc2a9e441029648ff76c3b5f3e5c2c37461dfa8d3c2f5813062196e",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"verify and download the billing CSV\", \"due_raw\": \"downloaded and verified\", \"source_span\": \"Downloaded and verified, numbers match Stripe payout.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.791937,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2490,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:56:38.370993+00:00"
+}

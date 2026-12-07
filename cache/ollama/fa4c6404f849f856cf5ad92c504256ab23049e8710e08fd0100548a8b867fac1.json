@@ -1,0 +1,14 @@
+{
+  "cache_key": "fa4c6404f849f856cf5ad92c504256ab23049e8710e08fd0100548a8b867fac1",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_28ca034aee\", \"event\": \"done\", \"source_span\": \"Thik hai, kal subah regression suite run kar lungi.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.030948,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2254,
+  "output_tokens": 65,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:23:14.363923+00:00"
+}

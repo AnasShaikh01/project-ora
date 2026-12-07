@@ -1,0 +1,14 @@
+{
+  "cache_key": "a1ad0f9c20ea5a1f4afae7f226ee5e0b075c52471f5331736940691071dee07e",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_343468855e\", \"event\": \"done\", \"source_span\": \"Awesome Neha, checking the email now.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.119652,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2234,
+  "output_tokens": 62,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:25:39.157856+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "06e5905cd4888d7982414534a0ef3c1194320d7e638d439b0e7b890998e3052d",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S08_9ae55f4be0\", \"event\": \"cancelled\", \"source_span\": \"Can someone also archive the old Jira sprint board?\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S08_f16fd1d25f\", \"event\": \"cancelled\", \"source_span\": \"Can someone also archive the old Jira sprint board?\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S08_91b6895254\", \"event\": \"cancelled\", \"source_span\": \"Can someone also archive the old Jira sprint board?\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S08_e9712ba56d\", \"event\": \"cancelled\", \"source_span\": \"Can someone also archive the old Jira sprint board?\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 14.657291,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2634,
+  "output_tokens": 235,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:56:53.032017+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "b07e1f7d6c5e49a6f739789c95f942cf8ad3226a2a7d6fff447757b697a1f277",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_68604e5419\", \"event\": \"done\", \"source_span\": \"Yes, loud and clear, I can see the live dashboard.\", \"new_due_raw\": null, \"confidence\": 0.99}]}",
+  "latency_seconds": 7.838532,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2317,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:40:48.240601+00:00"
+}

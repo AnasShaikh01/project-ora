@@ -1,0 +1,14 @@
+{
+  "cache_key": "92d64b07902f14f94a44073ac46cd12d4a14076a9765f3a3efb9f3a275da139e",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Amit\", \"action\": \"send the screen recording\", \"due_raw\": \"as discussed\", \"source_span\": \"Subject: Safari Mobile Menu Flicker Clip\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.200026,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2428,
+  "output_tokens": 69,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:24:59.584455+00:00"
+}

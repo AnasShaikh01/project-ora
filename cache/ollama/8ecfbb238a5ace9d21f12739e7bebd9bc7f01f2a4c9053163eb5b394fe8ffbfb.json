@@ -1,0 +1,14 @@
+{
+  "cache_key": "8ecfbb238a5ace9d21f12739e7bebd9bc7f01f2a4c9053163eb5b394fe8ffbfb",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rahul, Karan, Neha\", \"action\": \"organize Saturday evening turf football\", \"due_raw\": \"Saturday evening\", \"source_span\": \"Saturday evening turf football ka plan banayein kya?\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.837115,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2425,
+  "output_tokens": 79,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:48:44.173908+00:00"
+}

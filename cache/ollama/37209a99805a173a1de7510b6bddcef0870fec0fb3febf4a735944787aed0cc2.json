@@ -1,0 +1,14 @@
+{
+  "cache_key": "37209a99805a173a1de7510b6bddcef0870fec0fb3febf4a735944787aed0cc2",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_184814bc5a\", \"event\": \"cancelled\", \"source_span\": \"aaj nahi ho payega, kal subah tak pakka bhej dunga case study slide\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.553547,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2282,
+  "output_tokens": 75,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:55:51.325419+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "dfbc239105381c2c52de514fcee02300cf2b53b05020c832e3b25fb85799e34c",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S01_3fe6c1c535\",\"event\":\"cancelled\",\"source_span\":\"AWS cost sheet skip kar de\",\"new_due_raw\":null,\"confidence\":0.98}]}",
+  "latency_seconds": 22.19408,
+  "rate_limit_wait_seconds": 21.000325,
+  "input_tokens": 2082,
+  "output_tokens": 432,
+  "request_count": 3,
+  "success": true,
+  "created_at": "2026-12-07T06:18:31.111547+00:00"
+}

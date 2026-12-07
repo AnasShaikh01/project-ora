@@ -1,0 +1,14 @@
+{
+  "cache_key": "9a7b20475f43d7239949a7d07cd380c155046de97aafb023010a6a1ccb1240d4",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"send the mechanical keyboard switch tester\", \"due_raw\": \"abhi mat laana\", \"source_span\": \"Bhai aaj WFH kar raha hu, switch tester rehne de abhi mat laana.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.614275,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2577,
+  "output_tokens": 86,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:51:28.722077+00:00"
+}

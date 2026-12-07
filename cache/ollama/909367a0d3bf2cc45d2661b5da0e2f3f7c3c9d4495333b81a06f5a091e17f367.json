@@ -1,0 +1,14 @@
+{
+  "cache_key": "909367a0d3bf2cc45d2661b5da0e2f3f7c3c9d4495333b81a06f5a091e17f367",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_5c48ed81ad\", \"event\": \"done\", \"source_span\": \"Our compliance officers are going to love that detail.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.383673,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2287,
+  "output_tokens": 61,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:41:59.687143+00:00"
+}

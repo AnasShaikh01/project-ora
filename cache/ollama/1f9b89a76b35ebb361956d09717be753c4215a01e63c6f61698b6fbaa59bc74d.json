@@ -1,0 +1,14 @@
+{
+  "cache_key": "1f9b89a76b35ebb361956d09717be753c4215a01e63c6f61698b6fbaa59bc74d",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"switch to the usage and billing breakdown tab\", \"due_raw\": null, \"source_span\": \"Great, switching over to the usage and billing breakdown tab now.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.561016,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2892,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:42:53.994644+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "5f6e16b29d5309a912aa1b45e20c3241572ad4711bb14d0a7f5e50f07e130639",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_c6976dddbd\", \"event\": \"done\", \"source_span\": \"Verified Bug #88 on Safari, working fine now.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.463722,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2160,
+  "output_tokens": 62,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:22:15.418514+00:00"
+}

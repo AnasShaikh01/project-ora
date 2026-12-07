@@ -1,0 +1,14 @@
+{
+  "cache_key": "1d6d08de07885c65dd5b575c5b026122f179ad3d9a94eb71959ba64967ade258",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Neha\", \"action\": \"confirm staging freeze\", \"due_raw\": \"received with thanks\", \"source_span\": \"Received with thanks!\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.476689,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2509,
+  "output_tokens": 63,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:25:57.000115+00:00"
+}

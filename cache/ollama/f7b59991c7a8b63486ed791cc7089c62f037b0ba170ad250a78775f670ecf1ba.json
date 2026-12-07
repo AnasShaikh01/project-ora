@@ -1,0 +1,14 @@
+{
+  "cache_key": "f7b59991c7a8b63486ed791cc7089c62f037b0ba170ad250a78775f670ecf1ba",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"implement Tailwind classes for responsive grid\", \"due_raw\": \"kal subah\", \"source_span\": \"[voice note 0:24]\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.653735,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2847,
+  "output_tokens": 70,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:19:15.614415+00:00"
+}

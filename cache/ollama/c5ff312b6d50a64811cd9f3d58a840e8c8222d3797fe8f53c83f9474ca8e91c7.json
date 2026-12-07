@@ -1,0 +1,14 @@
+{
+  "cache_key": "c5ff312b6d50a64811cd9f3d58a840e8c8222d3797fe8f53c83f9474ca8e91c7",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_7b68db4c27\", \"event\": \"cancelled\", \"source_span\": \"Thanks Priya! Can you also include Q4 SLA numbers in the deck?\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 6.495094,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1892,
+  "output_tokens": 69,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:55:28.847106+00:00"
+}

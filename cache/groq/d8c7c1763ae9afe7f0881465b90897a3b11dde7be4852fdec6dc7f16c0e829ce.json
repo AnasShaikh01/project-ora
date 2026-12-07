@@ -1,0 +1,14 @@
+{
+  "cache_key": "d8c7c1763ae9afe7f0881465b90897a3b11dde7be4852fdec6dc7f16c0e829ce",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S01_4ce572b7ca\",\"event\":\"done\",\"source_span\":\"Just uploaded to shared folder, check karo.\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 18.803163,
+  "rate_limit_wait_seconds": 17.500143,
+  "input_tokens": 2086,
+  "output_tokens": 903,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-07T06:17:49.097948+00:00"
+}

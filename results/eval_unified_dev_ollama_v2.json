@@ -1,0 +1,1527 @@
+{
+  "metadata": {
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "extraction_prompt_version": "v2",
+    "extraction_mode": "replay",
+    "split": "dev",
+    "complete": true,
+    "warnings": [],
+    "evaluated_message_count": 64
+  },
+  "extraction": {
+    "metadata": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "prompt_version": "v2",
+      "complete": true,
+      "warnings": [],
+      "evaluated_message_count": 64,
+      "gold_promise_count": 16,
+      "predicted_promise_count": 39,
+      "span_iou_threshold": 0.5,
+      "action_overlap_threshold": 0.5
+    },
+    "lenient": {
+      "tp": 12,
+      "fp": 27,
+      "fn": 4,
+      "precision": 0.307692,
+      "recall": 0.75,
+      "f1": 0.436364
+    },
+    "strict": {
+      "tp": 9,
+      "fp": 30,
+      "fn": 7,
+      "precision": 0.230769,
+      "recall": 0.5625,
+      "f1": 0.327273
+    },
+    "field_accuracy": {
+      "matched_count": 12,
+      "owner_accuracy": 1.0,
+      "counterparty_accuracy": 1.0,
+      "action_accuracy": 0.833333,
+      "deadline_accuracy": 0.916667,
+      "hedged_accuracy": 0.916667,
+      "counts": {
+        "owner": {
+          "correct": 12,
+          "total": 12
+        },
+        "counterparty": {
+          "correct": 12,
+          "total": 12
+        },
+        "action": {
+          "correct": 10,
+          "total": 12
+        },
+        "deadline": {
+          "correct": 11,
+          "total": 12
+        },
+        "hedged": {
+          "correct": 11,
+          "total": 12
+        }
+      }
+    },
+    "performance": {
+      "total_messages": 64,
+      "evaluated_results_count": 64,
+      "missing_messages": 0,
+      "successful_messages": 64,
+      "failed_messages": 0,
+      "execution_success_rate": 1.0,
+      "total_requests": 64,
+      "total_retries": 0,
+      "total_processing_time_seconds": 469.548815,
+      "total_rate_limit_wait_seconds": 0.0,
+      "total_unthrottled_time_seconds": 469.548815,
+      "rate_limit_overhead_ratio": 0.0,
+      "median_latency_seconds": 6.775275,
+      "mean_latency_seconds": 7.3367,
+      "median_unthrottled_latency_seconds": 6.775275,
+      "mean_unthrottled_latency_seconds": 7.3367,
+      "total_input_tokens": 169026,
+      "total_output_tokens": 5014,
+      "total_tokens": 174040,
+      "missing_token_count_messages": 0,
+      "unpriced_hosted_messages": 0,
+      "actual_expenditure_usd": 0.0,
+      "estimated_usage_cost_usd": 0.0,
+      "estimated_cost_per_1k_messages_usd": 0.0
+    },
+    "error_analysis": {
+      "unmatched_predictions": [
+        {
+          "message_id": "call_dev_01",
+          "prediction": {
+            "message_id": "call_dev_01",
+            "owner": "Priya",
+            "counterparty": "Rahul",
+            "action": "check sprint backlog",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Hey team, quick check-in on the sprint backlog and staging alerts.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "call_dev_01",
+          "prediction": {
+            "message_id": "call_dev_01",
+            "owner": "Priya",
+            "counterparty": "Amit",
+            "action": "check staging alerts",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Hey team, quick check-in on the sprint backlog and staging alerts.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "call_dev_01",
+          "prediction": {
+            "message_id": "call_dev_01",
+            "owner": "Priya",
+            "counterparty": "Neha",
+            "action": "check staging alerts",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Hey team, quick check-in on the sprint backlog and staging alerts.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "call_dev_02",
+          "prediction": {
+            "message_id": "call_dev_02",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "address Redis memory spikes",
+            "due_raw": "this morning",
+            "due": null,
+            "source_span": "I noticed Redis memory spikes during batch ingestion this morning.",
+            "hedged": false,
+            "confidence": 0.96
+          }
+        },
+        {
+          "message_id": "call_dev_03",
+          "prediction": {
+            "message_id": "call_dev_03",
+            "owner": "Priya",
+            "counterparty": "Rahul",
+            "action": "investigate Redis key TTL settings",
+            "due_raw": "before tomorrow's load run",
+            "due": "2026-12-03T18:00:00+05:30",
+            "source_span": "Can someone investigate the Redis key TTL settings before tomorrow's load run?",
+            "hedged": false,
+            "confidence": 0.96
+          }
+        },
+        {
+          "message_id": "call_dev_05",
+          "prediction": {
+            "message_id": "call_dev_05",
+            "owner": "Amit",
+            "counterparty": "Priya",
+            "action": "fix staging error boundary page",
+            "due_raw": "still shows raw stack traces when 500 occurs",
+            "due": null,
+            "source_span": "still shows raw stack traces when 500 occurs",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "call_dev_06",
+          "prediction": {
+            "message_id": "call_dev_06",
+            "owner": "Priya",
+            "counterparty": "Rahul",
+            "action": "ensure users see a clean fallback screen",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Good catch, let's make sure users see a clean fallback screen",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "call_dev_10",
+          "prediction": {
+            "message_id": "call_dev_10",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "review the old feature flag cleanup",
+            "due_raw": "post-demo",
+            "due": null,
+            "source_span": "Woh abhi hold pe rakhte hain, post-demo dekhenge.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "call_dev_11",
+          "prediction": {
+            "message_id": "call_dev_11",
+            "owner": "Amit",
+            "counterparty": "Priya",
+            "action": "hold the feature flag post-demo",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Sounds good to me.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "em_004",
+          "prediction": {
+            "message_id": "em_004",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "add Q4 SLA metrics to the master deck",
+            "due_raw": "added the Q4 SLA metrics to the master deck",
+            "due": null,
+            "source_span": "added the Q4 SLA metrics to the master deck",
+            "hedged": false,
+            "confidence": 0.98
+          }
+        },
+        {
+          "message_id": "em_012",
+          "prediction": {
+            "message_id": "em_012",
+            "owner": "Riya",
+            "counterparty": "Priya",
+            "action": "inform compliance needs",
+            "due_raw": "have a good weekend!",
+            "due": null,
+            "source_span": "Nothing else for now, have a good weekend!",
+            "hedged": false,
+            "confidence": 0.98
+          }
+        },
+        {
+          "message_id": "wa_1_008",
+          "prediction": {
+            "message_id": "wa_1_008",
+            "owner": "Neha",
+            "counterparty": "Rahul",
+            "action": "update Postman collection",
+            "due_raw": "please",
+            "due": null,
+            "source_span": "Postman collection update kar de please, purane endpoints 404 de rahe",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_1_010",
+          "prediction": {
+            "message_id": "wa_1_010",
+            "owner": "Neha",
+            "counterparty": "Rahul",
+            "action": "check webhook retry logic status",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Thanks! Aur webhook retry logic ka kya status hai?",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_1_013",
+          "prediction": {
+            "message_id": "wa_1_013",
+            "owner": "Neha",
+            "counterparty": "Rahul",
+            "action": "clean Postman collection",
+            "due_raw": "clean lag raha hai",
+            "due": null,
+            "source_span": "Mail mil gaya, collection clean lag raha hai 👍",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_1_014",
+          "prediction": {
+            "message_id": "wa_1_014",
+            "owner": "Amit",
+            "counterparty": "Rahul",
+            "action": "run the DB migration script",
+            "due_raw": "se pehle",
+            "due": null,
+            "source_span": "Bhai DB migration script run karne se pehle ping karna",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_1_016",
+          "prediction": {
+            "message_id": "wa_1_016",
+            "owner": "Amit",
+            "counterparty": "Rahul",
+            "action": "ping",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Thanks bro.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_006",
+          "prediction": {
+            "message_id": "wa_g_006",
+            "owner": "Rahul",
+            "counterparty": "Neha",
+            "action": "check the drive",
+            "due_raw": null,
+            "due": null,
+            "source_span": "check kar ek baar",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_008",
+          "prediction": {
+            "message_id": "wa_g_008",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "send latency numbers",
+            "due_raw": "10 min",
+            "due": "2026-12-01T18:00:00+05:30",
+            "source_span": "Latency numbers ready hain, abhi 10 min mein mail kar raha hu.",
+            "hedged": false,
+            "confidence": 0.96
+          }
+        },
+        {
+          "message_id": "wa_g_008b",
+          "prediction": {
+            "message_id": "wa_g_008b",
+            "owner": "Neha",
+            "counterparty": "Priya",
+            "action": "create a comparison chart",
+            "due_raw": "agar time mila toh",
+            "due": null,
+            "source_span": "main bhi ek comparison chart bana du agar time mila toh, abhi confirm nahi",
+            "hedged": true,
+            "confidence": 0.91
+          }
+        },
+        {
+          "message_id": "wa_g_009",
+          "prediction": {
+            "message_id": "wa_g_009",
+            "owner": "Karan",
+            "counterparty": "Priya",
+            "action": "update architecture diagram on Figma",
+            "due_raw": "on Figma",
+            "due": null,
+            "source_span": "Architecture diagram updated on Figma, link pinned",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_011",
+          "prediction": {
+            "message_id": "wa_g_011",
+            "owner": "Amit",
+            "counterparty": "Priya",
+            "action": "send the case study slide",
+            "due_raw": "kal subah",
+            "due": "2026-12-03T09:00:00+05:30",
+            "source_span": "kal subah tak pakka bhej dunga case study slide",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_013",
+          "prediction": {
+            "message_id": "wa_g_013",
+            "owner": "Priya",
+            "counterparty": "Rahul",
+            "action": "refresh the Auth token endpoint",
+            "due_raw": "kab tak",
+            "due": null,
+            "source_span": "kab tak live hoga staging pe",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_015",
+          "prediction": {
+            "message_id": "wa_g_015",
+            "owner": "Amit",
+            "counterparty": "Rahul",
+            "action": "include rate-limit headers in the API response",
+            "due_raw": "response mein",
+            "due": null,
+            "source_span": "Bhai rate-limit headers bhi add kar dena response mein, frontend ko chahiye.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_017",
+          "prediction": {
+            "message_id": "wa_g_017",
+            "owner": "Neha",
+            "counterparty": "Rahul",
+            "action": "merge changes without test cases",
+            "due_raw": null,
+            "due": null,
+            "source_span": "merge kar do, production mein dekh lenge 🙄",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_018",
+          "prediction": {
+            "message_id": "wa_g_018",
+            "owner": "Rahul",
+            "counterparty": "Neha",
+            "action": "deploy staging",
+            "due_raw": null,
+            "due": null,
+            "source_span": "Staging deployed.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_018",
+          "prediction": {
+            "message_id": "wa_g_018",
+            "owner": "Rahul",
+            "counterparty": "Amit",
+            "action": "raise PR #142",
+            "due_raw": null,
+            "due": null,
+            "source_span": "PR #142 raised with rate-limit headers and unit tests.",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        },
+        {
+          "message_id": "wa_g_020",
+          "prediction": {
+            "message_id": "wa_g_020",
+            "owner": "Amit",
+            "counterparty": "Priya",
+            "action": "integrate frontend auth interceptor",
+            "due_raw": "kal shaam",
+            "due": "2026-12-03T18:00:00+05:30",
+            "source_span": "jaise pehle bola tha, auth interceptor kal shaam tak ho jayega",
+            "hedged": false,
+            "confidence": 0.95
+          }
+        }
+      ],
+      "missed_gold_promises": [
+        {
+          "message_id": "call_dev_04",
+          "gold": {
+            "promise_id": "P014",
+            "message_id": "call_dev_04",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "audit Redis TTL config and push fix",
+            "due_raw": "aaj shaam tak",
+            "due_iso": "2026-12-02T18:00:00+05:30",
+            "source_span": "aaj shaam tak Redis TTL config audit karke fix push ho jayega",
+            "hedged": false,
+            "status_final": "pending"
+          }
+        },
+        {
+          "message_id": "wa_1_009",
+          "gold": {
+            "promise_id": "P011",
+            "message_id": "wa_1_009",
+            "owner": "Rahul",
+            "counterparty": "Neha",
+            "action": "send the updated Postman collection JSON",
+            "due_raw": "aaj raat tak",
+            "due_iso": "2026-12-03T21:00:00+05:30",
+            "source_span": "Dekhta hu, aaj raat tak updated Postman JSON bhej dunga",
+            "hedged": true,
+            "status_final": "done"
+          }
+        },
+        {
+          "message_id": "wa_g_004",
+          "gold": {
+            "promise_id": "P002",
+            "message_id": "wa_g_004",
+            "owner": "Karan",
+            "counterparty": "Priya",
+            "action": "upload the new architecture diagram on Figma",
+            "due_raw": "kal subah tak",
+            "due_iso": "2026-12-02T09:00:00+05:30",
+            "source_span": "new diagram kal subah tak Figma pe upload ho jayega meri taraf se",
+            "hedged": false,
+            "status_final": "done"
+          }
+        },
+        {
+          "message_id": "wa_g_019",
+          "gold": {
+            "promise_id": "P010",
+            "message_id": "wa_g_019",
+            "owner": "Amit",
+            "counterparty": "Rahul",
+            "action": "integrate the frontend auth interceptor",
+            "due_raw": "kal shaam tak",
+            "due_iso": "2026-12-03T18:00:00+05:30",
+            "source_span": "Frontend auth interceptor kal shaam tak integrate kar lunga",
+            "hedged": false,
+            "status_final": "done"
+          }
+        }
+      ],
+      "incorrect_fields": [
+        {
+          "message_id": "wa_1_015",
+          "span_iou": 0.8,
+          "incorrect_fields": [
+            "action"
+          ],
+          "prediction": {
+            "message_id": "wa_1_015",
+            "owner": "Rahul",
+            "counterparty": "Amit",
+            "action": "ping",
+            "due_raw": "pakka",
+            "due": null,
+            "source_span": "Haan pakka, ping kar dunga.",
+            "hedged": false,
+            "confidence": 0.95
+          },
+          "gold": {
+            "promise_id": "P012",
+            "message_id": "wa_1_015",
+            "owner": "Rahul",
+            "counterparty": "Amit",
+            "action": "ping Amit before running the DB migration script",
+            "due_raw": null,
+            "due_iso": null,
+            "source_span": "pakka, ping kar dunga",
+            "hedged": false,
+            "status_final": "pending"
+          }
+        },
+        {
+          "message_id": "wa_g_007",
+          "span_iou": 1.0,
+          "incorrect_fields": [
+            "deadline"
+          ],
+          "prediction": {
+            "message_id": "wa_g_007",
+            "owner": "Priya",
+            "counterparty": "Riya",
+            "action": "send agenda mail",
+            "due_raw": "from my side",
+            "due": null,
+            "source_span": "Riya ko agenda mail aaj raat tak chala jayega from my side",
+            "hedged": false,
+            "confidence": 0.95
+          },
+          "gold": {
+            "promise_id": "P003",
+            "message_id": "wa_g_007",
+            "owner": "Priya",
+            "counterparty": "Riya",
+            "action": "send the meeting agenda email to Riya",
+            "due_raw": "aaj raat tak",
+            "due_iso": "2026-12-01T21:00:00+05:30",
+            "source_span": "Riya ko agenda mail aaj raat tak chala jayega from my side",
+            "hedged": false,
+            "status_final": "done"
+          }
+        },
+        {
+          "message_id": "wa_g_010",
+          "span_iou": 0.615385,
+          "incorrect_fields": [
+            "hedged"
+          ],
+          "prediction": {
+            "message_id": "wa_g_010",
+            "owner": "Amit",
+            "counterparty": "Priya",
+            "action": "draft the case study slide",
+            "due_raw": "aaj EOD tak",
+            "due": "2026-12-02T18:00:00+05:30",
+            "source_span": "case study slide ke liye try karunga aaj EOD tak draft dene ka",
+            "hedged": false,
+            "confidence": 0.95
+          },
+          "gold": {
+            "promise_id": "P004",
+            "message_id": "wa_g_010",
+            "owner": "Amit",
+            "counterparty": "Priya",
+            "action": "provide a draft for the case study slide",
+            "due_raw": "aaj EOD tak",
+            "due_iso": "2026-12-02T18:00:00+05:30",
+            "source_span": "try karunga aaj EOD tak draft dene ka",
+            "hedged": true,
+            "status_final": "done"
+          }
+        },
+        {
+          "message_id": "wa_g_014",
+          "span_iou": 1.0,
+          "incorrect_fields": [
+            "action"
+          ],
+          "prediction": {
+            "message_id": "wa_g_014",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "raise PR",
+            "due_raw": "in 2 hours",
+            "due": "2026-12-02T14:03:00+05:30",
+            "source_span": "PR raise ho jayega in 2 hours",
+            "hedged": false,
+            "confidence": 0.95
+          },
+          "gold": {
+            "promise_id": "P008",
+            "message_id": "wa_g_014",
+            "owner": "Rahul",
+            "counterparty": "Priya",
+            "action": "raise a pull request for the auth token refresh endpoint",
+            "due_raw": "in 2 hours",
+            "due_iso": "2026-12-02T14:03:00+05:30",
+            "source_span": "PR raise ho jayega in 2 hours",
+            "hedged": false,
+            "status_final": "done"
+          }
+        }
+      ],
+      "failed_api_calls": []
+    }
+  },
+  "closing": {
+    "metadata": {
+      "provider": "ollama",
+      "model": "qwen2.5:1.5b",
+      "extraction_prompt_version": "v2",
+      "extraction_mode": "replay",
+      "split": "dev",
+      "complete": true,
+      "warnings": [],
+      "evaluated_message_count": 64,
+      "gold_promise_count": 16,
+      "registered_promise_count": 39,
+      "aligned_promise_count": 12,
+      "gold_closing_event_count": 12,
+      "predicted_closing_event_count": 37
+    },
+    "overall": {
+      "tp": 1,
+      "fp": 36,
+      "fn": 11,
+      "precision": 0.027027,
+      "recall": 0.083333,
+      "f1": 0.040816
+    },
+    "per_event_type": {
+      "done": {
+        "tp": 1,
+        "fp": 29,
+        "fn": 9,
+        "precision": 0.033333,
+        "recall": 0.1,
+        "f1": 0.05
+      },
+      "cancelled": {
+        "tp": 0,
+        "fp": 7,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "rescheduled": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    },
+    "promise_linking": {
+      "evaluated_predictions_on_gold_event_messages": 5,
+      "correct_links": 1,
+      "wrong_links": 4,
+      "accuracy": 0.2
+    },
+    "cross_app_completion": {
+      "tp": 1,
+      "fp": 6,
+      "fn": 3,
+      "precision": 0.142857,
+      "recall": 0.25,
+      "f1": 0.181818
+    },
+    "cross_app_overall": {
+      "tp": 1,
+      "fp": 7,
+      "fn": 3,
+      "precision": 0.125,
+      "recall": 0.25,
+      "f1": 0.166667
+    },
+    "rescheduled_deadline_accuracy": {
+      "matched_rescheduled_count": 0,
+      "correct_deadlines": 0,
+      "accuracy": 0.0
+    },
+    "final_promise_status": {
+      "evaluated_gold_promises": 16,
+      "correct_final_status": 5,
+      "accuracy": 0.3125
+    },
+    "error_analysis": {
+      "unmatched_predicted_events": [
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P001",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_003",
+            "promise_id": "pred_S01_69818ca0a2",
+            "event": "cancelled",
+            "new_due_iso": null,
+            "source_span": "Someone should update the architecture slide too, purana diagram hai.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_008",
+            "promise_id": "pred_S01_cae5d14033",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Latency numbers ready hain",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": true,
+          "prediction": {
+            "message_id": "em_000",
+            "promise_id": "pred_S01_5c84fcb263",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "attached is the latency benchmark summary CSV",
+            "new_due_raw": null,
+            "confidence": 0.97
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": true,
+          "prediction": {
+            "message_id": "em_000",
+            "promise_id": "pred_S01_fa7818616e",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "attached is the latency benchmark summary CSV",
+            "new_due_raw": null,
+            "confidence": 0.97
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": true,
+          "prediction": {
+            "message_id": "em_002",
+            "promise_id": "pred_S01_7b68db4c27",
+            "event": "cancelled",
+            "new_due_iso": null,
+            "source_span": "Thanks Priya! Can you also include Q4 SLA numbers in the deck?",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P007",
+          "cross_app": true,
+          "prediction": {
+            "message_id": "wa_g_010",
+            "promise_id": "pred_S01_1feea3cb05",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Priya, case study slide ke liye try karunga aaj EOD tak draft dene ka",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P004",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_001",
+            "promise_id": "pred_S01_4ce572b7ca",
+            "event": "cancelled",
+            "new_due_iso": null,
+            "source_span": "cost breakdown sheet bhi Riya maang rahi hai.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P005",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_011",
+            "promise_id": "pred_S01_184814bc5a",
+            "event": "cancelled",
+            "new_due_iso": null,
+            "source_span": "aaj nahi ho payega, kal subah tak pakka bhej dunga case study slide",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_012",
+            "promise_id": "pred_S01_8fa0fbd37d",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Cool, kal 9 baje tak de dena.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P006",
+          "cross_app": true,
+          "prediction": {
+            "message_id": "em_004",
+            "promise_id": "pred_S01_fadcf61db8",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "added the Q4 SLA metrics to the master deck.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P008",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_015",
+            "promise_id": "pred_S02_50a253c472",
+            "event": "cancelled",
+            "new_due_iso": null,
+            "source_span": "Bhai rate-limit headers bhi add kar dena response mein, frontend ko chahiye.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_015",
+            "promise_id": "pred_S02_e6b3c6be44",
+            "event": "cancelled",
+            "new_due_iso": null,
+            "source_span": "Bhai rate-limit headers bhi add kar dena response mein, frontend ko chahiye.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_016",
+            "promise_id": "pred_S02_ce312b2541",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Done scene, rate-limit headers bhi daal dunga usi PR mein.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P009",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_017",
+            "promise_id": "pred_S02_8ea580277e",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "bina test cases ke hi merge kar do, production mein dekh lenge",
+            "new_due_raw": null,
+            "confidence": 0.95
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_018",
+            "promise_id": "pred_S02_c254e6b01d",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "PR #142 raised with rate-limit headers and unit tests. Staging deployed.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_g_020",
+            "promise_id": "pred_S02_37312bb1fd",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "auth interceptor kal shaam tak ho jayega",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_008",
+            "promise_id": "pred_S02_917d779dd4",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Postman collection update kar de please",
+            "new_due_raw": null,
+            "confidence": 0.95
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_008",
+            "promise_id": "pred_S02_4f07855896",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Postman collection update kar de please",
+            "new_due_raw": null,
+            "confidence": 0.95
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_010",
+            "promise_id": "pred_S02_f94ed8dfba",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Thanks!",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_011",
+            "promise_id": "pred_S02_cfd1a223c5",
+            "event": "cancelled",
+            "new_due_iso": null,
+            "source_span": "Amit will handle the webhook consumer side, main sirf payload bhej raha.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": true,
+          "prediction": {
+            "message_id": "em_008",
+            "promise_id": "pred_S02_5cfca40f10",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Imported and verified all 14 routes. Smoke tests passing.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_015",
+            "promise_id": "pred_S02_176da06903",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Haan pakka, ping kar dunga.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P012",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "wa_1_016",
+            "promise_id": "pred_S02_063422e7f4",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Thanks bro.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": true,
+          "prediction": {
+            "message_id": "em_009",
+            "promise_id": "pred_S02_d665d902b3",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Hi team, our security team needs the OAuth token expiry policy documented.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P013",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "em_011",
+            "promise_id": "pred_S02_a3036db5e9",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Thanks Rahul. Riya, let us know if your team needs anything else for compliance.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_04",
+            "promise_id": "pred_S09_3024c82287",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Redis TTL config audit karke fix push ho jayega",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_05",
+            "promise_id": "pred_S09_333bffd00d",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Also, the staging error boundary page still shows raw stack traces when 500 occurs.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_07",
+            "promise_id": "pred_S09_46efafaa92",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_07",
+            "promise_id": "pred_S09_d4bc88f9ed",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_07",
+            "promise_id": "pred_S09_c3008960f9",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_07",
+            "promise_id": "pred_S09_25a4ca8a37",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_07",
+            "promise_id": "pred_S09_cbde1a862b",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Custom 500 fallback component kal subah tak merge karta hoon main",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P015",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_08",
+            "promise_id": "pred_S09_413e7bcbeb",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Main try karungi kal dopahar tak staging smoke checklist update karne ka",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "no_matching_gold_event",
+          "mapped_gold_promise_id": "P016",
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_09",
+            "promise_id": "pred_S09_9e9ca54fc5",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Awesome. What about the old feature flag cleanup we discussed yesterday?",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_11",
+            "promise_id": "pred_S09_3e07404868",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Sounds good to me.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "unmapped_promise_id",
+          "mapped_gold_promise_id": null,
+          "cross_app": false,
+          "prediction": {
+            "message_id": "call_dev_12",
+            "promise_id": "pred_S09_6f5dfae360",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "Thanks everyone, let's jump back to our tasks.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        }
+      ],
+      "missed_gold_events": [
+        {
+          "reason": "promise_not_extracted",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_g_009",
+            "promise_id": "P002",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_g_011",
+            "promise_id": "P004",
+            "event": "rescheduled",
+            "new_due_iso": "2026-12-03T09:00:00+05:30"
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_1_003",
+            "promise_id": "P005",
+            "event": "cancelled",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_1_006",
+            "promise_id": "P004",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": true,
+          "gold": {
+            "message_id": "em_000",
+            "promise_id": "P001",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": false,
+          "gold": {
+            "message_id": "em_004",
+            "promise_id": "P007",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": true,
+          "gold": {
+            "message_id": "em_005",
+            "promise_id": "P006",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_g_018",
+            "promise_id": "P008",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "closing_event_not_detected",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_g_018",
+            "promise_id": "P009",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "promise_not_extracted",
+          "cross_app": false,
+          "gold": {
+            "message_id": "wa_g_022",
+            "promise_id": "P010",
+            "event": "done",
+            "new_due_iso": null
+          }
+        },
+        {
+          "reason": "promise_not_extracted",
+          "cross_app": true,
+          "gold": {
+            "message_id": "em_007",
+            "promise_id": "P011",
+            "event": "done",
+            "new_due_iso": null
+          }
+        }
+      ],
+      "wrong_promise_links": [
+        {
+          "reason": "wrong_or_unmapped_promise",
+          "message_id": "em_000",
+          "event": "done",
+          "pred_promise_id": "pred_S01_5c84fcb263",
+          "mapped_gold_promise_id": null,
+          "expected_gold_promise_ids": [
+            "P001"
+          ],
+          "prediction": {
+            "message_id": "em_000",
+            "promise_id": "pred_S01_5c84fcb263",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "attached is the latency benchmark summary CSV",
+            "new_due_raw": null,
+            "confidence": 0.97
+          }
+        },
+        {
+          "reason": "wrong_or_unmapped_promise",
+          "message_id": "em_000",
+          "event": "done",
+          "pred_promise_id": "pred_S01_fa7818616e",
+          "mapped_gold_promise_id": null,
+          "expected_gold_promise_ids": [
+            "P001"
+          ],
+          "prediction": {
+            "message_id": "em_000",
+            "promise_id": "pred_S01_fa7818616e",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "attached is the latency benchmark summary CSV",
+            "new_due_raw": null,
+            "confidence": 0.97
+          }
+        },
+        {
+          "reason": "wrong_or_unmapped_promise",
+          "message_id": "em_004",
+          "event": "done",
+          "pred_promise_id": "pred_S01_fadcf61db8",
+          "mapped_gold_promise_id": "P006",
+          "expected_gold_promise_ids": [
+            "P007"
+          ],
+          "prediction": {
+            "message_id": "em_004",
+            "promise_id": "pred_S01_fadcf61db8",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "added the Q4 SLA metrics to the master deck.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        },
+        {
+          "reason": "wrong_or_unmapped_promise",
+          "message_id": "wa_g_018",
+          "event": "done",
+          "pred_promise_id": "pred_S02_c254e6b01d",
+          "mapped_gold_promise_id": null,
+          "expected_gold_promise_ids": [
+            "P008",
+            "P009"
+          ],
+          "prediction": {
+            "message_id": "wa_g_018",
+            "promise_id": "pred_S02_c254e6b01d",
+            "event": "done",
+            "new_due_iso": null,
+            "source_span": "PR #142 raised with rate-limit headers and unit tests. Staging deployed.",
+            "new_due_raw": null,
+            "confidence": 0.98
+          }
+        }
+      ],
+      "reschedule_deadline_mismatches": [],
+      "final_status_mismatches": [
+        {
+          "gold_promise_id": "P001",
+          "pred_promise_id": "pred_S01_69818ca0a2",
+          "predicted_status": "cancelled",
+          "gold_status_final": "done"
+        },
+        {
+          "gold_promise_id": "P002",
+          "pred_promise_id": null,
+          "predicted_status": "unextracted",
+          "gold_status_final": "done"
+        },
+        {
+          "gold_promise_id": "P004",
+          "pred_promise_id": "pred_S01_4ce572b7ca",
+          "predicted_status": "cancelled",
+          "gold_status_final": "done"
+        },
+        {
+          "gold_promise_id": "P008",
+          "pred_promise_id": "pred_S02_50a253c472",
+          "predicted_status": "cancelled",
+          "gold_status_final": "done"
+        },
+        {
+          "gold_promise_id": "P010",
+          "pred_promise_id": null,
+          "predicted_status": "unextracted",
+          "gold_status_final": "done"
+        },
+        {
+          "gold_promise_id": "P011",
+          "pred_promise_id": null,
+          "predicted_status": "unextracted",
+          "gold_status_final": "done"
+        },
+        {
+          "gold_promise_id": "P012",
+          "pred_promise_id": "pred_S02_063422e7f4",
+          "predicted_status": "done",
+          "gold_status_final": "pending"
+        },
+        {
+          "gold_promise_id": "P013",
+          "pred_promise_id": "pred_S02_a3036db5e9",
+          "predicted_status": "done",
+          "gold_status_final": "pending"
+        },
+        {
+          "gold_promise_id": "P014",
+          "pred_promise_id": null,
+          "predicted_status": "unextracted",
+          "gold_status_final": "pending"
+        },
+        {
+          "gold_promise_id": "P015",
+          "pred_promise_id": "pred_S09_413e7bcbeb",
+          "predicted_status": "done",
+          "gold_status_final": "pending"
+        },
+        {
+          "gold_promise_id": "P016",
+          "pred_promise_id": "pred_S09_9e9ca54fc5",
+          "predicted_status": "done",
+          "gold_status_final": "pending"
+        }
+      ],
+      "failed_closing_calls": []
+    }
+  },
+  "end_to_end_performance": {
+    "median_latency_per_message_seconds": 12.148917,
+    "median_closing_latency_per_active_message_seconds": 6.924425,
+    "estimated_total_uncached_latency_seconds": 776.294567,
+    "estimated_total_uncached_cost_usd": 0.0,
+    "estimated_cost_per_1k_messages_usd": 0.0,
+    "actual_expenditure_usd": 0.0,
+    "failed_extraction_inferences": 0,
+    "failed_closing_inferences": 0
+  }
+}

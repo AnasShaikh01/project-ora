@@ -1,0 +1,14 @@
+{
+  "cache_key": "b25457e812dd7d18c5f8ef0b02b4c3e3816b366f57f92d5f76d6d079c2d7955b",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_d8caac4494\", \"event\": \"done\", \"source_span\": \"Let's do a quick round-robin on deliverables first so nothing slips through the cracks.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 6.143931,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1998,
+  "output_tokens": 69,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:26:14.983422+00:00"
+}

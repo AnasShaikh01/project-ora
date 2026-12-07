@@ -1,0 +1,14 @@
+{
+  "cache_key": "ec49db5c618bf290d38a4969431d63bffe3e096decd07f18a31ef4da62fa00e3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Rahul\", \"action\": \"check the DM attachment\", \"due_raw\": null, \"source_span\": \"Checked the DM attachment, looks good.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.313324,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2861,
+  "output_tokens": 65,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:56:15.935711+00:00"
+}

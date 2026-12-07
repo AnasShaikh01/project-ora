@@ -1,0 +1,14 @@
+{
+  "cache_key": "8f5b8d582d072997e39312640c24999a3a6a6b5ea1537870ebffa2c24fea383c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_ce312b2541\", \"event\": \"done\", \"source_span\": \"Done scene, rate-limit headers bhi daal dunga usi PR mein.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 6.47329,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2003,
+  "output_tokens": 68,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:56:38.309628+00:00"
+}

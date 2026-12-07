@@ -1,0 +1,14 @@
+{
+  "cache_key": "e454ff6415a013873fd50e08f92c747c79179a9a131090c4cb565e7d4e8293c0",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"promises\":[{\"owner\":\"Priya\",\"counterparty\":\"Riya\",\"action\":\"send agenda mail to Riya\",\"due_raw\":\"aaj raat tak\",\"source_span\":\"agenda mail aaj raat tak chala jayega from my side\",\"hedged\":false,\"confidence\":0.97}]}",
+  "latency_seconds": 22.442024,
+  "rate_limit_wait_seconds": 21.500551,
+  "input_tokens": 2774,
+  "output_tokens": 419,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-06T20:47:49.303082+00:00"
+}

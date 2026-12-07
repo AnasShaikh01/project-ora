@@ -1,0 +1,14 @@
+{
+  "cache_key": "8f141791674d9091cee5f81d69230994aa563cd39ebaff65d236144b3881d3a4",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S01_13db2a05e6\",\"event\":\"done\",\"source_span\":\"please find the compiled presentation attached\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 22.648199,
+  "rate_limit_wait_seconds": 21.500221,
+  "input_tokens": 1868,
+  "output_tokens": 531,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-07T06:19:33.203100+00:00"
+}

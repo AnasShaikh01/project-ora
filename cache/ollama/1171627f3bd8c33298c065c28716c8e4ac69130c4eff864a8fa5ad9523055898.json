@@ -1,0 +1,14 @@
+{
+  "cache_key": "1171627f3bd8c33298c065c28716c8e4ac69130c4eff864a8fa5ad9523055898",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"share screen for analytics overview\", \"due_raw\": null, \"source_span\": \"sharing my screen now, let me know once the analytics overview loads.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.150234,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2952,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:40:40.398532+00:00"
+}

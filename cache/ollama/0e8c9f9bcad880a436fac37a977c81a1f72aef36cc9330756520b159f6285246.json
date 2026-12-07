@@ -1,0 +1,14 @@
+{
+  "cache_key": "0e8c9f9bcad880a436fac37a977c81a1f72aef36cc9330756520b159f6285246",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Neha\", \"action\": \"park car\", \"due_raw\": \"2 min\", \"source_span\": \"Parking mein hu, 2 min mein aaya.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.842144,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2874,
+  "output_tokens": 68,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:52:20.663201+00:00"
+}

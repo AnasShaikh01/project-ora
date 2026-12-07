@@ -1,0 +1,14 @@
+{
+  "cache_key": "4506bf45e30d1f9ac58344c7c26d9401d8d4e796cfe58633afa1e889855df74b",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Neha\", \"action\": \"check the email\", \"due_raw\": \"now\", \"source_span\": \"Awesome Neha, checking the email now.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.147182,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2851,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:25:46.310918+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "c8cd01f1ede172c1dd6cd711cfd8d0ace2795e4cf68adf23df83cf25560868fb",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"send the optimized 24px SVG icon set\", \"due_raw\": \"attached\", \"source_span\": \"Subject: Exported SVG Icon Pack\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.348196,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2434,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:20:48.039962+00:00"
+}

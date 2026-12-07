@@ -1,0 +1,14 @@
+{
+  "cache_key": "1db051ab30308093da58462cee168daf09cecdfa5c3f90b7da5353dc2f8e2250",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"promises\":[{\"owner\":\"Amit\",\"counterparty\":\"Karan\",\"action\":\"keep modal padding 24px\",\"due_raw\":null,\"source_span\":\"modal padding 24px hi rakhunga\",\"hedged\":false,\"confidence\":0.97}]}",
+  "latency_seconds": 1.468518,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2728,
+  "output_tokens": 527,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T10:24:52.891016+00:00"
+}

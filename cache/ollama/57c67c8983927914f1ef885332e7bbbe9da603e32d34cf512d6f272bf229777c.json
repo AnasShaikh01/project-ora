@@ -1,0 +1,14 @@
+{
+  "cache_key": "57c67c8983927914f1ef885332e7bbbe9da603e32d34cf512d6f272bf229777c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Riya\", \"action\": \"update permission matrix tooltip copy\", \"due_raw\": \"placeholder text in two columns\", \"source_span\": \"just remember that the permission matrix tooltip copy still has placeholder text in two columns\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.584731,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2952,
+  "output_tokens": 78,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:29:41.349166+00:00"
+}

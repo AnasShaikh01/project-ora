@@ -1,0 +1,14 @@
+{
+  "cache_key": "83932aa2f6725192abfdd7ec8715edd7c194a07fc4e66a994656c3abb7450dd6",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"change the primary brand accent\", \"due_raw\": \"can we change the primary brand accent from indigo to teal?\", \"source_span\": \"can we change the primary brand accent from indigo to teal?\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.312637,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2501,
+  "output_tokens": 82,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:21:01.654620+00:00"
+}

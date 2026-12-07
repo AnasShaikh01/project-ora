@@ -1,0 +1,14 @@
+{
+  "cache_key": "7715b7b598ab6923e1483870b8549c3e3289ce15c17c5ee6238292478afc07ee",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rahul\", \"action\": \"send on GPay\", \"due_raw\": null, \"source_span\": \"Sent on GPay, check kar.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.829935,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2553,
+  "output_tokens": 65,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:53:39.681881+00:00"
+}

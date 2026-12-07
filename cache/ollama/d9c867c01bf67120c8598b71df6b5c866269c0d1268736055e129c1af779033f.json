@@ -1,0 +1,14 @@
+{
+  "cache_key": "d9c867c01bf67120c8598b71df6b5c866269c0d1268736055e129c1af779033f",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S07_a13371659d\", \"event\": \"done\", \"source_span\": \"kal subah bag mein rakh lunga pakka\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.678977,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2512,
+  "output_tokens": 64,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:50:57.463854+00:00"
+}

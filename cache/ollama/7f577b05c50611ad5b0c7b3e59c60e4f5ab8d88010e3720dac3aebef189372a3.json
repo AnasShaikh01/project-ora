@@ -1,0 +1,14 @@
+{
+  "cache_key": "7f577b05c50611ad5b0c7b3e59c60e4f5ab8d88010e3720dac3aebef189372a3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"say goodbye\", \"due_raw\": \"bye\", \"source_span\": \"bye Riya, have a great weekend.\", \"hedged\": false, \"confidence\": 0.99}]}",
+  "latency_seconds": 7.644325,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2884,
+  "output_tokens": 65,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:44:40.765333+00:00"
+}

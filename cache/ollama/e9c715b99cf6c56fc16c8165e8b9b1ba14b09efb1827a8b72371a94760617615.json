@@ -1,0 +1,14 @@
+{
+  "cache_key": "e9c715b99cf6c56fc16c8165e8b9b1ba14b09efb1827a8b72371a94760617615",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_6170f100bf\", \"event\": \"done\", \"source_span\": \"permission matrix tooltip copy still has placeholder text\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_451e6b02c9\", \"event\": \"done\", \"source_span\": \"fix the CSV export button\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_f50544163c\", \"event\": \"done\", \"source_span\": \"generate and email sandbox API keys\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_ec7036d37e\", \"event\": \"done\", \"source_span\": \"complete frontend flow for read-only auditor role\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 15.813268,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2621,
+  "output_tokens": 224,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:29:32.761794+00:00"
+}

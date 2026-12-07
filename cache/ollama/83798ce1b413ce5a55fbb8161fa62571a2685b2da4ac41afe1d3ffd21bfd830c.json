@@ -1,0 +1,14 @@
+{
+  "cache_key": "83798ce1b413ce5a55fbb8161fa62571a2685b2da4ac41afe1d3ffd21bfd830c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"show real-time updates via server-sent events\", \"due_raw\": \"from the top left KPI cards\", \"source_span\": \"So starting from the top left KPI cards, every metric updates in real time via server-sent events.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.693217,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2932,
+  "output_tokens": 90,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:41:04.788611+00:00"
+}

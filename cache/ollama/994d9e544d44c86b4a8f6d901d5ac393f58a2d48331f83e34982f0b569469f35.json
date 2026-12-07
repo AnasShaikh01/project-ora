@@ -1,0 +1,14 @@
+{
+  "cache_key": "994d9e544d44c86b4a8f6d901d5ac393f58a2d48331f83e34982f0b569469f35",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Karan\", \"action\": \"send Lottie file for loading skeleton animation\", \"due_raw\": \"null\", \"source_span\": \"Aur loading skeleton animation ka Lottie file? null\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.642413,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2564,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:20:18.657223+00:00"
+}

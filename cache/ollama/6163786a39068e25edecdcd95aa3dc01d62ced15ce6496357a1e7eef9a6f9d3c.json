@@ -1,0 +1,14 @@
+{
+  "cache_key": "6163786a39068e25edecdcd95aa3dc01d62ced15ce6496357a1e7eef9a6f9d3c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"push deployment runbook\", \"due_raw\": \"Sunday raat tak\", \"source_span\": \"runbook Sunday raat tak push kar dunga\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.421794,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2784,
+  "output_tokens": 72,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:48:17.386008+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "c0d2ca39e9fcb5401c88f124351b31b6322a0cf7d8e3987f28a840c7bf105ad3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Priya\", \"action\": \"update App Store screenshot banners\", \"due_raw\": \"next Monday\", \"source_span\": \"try karunga next Monday tak naye screenshots export karne ka\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.895255,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2565,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:48:09.961608+00:00"
+}

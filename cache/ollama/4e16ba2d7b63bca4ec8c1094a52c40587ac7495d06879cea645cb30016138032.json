@@ -1,0 +1,14 @@
+{
+  "cache_key": "4e16ba2d7b63bca4ec8c1094a52c40587ac7495d06879cea645cb30016138032",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_90016754df\", \"event\": \"done\", \"source_span\": \"Agreed. Karan, since we are focusing on phase one polish, let's also make sure the onboarding welcome banner matches their brand guidelines.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.50559,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2353,
+  "output_tokens": 82,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:40:00.356644+00:00"
+}

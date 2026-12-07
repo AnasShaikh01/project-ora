@@ -1,0 +1,14 @@
+{
+  "cache_key": "4f1a7d4e0f7ff1ea40c11c698274aae9a6bf9d5f7bdc04f997057871bf1d1376",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S08_9ff330686c\", \"event\": \"rescheduled\", \"source_span\": \"staging cleanup kal nahi, next Monday subah tak karunga\", \"new_due_raw\": \"next Monday subah tak\", \"confidence\": 0.98}, {\"promise_id\": \"pred_S08_91b6895254\", \"event\": \"done\", \"source_span\": \"take snapshots backup\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S08_e9712ba56d\", \"event\": \"done\", \"source_span\": \"run staging cleanup script\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 11.245712,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2494,
+  "output_tokens": 176,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:55:17.437156+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "78daa1c3c8aac6df9f3767cec4e9a42b8331d5f1eb674cb9978f2f4fdb05c492",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S08_9ff330686c\", \"event\": \"done\", \"source_span\": \"generate client billing CSV\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S08_e9712ba56d\", \"event\": \"done\", \"source_span\": \"run staging cleanup script\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.520623,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2174,
+  "output_tokens": 108,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:54:27.748054+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "634c36571674d1a63e8aba4872c34cafa7045f9ecc834f28498bbc2006b29ec9",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S08_9ff330686c\", \"event\": \"done\", \"source_span\": \"Billing CSV mail kar diya hai with Nov-Dec reconciled rows.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.224146,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2220,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:55:46.716629+00:00"
+}

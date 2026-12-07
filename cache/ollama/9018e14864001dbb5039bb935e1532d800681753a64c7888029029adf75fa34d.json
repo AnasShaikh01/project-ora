@@ -1,0 +1,14 @@
+{
+  "cache_key": "9018e14864001dbb5039bb935e1532d800681753a64c7888029029adf75fa34d",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"verify prod config\", \"due_raw\": \"1 hour\", \"source_span\": \"Checked, LRU policy set properly with 4GB cap.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.899801,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2562,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:47:52.389020+00:00"
+}

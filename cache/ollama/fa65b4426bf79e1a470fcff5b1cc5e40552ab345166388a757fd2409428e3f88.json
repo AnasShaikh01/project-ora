@@ -1,0 +1,14 @@
+{
+  "cache_key": "fa65b4426bf79e1a470fcff5b1cc5e40552ab345166388a757fd2409428e3f88",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_69818ca0a2\", \"event\": \"cancelled\", \"source_span\": \"Someone should update the architecture slide too, purana diagram hai.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 16.114052,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1974,
+  "output_tokens": 65,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:54:40.531275+00:00"
+}

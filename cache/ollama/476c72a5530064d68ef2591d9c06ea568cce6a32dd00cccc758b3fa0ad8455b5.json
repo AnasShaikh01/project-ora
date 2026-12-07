@@ -1,0 +1,14 @@
+{
+  "cache_key": "476c72a5530064d68ef2591d9c06ea568cce6a32dd00cccc758b3fa0ad8455b5",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Neha\", \"action\": \"refactor the CSV parser\", \"due_raw\": \"next week\", \"source_span\": \"I might refactor the CSV parser next week if we see any memory leaks, let's see.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.966022,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2858,
+  "output_tokens": 79,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:22:27.098495+00:00"
+}

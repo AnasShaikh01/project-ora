@@ -1,0 +1,14 @@
+{
+  "cache_key": "60dbddf13969e306e449838f915bc80329c99eb5a56a641bd9d11646e07c75a2",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"enable custom date ranges and PDF export\", \"due_raw\": null, \"source_span\": \"Custom date ranges work out of the box, and PDF export uses our headless renderer.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.894829,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2926,
+  "output_tokens": 77,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:41:36.862495+00:00"
+}

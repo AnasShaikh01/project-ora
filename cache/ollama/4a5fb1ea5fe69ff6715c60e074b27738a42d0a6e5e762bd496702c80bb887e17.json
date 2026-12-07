@@ -1,0 +1,14 @@
+{
+  "cache_key": "4a5fb1ea5fe69ff6715c60e074b27738a42d0a6e5e762bd496702c80bb887e17",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Rahul\", \"action\": \"run staging cleanup script\", \"due_raw\": \"Monday\", \"source_span\": \"Two pending items for Monday: staging cleanup script aur client billing CSV\", \"hedged\": false, \"confidence\": 0.95}, {\"owner\": \"Priya\", \"counterparty\": \"Amit\", \"action\": \"generate client billing CSV\", \"due_raw\": \"Monday\", \"source_span\": \"Two pending items for Monday: staging cleanup script aur client billing CSV\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.055973,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2425,
+  "output_tokens": 137,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:54:05.033085+00:00"
+}

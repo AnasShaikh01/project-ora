@@ -1,0 +1,14 @@
+{
+  "cache_key": "eb6635c68ab911b7a08c12ba76f1e97d4aa80b6f0d6aa8e6d77e556b1663475c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Amit\", \"action\": \"record screen\", \"due_raw\": \"10 min\", \"source_span\": \"Abhi 10 min mein screen recording bhejti hu\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.585316,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2490,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:24:47.815166+00:00"
+}

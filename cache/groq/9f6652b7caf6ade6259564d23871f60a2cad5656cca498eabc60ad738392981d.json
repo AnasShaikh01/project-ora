@@ -1,0 +1,14 @@
+{
+  "cache_key": "9f6652b7caf6ade6259564d23871f60a2cad5656cca498eabc60ad738392981d",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S01_69818ca0a2\",\"event\":\"done\",\"source_span\":\"kal bhej diya tha drive pe\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 1.079319,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2190,
+  "output_tokens": 536,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T06:15:56.394033+00:00"
+}

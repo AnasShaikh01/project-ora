@@ -1,0 +1,14 @@
+{
+  "cache_key": "78e1daf61905a0011e20142f5c087c3ff73d3bf9877412beda29d92021c7989f",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_40664eb98d\", \"event\": \"done\", \"source_span\": \"We tested up to five hundred concurrent requests per second without errors.\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_b9de6c66fd\", \"event\": \"done\", \"source_span\": \"I'll try to compile a neat benchmark summary sheet by Monday.\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_cd2cd4b904\", \"event\": \"done\", \"source_span\": \"Do you have a summary of the load test concurrency limits?\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_8cc4c0f3d0\", \"event\": \"done\", \"source_span\": \"Do you have a summary of the load test concurrency limits?\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_ec7036d37e\", \"event\": \"done\", \"source_span\": \"Do you have a summary of the load test concurrency limits?\", \"new_due_raw\": null, \"confidence\": 0.95}, {\"promise_id\": \"pred_S05_f50544163c\", \"event\": \"done\", \"source_span\": \"Do you have a summary of the load test concurrency limits?\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 352.063726,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2727,
+  "output_tokens": 356,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:37:51.171123+00:00"
+}

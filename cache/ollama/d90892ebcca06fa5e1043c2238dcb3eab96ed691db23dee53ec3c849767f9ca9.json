@@ -1,0 +1,14 @@
+{
+  "cache_key": "d90892ebcca06fa5e1043c2238dcb3eab96ed691db23dee53ec3c849767f9ca9",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Neha\", \"action\": \"test build\", \"due_raw\": \"Friday subah\", \"source_span\": \"Neha, Bug #91 aaj nahi ho payega, Friday subah tak test build de dunga.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.827419,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2865,
+  "output_tokens": 85,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:23:07.326749+00:00"
+}

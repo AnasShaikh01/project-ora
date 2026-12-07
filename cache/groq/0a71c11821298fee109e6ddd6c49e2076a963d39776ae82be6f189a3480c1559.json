@@ -1,0 +1,14 @@
+{
+  "cache_key": "0a71c11821298fee109e6ddd6c49e2076a963d39776ae82be6f189a3480c1559",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\": []}",
+  "latency_seconds": 15.983056,
+  "rate_limit_wait_seconds": 15.00068,
+  "input_tokens": 1926,
+  "output_tokens": 232,
+  "request_count": 3,
+  "success": true,
+  "created_at": "2026-12-06T20:52:08.452499+00:00"
+}

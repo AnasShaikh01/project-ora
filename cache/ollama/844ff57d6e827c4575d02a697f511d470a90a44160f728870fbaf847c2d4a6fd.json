@@ -1,0 +1,14 @@
+{
+  "cache_key": "844ff57d6e827c4575d02a697f511d470a90a44160f728870fbaf847c2d4a6fd",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Rahul\", \"action\": \"send UPI link\", \"due_raw\": \"5 min mein\", \"source_span\": \"Abhi UPI kar raha hu 5 min mein\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 6.142794,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2487,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:53:17.156125+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "ded48248392a2c9a523f8e228c84c82936c1ec108f2fc7d3e357b4478912e086",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Priya\", \"action\": \"export new screenshots\", \"due_raw\": \"next Monday\", \"source_span\": \"try karunga next Monday tak naye screenshots export karne ka\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.905545,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2494,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:48:04.062744+00:00"
+}

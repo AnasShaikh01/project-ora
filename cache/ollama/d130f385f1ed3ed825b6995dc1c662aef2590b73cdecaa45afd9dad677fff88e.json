@@ -1,0 +1,14 @@
+{
+  "cache_key": "d130f385f1ed3ed825b6995dc1c662aef2590b73cdecaa45afd9dad677fff88e",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Riya\", \"action\": \"share the OpenAPI spec and JSON sample payload\", \"due_raw\": \"as discussed on our call\", \"source_span\": \"sharing the OpenAPI spec and JSON sample payload as discussed on our call\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 6.104542,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2444,
+  "output_tokens": 82,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:45:43.837072+00:00"
+}

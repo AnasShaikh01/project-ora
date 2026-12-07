@@ -1,0 +1,14 @@
+{
+  "cache_key": "dd52fec288056f2bc8f1d341e4be963c32e69a7198039547cde0c79b8074d469",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"verify prod config\", \"due_raw\": \"1 hour\", \"source_span\": \"Abhi 1 hour mein prod config verify karke batata hu.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.9574,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2489,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:47:40.181441+00:00"
+}

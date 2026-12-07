@@ -1,0 +1,14 @@
+{
+  "cache_key": "668c2eef882423ab34b74f9a954e5b6dbfce42672da6680873aab94702eb7186",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S08_1d3c40153e\", \"event\": \"cancelled\", \"source_span\": \"मैं पुराना Jira sprint board close कर दूंगी\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S08_8a8650d909\", \"event\": \"done\", \"source_span\": \"run the staging cleanup script\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 9.932573,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2359,
+  "output_tokens": 132,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:57:10.363811+00:00"
+}

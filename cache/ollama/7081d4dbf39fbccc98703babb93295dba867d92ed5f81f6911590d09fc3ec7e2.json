@@ -1,0 +1,14 @@
+{
+  "cache_key": "7081d4dbf39fbccc98703babb93295dba867d92ed5f81f6911590d09fc3ec7e2",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_d1755f3de5\", \"event\": \"rescheduled\", \"source_span\": \"release se pehle\", \"new_due_raw\": \"release se pehle\", \"confidence\": 0.95}]}",
+  "latency_seconds": 5.216143,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1806,
+  "output_tokens": 63,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:22:32.316840+00:00"
+}

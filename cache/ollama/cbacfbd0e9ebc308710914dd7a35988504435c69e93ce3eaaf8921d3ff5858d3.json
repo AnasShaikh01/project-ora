@@ -1,0 +1,14 @@
+{
+  "cache_key": "cbacfbd0e9ebc308710914dd7a35988504435c69e93ce3eaaf8921d3ff5858d3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"fix contrast tokens\", \"due_raw\": \"aaj EOD tak\", \"source_span\": \"Good catch, contrast tokens aaj EOD tak fix kardunga bhai.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.831987,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2561,
+  "output_tokens": 77,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:18:25.804136+00:00"
+}

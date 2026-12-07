@@ -1,0 +1,14 @@
+{
+  "cache_key": "e3e7be05aa306c912123072f1403bec5be4d09319b9be41ab60b61a27460c541",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Amit\", \"action\": \"order energy drinks\", \"due_raw\": \"Saturday\", \"source_span\": \"Energy drinks aur water bottles Saturday ko meri taraf se\", \"hedged\": false, \"confidence\": 0.95}, {\"owner\": \"Neha\", \"counterparty\": \"Rahul\", \"action\": \"order water bottles\", \"due_raw\": \"Saturday\", \"source_span\": \"Energy drinks aur water bottles Saturday ko meri taraf se\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 9.448562,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2642,
+  "output_tokens": 133,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:49:27.206704+00:00"
+}

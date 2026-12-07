@@ -1,0 +1,14 @@
+{
+  "cache_key": "ba89160b470d6cc23f0c49cbc056648309fd2317a956406112c3c208a1af9aa4",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"complete frontend flow for read-only auditor role\", \"due_raw\": \"parso tak\", \"source_span\": \"UI components are ready parso tak read-only auditor role ka frontend flow complete ho jayega\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 9.367147,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2966,
+  "output_tokens": 83,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:29:16.945060+00:00"
+}

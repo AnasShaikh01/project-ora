@@ -1,0 +1,14 @@
+{
+  "cache_key": "5134c53a8c51877f9723526ce3e535eaafbfc0e941ccfda13a828545835855f9",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S08_ceea9bff76\", \"event\": \"rescheduled\", \"source_span\": \"Monday launch ka wait hai bas\", \"new_due_raw\": \"bas\", \"confidence\": 0.98}]}",
+  "latency_seconds": 5.939926,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2015,
+  "output_tokens": 57,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:58:08.463879+00:00"
+}

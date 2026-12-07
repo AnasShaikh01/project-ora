@@ -1,0 +1,14 @@
+{
+  "cache_key": "da4279acfe8598d58b5a84e9832af2bacf45fafcc4e4a3ea25cbfe2577637a38",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_176da06903\", \"event\": \"done\", \"source_span\": \"Haan pakka, ping kar dunga.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.363437,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1867,
+  "output_tokens": 62,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:57:42.745958+00:00"
+}

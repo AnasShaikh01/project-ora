@@ -1,0 +1,14 @@
+{
+  "cache_key": "2d9ea9f8e72b1cc28d55474159f857c15324ebb7baaf87b7666c202eed1bef74",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_5c84fcb263\", \"event\": \"done\", \"source_span\": \"Latency numbers ready hain, abhi 10 min mein mail kar raha hu.\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S01_75aa2a560a\", \"event\": \"cancelled\", \"source_span\": \"Current Due: None | Status: pending | Origin: whatsapp_group/core_team @ 2026-12-01T17:45:00+05:30\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 11.773342,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2357,
+  "output_tokens": 162,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:55:08.713320+00:00"
+}

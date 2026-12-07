@@ -1,0 +1,14 @@
+{
+  "cache_key": "3d5c6a2c51a1ac4732fb1fa684d48efe852d2edd8781339372b597c425e52d45",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"enable custom date range filtering and direct export to PDF\", \"due_raw\": \"super snappy\", \"source_span\": \"The responsiveness is super snappy. Can users filter by custom date ranges and export directly to PDF?\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.411247,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2938,
+  "output_tokens": 85,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:41:21.096417+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "624fa7103f7c7825491c185cb7f1050a82e7b775b6a690d606d15d67c43440fd",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"automatically embed audit checksum in exported PDFs\", \"due_raw\": null, \"source_span\": \"And every exported PDF automatically embeds the audit checksum in the footer.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.970029,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2920,
+  "output_tokens": 76,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:41:52.299422+00:00"
+}

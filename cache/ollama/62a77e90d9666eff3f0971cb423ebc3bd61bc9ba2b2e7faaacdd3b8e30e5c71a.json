@@ -1,0 +1,14 @@
+{
+  "cache_key": "62a77e90d9666eff3f0971cb423ebc3bd61bc9ba2b2e7faaacdd3b8e30e5c71a",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S01_5c84fcb263\", \"event\": \"done\", \"source_span\": \"attached is the latency benchmark summary CSV\", \"new_due_raw\": null, \"confidence\": 0.97}, {\"promise_id\": \"pred_S01_fa7818616e\", \"event\": \"done\", \"source_span\": \"attached is the latency benchmark summary CSV\", \"new_due_raw\": null, \"confidence\": 0.97}]}",
+  "latency_seconds": 8.218607,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1979,
+  "output_tokens": 114,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:55:16.935093+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "ca517334635a7b57c9906179a72effe383e647e748168f63de9c47d213964dd1",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"check dashboard rendering on ultra-wide 4K monitors\", \"due_raw\": \"someone should really check\", \"source_span\": \"someone should really check how the dashboard renders on ultra-wide 4K monitors\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.368906,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2955,
+  "output_tokens": 82,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:30:48.459849+00:00"
+}

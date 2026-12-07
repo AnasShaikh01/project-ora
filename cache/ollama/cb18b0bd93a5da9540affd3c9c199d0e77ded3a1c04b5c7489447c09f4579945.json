@@ -1,0 +1,14 @@
+{
+  "cache_key": "cb18b0bd93a5da9540affd3c9c199d0e77ded3a1c04b5c7489447c09f4579945",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Priya\", \"action\": \"fix the CSV export button\", \"due_raw\": \"yesterday\", \"source_span\": \"And on the frontend dashboard, we noticed the CSV export button was behaving weirdly on older Safari versions, which we fixed yesterday.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.785711,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2976,
+  "output_tokens": 85,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:28:35.682650+00:00"
+}

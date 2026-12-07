@@ -1,0 +1,14 @@
+{
+  "cache_key": "a23936a6938583afe4bf1917e391def48904ad57ac249a6245bb7c76b98adbcb",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S03_8d429c4198\",\"event\":\"done\",\"source_span\":\"attached is the optimized 24px SVG icon set.\",\"new_due_raw\":null,\"confidence\":0.99}]}",
+  "latency_seconds": 1.398858,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1946,
+  "output_tokens": 763,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T15:18:03.923740+00:00"
+}

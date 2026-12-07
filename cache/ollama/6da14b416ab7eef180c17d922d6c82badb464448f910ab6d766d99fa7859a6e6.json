@@ -1,0 +1,14 @@
+{
+  "cache_key": "6da14b416ab7eef180c17d922d6c82badb464448f910ab6d766d99fa7859a6e6",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"send full QA sign-off report\", \"due_raw\": \"kal EOD\", \"source_span\": \"Full QA sign-off report kal EOD tak aapke inbox mein hogi Priya.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.676664,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2854,
+  "output_tokens": 81,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:23:29.407312+00:00"
+}

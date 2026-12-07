@@ -1,0 +1,14 @@
+{
+  "cache_key": "c50398b076d7b47a7a44d498e92afa8bc14e450eaf3a30f9f08ae06e91b4c952",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Neha\", \"action\": \"resolve Bug #88\", \"due_raw\": \"kal shaam tak\", \"source_span\": \"Chunked batching laga ke kal shaam tak resolve karta hu\", \"hedged\": false, \"confidence\": 0.95}, {\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"resolve Bug #91\", \"due_raw\": \"kal shaam tak\", \"source_span\": \"resolve karta hu\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.119772,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2649,
+  "output_tokens": 139,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:21:58.188840+00:00"
+}

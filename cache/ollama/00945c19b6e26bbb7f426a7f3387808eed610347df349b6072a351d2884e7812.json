@@ -1,0 +1,14 @@
+{
+  "cache_key": "00945c19b6e26bbb7f426a7f3387808eed610347df349b6072a351d2884e7812",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Riya\", \"action\": \"attach sandbox keys\", \"due_raw\": null, \"source_span\": \"Hi Riya, your sandbox API keys are provisioned and attached in the encrypted archive.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.759537,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2429,
+  "output_tokens": 74,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:45:57.741255+00:00"
+}

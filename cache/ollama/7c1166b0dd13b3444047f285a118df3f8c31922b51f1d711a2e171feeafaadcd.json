@@ -1,0 +1,14 @@
+{
+  "cache_key": "7c1166b0dd13b3444047f285a118df3f8c31922b51f1d711a2e171feeafaadcd",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S03_8709a3bb21\", \"event\": \"cancelled\", \"source_span\": \"Aur loading skeleton animation ka Lottie file?\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.871324,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2046,
+  "output_tokens": 62,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:20:13.012459+00:00"
+}

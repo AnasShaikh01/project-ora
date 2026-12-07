@@ -1,0 +1,14 @@
+{
+  "cache_key": "57f59304f07813b73d943fab0f747efe249da4c3e45aeb50d2657a5e1c4bf833",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Neha\", \"action\": \"fix Blob MIME type issue\", \"due_raw\": \"aaj raat tak\", \"source_span\": \"fix aaj raat tak push hota hai staging pe\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.988564,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2497,
+  "output_tokens": 76,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:21:38.031984+00:00"
+}

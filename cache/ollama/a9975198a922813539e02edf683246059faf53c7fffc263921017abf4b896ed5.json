@@ -1,0 +1,14 @@
+{
+  "cache_key": "a9975198a922813539e02edf683246059faf53c7fffc263921017abf4b896ed5",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"run regression tests across browsers\", \"due_raw\": \"from QA side\", \"source_span\": \"from QA side, we ran regression across Chrome, Firefox, and Safari. All critical workflows passed.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.076613,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2939,
+  "output_tokens": 81,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:31:41.508895+00:00"
+}

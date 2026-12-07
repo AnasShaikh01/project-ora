@@ -1,0 +1,14 @@
+{
+  "cache_key": "6ae2ab457d1e17bef6c639d3b8291381bda1cd4ce1692ef0688d82004fe3824f",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Riya\", \"action\": \"match brand guidelines for onboarding welcome banner\", \"due_raw\": \"phase one polish\", \"source_span\": \"phase one polish\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.753166,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2972,
+  "output_tokens": 67,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:40:08.112942+00:00"
+}

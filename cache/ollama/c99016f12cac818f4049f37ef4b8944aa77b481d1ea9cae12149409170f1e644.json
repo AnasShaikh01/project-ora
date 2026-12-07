@@ -1,0 +1,14 @@
+{
+  "cache_key": "c99016f12cac818f4049f37ef4b8944aa77b481d1ea9cae12149409170f1e644",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_f94ed8dfba\", \"event\": \"done\", \"source_span\": \"updated Postman JSON bhej dunga\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.371715,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1878,
+  "output_tokens": 59,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:57:20.846814+00:00"
+}

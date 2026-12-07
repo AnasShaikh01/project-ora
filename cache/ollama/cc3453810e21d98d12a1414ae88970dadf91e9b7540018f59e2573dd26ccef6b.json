@@ -1,0 +1,14 @@
+{
+  "cache_key": "cc3453810e21d98d12a1414ae88970dadf91e9b7540018f59e2573dd26ccef6b",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"address custom SSO SAML setup for phase one\", \"due_raw\": \"at least three days\", \"source_span\": \"Oh awesome, that saves us at least three days of integration overhead.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.12711,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2963,
+  "output_tokens": 81,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:39:51.847693+00:00"
+}

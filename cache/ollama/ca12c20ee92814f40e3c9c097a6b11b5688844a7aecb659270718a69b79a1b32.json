@@ -1,0 +1,14 @@
+{
+  "cache_key": "ca12c20ee92814f40e3c9c097a6b11b5688844a7aecb659270718a69b79a1b32",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Neha\", \"action\": \"check dark mode icons\", \"due_raw\": \"raat\", \"source_span\": \"check kiye staging pe?\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.320594,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2435,
+  "output_tokens": 65,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:57:50.907049+00:00"
+}

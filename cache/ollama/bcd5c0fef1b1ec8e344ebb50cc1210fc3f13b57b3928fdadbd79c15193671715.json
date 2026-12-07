@@ -1,0 +1,14 @@
+{
+  "cache_key": "bcd5c0fef1b1ec8e344ebb50cc1210fc3f13b57b3928fdadbd79c15193671715",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_37312bb1fd\", \"event\": \"done\", \"source_span\": \"auth interceptor kal shaam tak ho jayega\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S02_917d779dd4\", \"event\": \"done\", \"source_span\": \"deploy staging\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 9.057404,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2306,
+  "output_tokens": 112,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:57:08.037935+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "6f428529bd296b875b8281a8d491b422d61df6c3a2cad9b9b18448f2cb0e6294",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S09_46efafaa92\",\"event\":\"rescheduled\",\"source_span\":\"Custom 500 fallback component kal subah tak merge karta hoon main\",\"new_due_raw\":\"kal subah tak\",\"confidence\":0.95}]}",
+  "latency_seconds": 17.830723,
+  "rate_limit_wait_seconds": 16.500447,
+  "input_tokens": 2244,
+  "output_tokens": 741,
+  "request_count": 2,
+  "success": true,
+  "created_at": "2026-12-07T06:23:00.767262+00:00"
+}

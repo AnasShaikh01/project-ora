@@ -1,0 +1,14 @@
+{
+  "cache_key": "ca541e20bae4054b29726ebe721c1f7a2c60d2a49ab7ffd7b06fddedca67b4c3",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S03_3469e44d8c\", \"event\": \"done\", \"source_span\": \"Haan samajh gaya, modal padding 24px hi rakhunga.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.211712,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2226,
+  "output_tokens": 72,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:19:22.828595+00:00"
+}

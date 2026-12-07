@@ -1,0 +1,14 @@
+{
+  "cache_key": "8bb0b589636f654100e965f8ba8024a2b1226dc4bd2f293f5ad6bce7375cae5f",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S07_8d48c8f676\", \"event\": \"cancelled\", \"source_span\": \"park car\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_bfbc6a62ef\", \"event\": \"cancelled\", \"source_span\": \"bring Gatorade and water to the gate\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_fc374c358f\", \"event\": \"cancelled\", \"source_span\": \"send the mechanical keyboard switch tester\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_1094af312b\", \"event\": \"cancelled\", \"source_span\": \"order energy drinks\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_cc8f4468d2\", \"event\": \"cancelled\", \"source_span\": \"order energy drinks\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 16.487957,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2661,
+  "output_tokens": 265,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:52:37.154540+00:00"
+}

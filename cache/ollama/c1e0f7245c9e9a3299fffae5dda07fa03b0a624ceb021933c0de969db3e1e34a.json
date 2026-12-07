@@ -1,0 +1,14 @@
+{
+  "cache_key": "c1e0f7245c9e9a3299fffae5dda07fa03b0a624ceb021933c0de969db3e1e34a",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"attend the Saturday evening turf football\", \"due_raw\": \"kal subah\", \"source_span\": \"main bhi aaunga, extra bibs le aaunga\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.217381,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2569,
+  "output_tokens": 74,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:49:09.547563+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "6bc71abe36eb3ed8abaa0c1dc204f057f6c0ef63daf5b49c289a9b0b96ab103e",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Riya\", \"action\": \"lock onboarding training session date\", \"due_raw\": \"Wednesday 3 PM\", \"source_span\": \"Wednesday 3 PM works well for us calendar invite aur training deck aaj EOD tak bhej dungi\", \"hedged\": false, \"confidence\": 0.98}, {\"owner\": \"Riya\", \"counterparty\": \"Riya\", \"action\": \"send the live walkthrough\", \"due_raw\": \"aaj EOD\", \"source_span\": \"Wednesday 3 PM works well for us calendar invite aur training deck aaj EOD tak bhej dungi\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 12.119736,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2953,
+  "output_tokens": 164,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:39:23.129611+00:00"
+}

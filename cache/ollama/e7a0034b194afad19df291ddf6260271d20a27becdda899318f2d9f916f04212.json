@@ -1,0 +1,14 @@
+{
+  "cache_key": "e7a0034b194afad19df291ddf6260271d20a27becdda899318f2d9f916f04212",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_451e6b02c9\", \"event\": \"done\", \"source_span\": \"generate and email sandbox API keys\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_8cc4c0f3d0\", \"event\": \"done\", \"source_span\": \"drop the finalized tooltip copy in the design channel\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_b9de6c66fd\", \"event\": \"done\", \"source_span\": \"consider wide-screen breakpoints during final polish\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_451e6b02c9\", \"event\": \"done\", \"source_span\": \"fix the CSV export button\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_8cc4c0f3d0\", \"event\": \"done\", \"source_span\": \"check dashboard rendering on ultra-wide 4K monitors\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_b9de6c66fd\", \"event\": \"done\", \"source_span\": \"verify p95 latency numbers\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 19.224022,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2747,
+  "output_tokens": 334,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:31:33.429862+00:00"
+}

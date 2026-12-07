@@ -1,0 +1,14 @@
+{
+  "cache_key": "1ca7b5cd22fa2d0d50fcd7a351f296df3c564e250a3f3e3fbd7675d6fa5bd185",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S09_25a4ca8a37\", \"event\": \"done\", \"source_span\": \"check staging alerts\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S09_cbde1a862b\", \"event\": \"done\", \"source_span\": \"check staging alerts\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.002502,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2414,
+  "output_tokens": 105,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:58:46.187249+00:00"
+}

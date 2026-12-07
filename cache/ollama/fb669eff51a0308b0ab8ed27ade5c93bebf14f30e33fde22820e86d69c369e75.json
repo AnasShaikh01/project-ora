@@ -1,0 +1,14 @@
+{
+  "cache_key": "fb669eff51a0308b0ab8ed27ade5c93bebf14f30e33fde22820e86d69c369e75",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Amit, Karan, Neha\", \"action\": \"add expenses to Splitwise\", \"due_raw\": \"aaj shaam tak\", \"source_span\": \"haan aaj shaam tak Splitwise pe expense daal dunga\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.522424,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2876,
+  "output_tokens": 85,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:50:34.839657+00:00"
+}

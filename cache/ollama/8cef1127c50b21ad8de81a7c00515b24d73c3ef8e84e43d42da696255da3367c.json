@@ -1,0 +1,14 @@
+{
+  "cache_key": "8cef1127c50b21ad8de81a7c00515b24d73c3ef8e84e43d42da696255da3367c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_451e6b02c9\", \"event\": \"done\", \"source_span\": \"generate and email sandbox API keys\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_8cc4c0f3d0\", \"event\": \"done\", \"source_span\": \"drop the finalized tooltip copy in the design channel\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_451e6b02c9\", \"event\": \"done\", \"source_span\": \"generate and email sandbox API keys\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S05_8cc4c0f3d0\", \"event\": \"done\", \"source_span\": \"drop the finalized tooltip copy in the design channel\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 17.828139,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2673,
+  "output_tokens": 229,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:31:06.290725+00:00"
+}

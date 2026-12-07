@@ -1,0 +1,14 @@
+{
+  "cache_key": "d9f86a544823566e53ecd558340b91cb5852ec466c3d33bdc3a449ca8646c8e4",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"lock the onboarding training session date\", \"due_raw\": \"next Wednesday at 3 PM IST\", \"source_span\": \"Let's lock the onboarding training session date first\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.397943,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2959,
+  "output_tokens": 77,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:38:57.045924+00:00"
+}

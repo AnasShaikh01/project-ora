@@ -1,0 +1,14 @@
+{
+  "cache_key": "ef7fa4ab7675c8789b05517a47a17519d2c206b1f25c0a3e127d004a07070e0a",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Karan\", \"counterparty\": \"Amit\", \"action\": \"send zip file\", \"due_raw\": \"3 hours\", \"source_span\": \"zip in 3 hours mail pe bhejta hoon\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 5.631687,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2496,
+  "output_tokens": 71,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:20:07.138762+00:00"
+}

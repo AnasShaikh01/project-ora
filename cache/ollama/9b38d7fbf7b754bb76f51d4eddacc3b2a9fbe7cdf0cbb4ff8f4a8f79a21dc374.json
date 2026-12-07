@@ -1,0 +1,14 @@
+{
+  "cache_key": "9b38d7fbf7b754bb76f51d4eddacc3b2a9fbe7cdf0cbb4ff8f4a8f79a21dc374",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"generate client billing CSV\", \"due_raw\": \"kal shaam tak\", \"source_span\": \"aur client billing CSV bhi kal shaam tak generate karke mail pe bhejta hoon\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.246519,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2563,
+  "output_tokens": 83,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:54:33.998408+00:00"
+}

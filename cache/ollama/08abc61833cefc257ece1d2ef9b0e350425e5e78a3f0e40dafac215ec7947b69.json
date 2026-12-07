@@ -1,0 +1,14 @@
+{
+  "cache_key": "08abc61833cefc257ece1d2ef9b0e350425e5e78a3f0e40dafac215ec7947b69",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_8ea580277e\", \"event\": \"done\", \"source_span\": \"bina test cases ke hi merge kar do, production mein dekh lenge\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.205016,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2083,
+  "output_tokens": 69,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:56:44.518830+00:00"
+}

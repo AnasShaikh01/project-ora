@@ -1,0 +1,14 @@
+{
+  "cache_key": "c1c39ed5cddb7cf71c107c7ade93d82ec1c46b98324b161743efbdeeab1ec05a",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Karan\", \"action\": \"make the responsive grid look crisp on iPad\", \"due_raw\": \"Awesome, looks super crisp on iPad.\", \"source_span\": \"Awesome, looks super crisp on iPad.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.210112,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2834,
+  "output_tokens": 75,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:19:50.803349+00:00"
+}

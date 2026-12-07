@@ -1,0 +1,14 @@
+{
+  "cache_key": "b6f36a5cd6a602e372bc7c7eda37f4c5da6bf68e1a5b41eeb5a4cffa3e995c14",
+  "cache_version": 1,
+  "provider": "groq",
+  "model": "openai/gpt-oss-20b",
+  "content": "{\"events\":[{\"promise_id\":\"pred_S01_4ce572b7ca\",\"event\":\"rescheduled\",\"source_span\":\"Sorry Priya, aaj nahi ho payega, kal subah tak pakka bhej dunga case study slide\",\"new_due_raw\":\"kal subah tak\",\"confidence\":0.97}]}",
+  "latency_seconds": 17.021304,
+  "rate_limit_wait_seconds": 16.000971,
+  "input_tokens": 2343,
+  "output_tokens": 418,
+  "request_count": 3,
+  "success": true,
+  "created_at": "2026-12-06T20:52:48.634677+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "1e3ddca9b7c60d942896dfbc418082f202643d795601f56635e0461a88583df2",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Neha\", \"action\": \"screen-share the live walkthrough\", \"due_raw\": \"now\", \"source_span\": \"screen-share the live walkthrough now\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.594691,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2952,
+  "output_tokens": 66,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:38:34.352274+00:00"
+}

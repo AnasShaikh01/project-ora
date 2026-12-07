@@ -1,0 +1,14 @@
+{
+  "cache_key": "31057267a7167453dba41f7797aea0c99b317b571b1ed6670713eca125ecb2df",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Priya\", \"counterparty\": \"Amit\", \"action\": \"archive the old Jira sprint board\", \"due_raw\": \"सोमवार को\", \"source_span\": \"मैं पुराना Jira sprint board close कर दूंगी\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.12825,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2873,
+  "output_tokens": 92,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:57:18.495162+00:00"
+}

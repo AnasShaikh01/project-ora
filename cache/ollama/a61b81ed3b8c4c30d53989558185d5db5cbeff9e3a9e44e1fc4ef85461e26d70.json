@@ -1,0 +1,14 @@
+{
+  "cache_key": "a61b81ed3b8c4c30d53989558185d5db5cbeff9e3a9e44e1fc4ef85461e26d70",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S03_57c060d7c5\", \"event\": \"cancelled\", \"source_span\": \"We should really standardize the empty-state illustrations across all modules.\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S03_a893e09b91\", \"event\": \"cancelled\", \"source_span\": \"We should really standardize the empty-state illustrations across all modules.\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S03_8eac6eee0d\", \"event\": \"cancelled\", \"source_span\": \"We should really standardize the empty-state illustrations across all modules.\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 10.144749,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2190,
+  "output_tokens": 184,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:18:35.951741+00:00"
+}

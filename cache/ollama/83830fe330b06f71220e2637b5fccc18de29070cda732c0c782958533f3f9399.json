@@ -1,0 +1,14 @@
+{
+  "cache_key": "83830fe330b06f71220e2637b5fccc18de29070cda732c0c782958533f3f9399",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"book prod deployment window\", \"due_raw\": \"Monday subah 8\", \"source_span\": \"Monday subah 8 baje prod deployment window book kiya hai\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.46268,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2555,
+  "output_tokens": 77,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:47:03.254698+00:00"
+}

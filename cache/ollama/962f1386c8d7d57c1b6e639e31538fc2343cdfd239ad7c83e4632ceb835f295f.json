@@ -1,0 +1,14 @@
+{
+  "cache_key": "962f1386c8d7d57c1b6e639e31538fc2343cdfd239ad7c83e4632ceb835f295f",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"live screen share\", \"due_raw\": null, \"source_span\": \"Wonderful! Let's jump into the live screen share now, Amit please go ahead whenever you're ready.\", \"hedged\": false, \"confidence\": 0.98}]}",
+  "latency_seconds": 8.219707,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2962,
+  "output_tokens": 78,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:40:24.563122+00:00"
+}

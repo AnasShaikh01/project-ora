@@ -1,0 +1,14 @@
+{
+  "cache_key": "615af51ed60d4c8191b388298d1dfbfb95a5c9ef869f08eca9938541739df590",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Neha\", \"action\": \"deploy Bug #91 fix\", \"due_raw\": \"2000 rows tested without timeout\", \"source_span\": \"Bug #91 fix deployed on QA, 2000 rows tested without timeout\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 7.968131,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2853,
+  "output_tokens": 87,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:23:58.976180+00:00"
+}

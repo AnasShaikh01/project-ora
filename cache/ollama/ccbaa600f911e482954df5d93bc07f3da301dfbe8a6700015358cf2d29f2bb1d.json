@@ -1,0 +1,14 @@
+{
+  "cache_key": "ccbaa600f911e482954df5d93bc07f3da301dfbe8a6700015358cf2d29f2bb1d",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S09_9e9ca54fc5\", \"event\": \"done\", \"source_span\": \"Awesome. What about the old feature flag cleanup we discussed yesterday?\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 7.121091,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2281,
+  "output_tokens": 64,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:59:17.315571+00:00"
+}

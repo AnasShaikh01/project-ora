@@ -1,0 +1,14 @@
+{
+  "cache_key": "9de501e12dc826652f71ceef7db3b7130f5f312e88a587fd01079b36ca60f3c9",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Rahul\", \"action\": \"take snapshots backup\", \"due_raw\": \"Staging cleanup se pehle\", \"source_span\": \"Staging cleanup se pehle snapshots backup le lena\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.14503,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2631,
+  "output_tokens": 77,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:54:51.135364+00:00"
+}

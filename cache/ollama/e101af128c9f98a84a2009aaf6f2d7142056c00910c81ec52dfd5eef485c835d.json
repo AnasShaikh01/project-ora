@@ -1,0 +1,14 @@
+{
+  "cache_key": "e101af128c9f98a84a2009aaf6f2d7142056c00910c81ec52dfd5eef485c835d",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"sign off on release v1.4\", \"due_raw\": \"all P0/P1 bugs are closed\", \"source_span\": \"all P0/P1 bugs are closed\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.635751,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2446,
+  "output_tokens": 78,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:25:32.035793+00:00"
+}

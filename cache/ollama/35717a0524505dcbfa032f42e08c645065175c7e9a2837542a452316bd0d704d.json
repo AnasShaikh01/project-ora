@@ -1,0 +1,14 @@
+{
+  "cache_key": "35717a0524505dcbfa032f42e08c645065175c7e9a2837542a452316bd0d704d",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S02_e6b3c6be44\", \"event\": \"done\", \"source_span\": \"PR raise ho jayega in 2 hours\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.7901,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 1858,
+  "output_tokens": 62,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T05:56:22.898377+00:00"
+}

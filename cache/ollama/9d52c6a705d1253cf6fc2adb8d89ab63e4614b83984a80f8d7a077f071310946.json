@@ -1,0 +1,14 @@
+{
+  "cache_key": "9d52c6a705d1253cf6fc2adb8d89ab63e4614b83984a80f8d7a077f071310946",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_d1755f3de5\", \"event\": \"cancelled\", \"source_span\": \"Friday subah tak test build de dunga\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S04_b87fe5f11b\", \"event\": \"cancelled\", \"source_span\": \"Neha, Bug #91 aaj nahi ho payega, Friday subah tak test build de dunga\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 10.033435,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2374,
+  "output_tokens": 133,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:22:59.496959+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "cache_key": "56b9de8c7288fd1b6b4bb94460ff0cbe3fa241924083476a67707edf303692d8",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S07_2208cbc1b4\", \"event\": \"cancelled\", \"source_span\": \"WFH kar raha hu, switch tester rehne de\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_4c05b3240a\", \"event\": \"cancelled\", \"source_span\": \"add to Splitwise\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_1094af312b\", \"event\": \"cancelled\", \"source_span\": \"order energy drinks\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_cc8f4468d2\", \"event\": \"cancelled\", \"source_span\": \"book a slot for Saturday evening turf\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_9ebfcf74b9\", \"event\": \"cancelled\", \"source_span\": \"book turf for Saturday 7 PM\", \"new_due_raw\": null, \"confidence\": 0.98}, {\"promise_id\": \"pred_S07_599f4815aa\", \"event\": \"cancelled\", \"source_span\": \"order water bottles\", \"new_due_raw\": null, \"confidence\": 0.98}]}",
+  "latency_seconds": 18.624891,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2487,
+  "output_tokens": 328,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:51:22.105231+00:00"
+}

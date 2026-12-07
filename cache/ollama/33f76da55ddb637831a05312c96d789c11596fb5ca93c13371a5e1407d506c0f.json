@@ -1,0 +1,14 @@
+{
+  "cache_key": "33f76da55ddb637831a05312c96d789c11596fb5ca93c13371a5e1407d506c0f",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S04_8ffde3bfef\", \"event\": \"done\", \"source_span\": \"safari menu flicker clip\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 6.560937,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2157,
+  "output_tokens": 56,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:24:54.378368+00:00"
+}

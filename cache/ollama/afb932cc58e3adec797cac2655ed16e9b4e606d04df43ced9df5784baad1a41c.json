@@ -1,0 +1,14 @@
+{
+  "cache_key": "afb932cc58e3adec797cac2655ed16e9b4e606d04df43ced9df5784baad1a41c",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Rahul\", \"counterparty\": \"Priya\", \"action\": \"send billing CSV\", \"due_raw\": \"aaj\", \"source_span\": \"send billing CSV bas aaj\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.774285,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2872,
+  "output_tokens": 65,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:55:39.488399+00:00"
+}

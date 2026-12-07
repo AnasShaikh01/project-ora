@@ -1,0 +1,14 @@
+{
+  "cache_key": "2993a92d03cf0f4bfde07ce99ef868ee7da0fa51ab5eaa4ed8b67f2206d9b512",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Amit\", \"counterparty\": \"Neha\", \"action\": \"verify Bug #88 on Safari\", \"due_raw\": \"verified\", \"source_span\": \"verified Bug #88 on Safari, working fine now.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 5.705653,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2782,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:22:21.126349+00:00"
+}

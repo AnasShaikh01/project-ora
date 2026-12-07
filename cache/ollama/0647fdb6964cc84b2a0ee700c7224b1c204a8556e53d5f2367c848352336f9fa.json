@@ -1,0 +1,14 @@
+{
+  "cache_key": "0647fdb6964cc84b2a0ee700c7224b1c204a8556e53d5f2367c848352336f9fa",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S05_3e15d059f8\", \"event\": \"done\", \"source_span\": \"UI components are ready parso tak read-only auditor role ka frontend flow complete ho jayega\", \"new_due_raw\": null, \"confidence\": 0.95}]}",
+  "latency_seconds": 10.486804,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2635,
+  "output_tokens": 73,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:29:07.575098+00:00"
+}

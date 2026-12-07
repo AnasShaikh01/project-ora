@@ -1,0 +1,14 @@
+{
+  "cache_key": "201eab64702c0f5cfe737c6f3c8d34e256ce89b3c92648026ef053c42dc3c7dc",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Neha\", \"counterparty\": \"Priya\", \"action\": \"compile a neat benchmark summary sheet\", \"due_raw\": \"by Monday\", \"source_span\": \"We tested up to five hundred concurrent requests per second without errors. I'll try to compile a neat benchmark summary sheet by Monday.\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 17.585689,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2945,
+  "output_tokens": 87,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:38:08.759662+00:00"
+}

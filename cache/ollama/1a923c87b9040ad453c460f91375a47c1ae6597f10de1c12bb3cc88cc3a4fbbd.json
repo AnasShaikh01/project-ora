@@ -1,0 +1,14 @@
+{
+  "cache_key": "1a923c87b9040ad453c460f91375a47c1ae6597f10de1c12bb3cc88cc3a4fbbd",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"events\": [{\"promise_id\": \"pred_S07_a13371659d\", \"event\": \"rescheduled\", \"source_span\": \"Shayad Rohit bhi join karega agar uski flight time pe land hui toh.\", \"new_due_raw\": \"agar uski flight time pe land hui toh.\", \"confidence\": 0.98}]}",
+  "latency_seconds": 8.304071,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2446,
+  "output_tokens": 87,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:49:35.513146+00:00"
+}

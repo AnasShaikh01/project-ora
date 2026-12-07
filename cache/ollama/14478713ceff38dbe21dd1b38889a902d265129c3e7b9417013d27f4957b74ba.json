@@ -1,0 +1,14 @@
+{
+  "cache_key": "14478713ceff38dbe21dd1b38889a902d265129c3e7b9417013d27f4957b74ba",
+  "cache_version": 1,
+  "provider": "ollama",
+  "model": "qwen2.5:1.5b",
+  "content": "{\"promises\": [{\"owner\": \"Riya\", \"counterparty\": \"Priya\", \"action\": \"provide sandbox API keys\", \"due_raw\": \"today or next week\", \"source_span\": \"Noted. Riya, does your internal engineering team need sandbox API keys today or next week?\", \"hedged\": false, \"confidence\": 0.95}]}",
+  "latency_seconds": 8.718386,
+  "rate_limit_wait_seconds": 0.0,
+  "input_tokens": 2989,
+  "output_tokens": 80,
+  "request_count": 1,
+  "success": true,
+  "created_at": "2026-12-07T08:27:33.679814+00:00"
+}
